@@ -1,0 +1,208 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down expand_more
+    - generic [ref=e5]:
+      - link "MIT OpenCourseWare" [ref=e8] [cursor=pointer]:
+        - /url: /
+        - img "MIT OpenCourseWare" [ref=e9]
+      - generic [ref=e10]:
+        - link "search" [ref=e11] [cursor=pointer]:
+          - /url: /search/
+          - generic [ref=e12]: search
+        - link "Give Now - Donate to MIT OpenCourseWare" [ref=e13] [cursor=pointer]:
+          - /url: https://giving.mit.edu/give/to/ocw/?utm_source=ocw&utm_medium=homepage_banner&utm_campaign=nextgen_home
+          - generic [ref=e14]: GIVE NOW
+        - link "about ocw" [ref=e15] [cursor=pointer]:
+          - /url: /about
+        - link "help & faqs" [ref=e16] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us
+        - link "contact us" [ref=e17] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us/requests/new
+  - generic [ref=e21]:
+    - text: 18.01SC | Fall 2010 | Undergraduate
+    - heading "Single Variable Calculus" [level=1] [ref=e22]:
+      - link "Single Variable Calculus" [ref=e23] [cursor=pointer]:
+        - /url: /courses/18-01sc-single-variable-calculus-fall-2010/
+  - generic [ref=e25]:
+    - navigation "Course materials" [ref=e29]:
+      - list [ref=e30]:
+        - listitem [ref=e31]:
+          - link "Syllabus" [ref=e34] [cursor=pointer]:
+            - /url: /courses/18-01sc-single-variable-calculus-fall-2010/pages/syllabus/
+        - listitem [ref=e35]:
+          - generic [ref=e36]:
+            - link "1. Differentiation" [ref=e38] [cursor=pointer]:
+              - /url: /courses/18-01sc-single-variable-calculus-fall-2010/pages/1.-differentiation/
+            - button "Subsections for 1. Differentiation" [ref=e39] [cursor=pointer]:
+              - generic [ref=e40]: keyboard_arrow_down
+        - listitem [ref=e41]:
+          - generic [ref=e42]:
+            - link "2. Applications of Differentiation" [ref=e44] [cursor=pointer]:
+              - /url: /courses/18-01sc-single-variable-calculus-fall-2010/pages/unit-2-applications-of-differentiation/
+            - button "Subsections for 2. Applications of Differentiation" [ref=e45] [cursor=pointer]:
+              - generic [ref=e46]: keyboard_arrow_down
+        - listitem [ref=e47]:
+          - generic [ref=e48]:
+            - link "3. The Definite Integral and its Applications" [ref=e50] [cursor=pointer]:
+              - /url: /courses/18-01sc-single-variable-calculus-fall-2010/pages/unit-3-the-definite-integral-and-its-applications/
+            - button "Subsections for 3. The Definite Integral and its Applications" [ref=e51] [cursor=pointer]:
+              - generic [ref=e52]: keyboard_arrow_down
+        - listitem [ref=e53]:
+          - generic [ref=e54]:
+            - link "4. Techniques of Integration" [ref=e56] [cursor=pointer]:
+              - /url: /courses/18-01sc-single-variable-calculus-fall-2010/pages/unit-4-techniques-of-integration/
+            - button "Subsections for 4. Techniques of Integration" [ref=e57] [cursor=pointer]:
+              - generic [ref=e58]: keyboard_arrow_down
+        - listitem [ref=e59]:
+          - generic [ref=e60]:
+            - link "5. Exploring the Infinite" [ref=e62] [cursor=pointer]:
+              - /url: /courses/18-01sc-single-variable-calculus-fall-2010/pages/unit-5-exploring-the-infinite/
+            - button "Subsections for 5. Exploring the Infinite" [ref=e63] [cursor=pointer]:
+              - generic [ref=e64]: keyboard_arrow_down
+        - listitem [ref=e65]:
+          - link "Final Exam" [ref=e68] [cursor=pointer]:
+            - /url: /courses/18-01sc-single-variable-calculus-fall-2010/pages/final-exam/
+    - generic [ref=e72]:
+      - generic [ref=e74]:
+        - banner [ref=e76]:
+          - generic [ref=e78]:
+            - generic [ref=e79]: "Session 1: Introduction to Derivatives"
+            - heading "MIT18_01SCF10_ex01prb.pdf" [level=2] [ref=e80]
+        - generic [ref=e81]:
+          - generic [ref=e82]:
+            - generic [ref=e83]: "Description:"
+            - paragraph [ref=e85]: This resource contains problem statements related to secants and tangents.
+          - generic [ref=e86]:
+            - generic [ref=e87]: "Resource Type:"
+            - generic [ref=e88]: Problem Sets
+          - generic [ref=e91]:
+            - generic [ref=e92]:
+              - link "Download file" [ref=e93] [cursor=pointer]:
+                - /url: /courses/18-01sc-single-variable-calculus-fall-2010/e7035a3c1ce003dca5766a3746101695_MIT18_01SCF10_ex01prb.pdf
+                - generic [ref=e95]: pdf
+                - generic [ref=e96]:
+                  - img [ref=e98]
+                  - generic [ref=e99]: 95 kB
+              - generic [ref=e100]: MIT18_01SCF10_ex01prb.pdf
+            - link "Download File" [ref=e103] [cursor=pointer]:
+              - /url: /courses/18-01sc-single-variable-calculus-fall-2010/e7035a3c1ce003dca5766a3746101695_MIT18_01SCF10_ex01prb.pdf
+          - iframe [ref=e106]:
+            
+      - button "Course Info" [expanded] [ref=e107] [cursor=pointer]
+      - generic [ref=e108]:
+        - generic [ref=e109]:
+          - heading "Course Info" [level=2] [ref=e111]
+          - generic [ref=e114]:
+            - generic [ref=e115]:
+              - heading "Instructor" [level=5] [ref=e116]
+              - list [ref=e118]:
+                - listitem [ref=e119]:
+                  - link "Prof. David Jerison" [ref=e120] [cursor=pointer]:
+                    - /url: /search/?q=Prof.+David+Jerison
+            - generic [ref=e121]:
+              - heading "Departments" [level=5] [ref=e122]
+              - list [ref=e124]:
+                - listitem [ref=e125]:
+                  - link "Mathematics" [ref=e126] [cursor=pointer]:
+                    - /url: /search/?d=Mathematics
+            - generic [ref=e127]:
+              - heading "As Taught In" [level=5] [ref=e128]
+              - generic [ref=e129]: Fall 2010
+            - generic [ref=e130]:
+              - heading "Level" [level=5] [ref=e131]
+              - link "Undergraduate" [ref=e133] [cursor=pointer]:
+                - /url: /search/?l=Undergraduate
+        - generic [ref=e134]:
+          - generic [ref=e135]:
+            - heading "Topics" [level=5] [ref=e136]
+            - list [ref=e137]:
+              - listitem [ref=e138]:
+                - generic [ref=e139]:
+                  - button "Mathematics subtopics" [expanded] [ref=e140] [cursor=pointer]:
+                    - generic [ref=e141]: expand_more
+                  - link "Mathematics" [ref=e143] [cursor=pointer]:
+                    - /url: /search/?t=Mathematics
+                - list "Subtopics" [ref=e144]:
+                  - listitem [ref=e145]:
+                    - link "Calculus" [ref=e148] [cursor=pointer]:
+                      - /url: /search/?t=Calculus
+                    - list "Specialties"
+                  - listitem [ref=e149]:
+                    - link "Differential Equations" [ref=e152] [cursor=pointer]:
+                      - /url: /search/?t=Differential+Equations
+                    - list "Specialties"
+          - generic [ref=e153]:
+            - heading "Learning Resource Types" [level=5] [ref=e154]
+            - generic [ref=e156]:
+              - generic [ref=e159]:
+                - generic [ref=e160]: grading
+                - generic [ref=e161]: Exam Solutions
+              - generic [ref=e164]:
+                - generic [ref=e165]: grading
+                - generic [ref=e166]: Exams
+              - generic [ref=e169]:
+                - generic [ref=e170]: notes
+                - generic [ref=e171]: Lecture Notes
+              - generic [ref=e174]:
+                - generic [ref=e175]: theaters
+                - generic [ref=e176]: Lecture Videos
+              - generic [ref=e179]:
+                - generic [ref=e180]: assignment_turned_in
+                - generic [ref=e181]: Problem Set Solutions
+              - generic [ref=e184]:
+                - generic [ref=e185]: assignment
+                - generic [ref=e186]: Problem Sets
+              - generic [ref=e189]:
+                - generic [ref=e190]: theaters
+                - generic [ref=e191]: Problem-solving Videos
+          - separator [ref=e192]
+          - button "Download Course" [ref=e194] [cursor=pointer]:
+            - generic [ref=e195]: Download Course
+  - generic [ref=e197]:
+    - generic [ref=e199]:
+      - generic [ref=e201]:
+        - link "MIT Open Learning" [ref=e202] [cursor=pointer]:
+          - /url: https://openlearning.mit.edu/
+          - img "MIT Open Learning" [ref=e203]
+        - generic [ref=e204]:
+          - generic [ref=e205]: Over 2,500 courses & materials
+          - generic [ref=e206]:
+            - text: Freely sharing knowledge with learners and educators around the world.
+            - link "Learn more" [ref=e207] [cursor=pointer]:
+              - /url: /about
+      - generic [ref=e209]:
+        - link "facebook" [ref=e211] [cursor=pointer]:
+          - /url: https://www.facebook.com/MITOCW
+          - img "facebook" [ref=e212]
+        - link "instagram" [ref=e214] [cursor=pointer]:
+          - /url: https://www.instagram.com/mitocw
+          - img "instagram" [ref=e215]
+        - link "x (formerly twitter)" [ref=e217] [cursor=pointer]:
+          - /url: https://twitter.com/MITOCW
+          - img "x (formerly twitter)" [ref=e218]
+        - link "youtube" [ref=e220] [cursor=pointer]:
+          - /url: https://www.youtube.com/mitocw
+          - img "youtube" [ref=e221]
+        - link "linkedin" [ref=e223] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/mit-opencourseware/
+          - img "linkedin" [ref=e224]
+        - link "bluesky" [ref=e226] [cursor=pointer]:
+          - /url: https://bsky.app/profile/mitocw.bsky.social
+          - img "bluesky" [ref=e227]
+        - link "mastodon" [ref=e229] [cursor=pointer]:
+          - /url: https://mastodon.social/@mitocw
+          - img "mastodon" [ref=e230]
+    - generic [ref=e232]:
+      - generic [ref=e234]:
+        - generic [ref=e235]: © 2001–2026 Massachusetts Institute of Technology
+        - link "Accessibility" [ref=e237] [cursor=pointer]:
+          - /url: https://accessibility.mit.edu
+        - link "Creative Commons License" [ref=e239] [cursor=pointer]:
+          - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+        - link "Terms and Conditions" [ref=e241] [cursor=pointer]:
+          - /url: /pages/privacy-and-terms-of-use/
+      - generic [ref=e244]:
+        - text: "Proud member of:"
+        - link "Open Education Global" [ref=e245] [cursor=pointer]:
+          - /url: https://www.oeglobal.org/
+          - img "Open Education Global" [ref=e246]

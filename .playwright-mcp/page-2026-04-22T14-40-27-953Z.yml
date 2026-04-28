@@ -1,0 +1,271 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down expand_more expand_more expand_more
+    - generic [ref=e5]:
+      - link "MIT OpenCourseWare" [ref=e8] [cursor=pointer]:
+        - /url: /
+        - img "MIT OpenCourseWare" [ref=e9]
+      - generic [ref=e10]:
+        - link "search" [ref=e11] [cursor=pointer]:
+          - /url: /search/
+          - generic [ref=e12]: search
+        - link "Give Now - Donate to MIT OpenCourseWare" [ref=e13] [cursor=pointer]:
+          - /url: https://giving.mit.edu/give/to/ocw/?utm_source=ocw&utm_medium=homepage_banner&utm_campaign=nextgen_home
+          - generic [ref=e14]: GIVE NOW
+        - link "about ocw" [ref=e15] [cursor=pointer]:
+          - /url: /about
+        - link "help & faqs" [ref=e16] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us
+        - link "contact us" [ref=e17] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us/requests/new
+  - generic [ref=e21]:
+    - text: 8.01SC | Fall 2016 | Undergraduate
+    - heading "Classical Mechanics" [level=1] [ref=e22]:
+      - link "Classical Mechanics" [ref=e23] [cursor=pointer]:
+        - /url: /courses/8-01sc-classical-mechanics-fall-2016/
+  - generic [ref=e25]:
+    - navigation "Course materials" [ref=e29]:
+      - list [ref=e30]:
+        - listitem [ref=e31]:
+          - generic [ref=e32]:
+            - link "Syllabus" [ref=e34] [cursor=pointer]:
+              - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/syllabus/
+            - button "Subsections for Syllabus" [ref=e35] [cursor=pointer]:
+              - generic [ref=e36]: keyboard_arrow_down
+        - listitem [ref=e37]:
+          - link "Online Textbook" [ref=e40] [cursor=pointer]:
+            - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/online-textbook/
+        - listitem [ref=e41]:
+          - link "Readings" [ref=e44] [cursor=pointer]:
+            - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/readings/
+        - listitem [ref=e45]:
+          - link "Assignments" [ref=e48] [cursor=pointer]:
+            - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/assignments/
+        - listitem [ref=e49]:
+          - generic [ref=e50]:
+            - 'link "Review: Vectors" [ref=e52] [cursor=pointer]':
+              - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/review-vectors/
+            - 'button "Subsections for Review: Vectors" [ref=e53] [cursor=pointer]':
+              - generic [ref=e54]: keyboard_arrow_down
+        - listitem [ref=e55]:
+          - generic [ref=e56]:
+            - 'link "Week 1: Kinematics" [ref=e58] [cursor=pointer]':
+              - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-1-kinematics/
+            - 'button "Subsections for Week 1: Kinematics" [ref=e59] [cursor=pointer]':
+              - generic [ref=e60]: keyboard_arrow_down
+        - listitem [ref=e61]:
+          - generic [ref=e62]:
+            - 'link "Week 2: Newton''s Laws" [ref=e64] [cursor=pointer]':
+              - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-2-newtons-laws/
+            - 'button "Subsections for Week 2: Newton''s Laws" [ref=e65] [cursor=pointer]':
+              - generic [ref=e66]: keyboard_arrow_down
+        - listitem [ref=e67]:
+          - generic [ref=e68]:
+            - 'link "Week 3: Circular Motion" [ref=e70] [cursor=pointer]':
+              - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-3-circular-motion/
+            - 'button "Subsections for Week 3: Circular Motion" [ref=e71] [cursor=pointer]':
+              - generic [ref=e72]: keyboard_arrow_down
+        - listitem [ref=e73]:
+          - generic [ref=e74]:
+            - 'link "Week 4: Drag Forces, Constraints and Continuous Systems" [ref=e76] [cursor=pointer]':
+              - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-4-drag-forces-constraints-and-continuous-systems/
+            - 'button "Subsections for Week 4: Drag Forces, Constraints and Continuous Systems" [ref=e77] [cursor=pointer]':
+              - generic [ref=e78]: keyboard_arrow_down
+        - listitem [ref=e79]:
+          - generic [ref=e80]:
+            - 'link "Week 5: Momentum and Impulse" [ref=e82] [cursor=pointer]':
+              - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-5-momentum-and-impulse/
+            - 'button "Subsections for Week 5: Momentum and Impulse" [ref=e83] [cursor=pointer]':
+              - generic [ref=e84]: keyboard_arrow_down
+        - listitem [ref=e85]:
+          - generic [ref=e86]:
+            - 'link "Week 6: Continuous Mass Transfer" [ref=e88] [cursor=pointer]':
+              - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-6-continuous-mass-transfer/
+            - 'button "Subsections for Week 6: Continuous Mass Transfer" [ref=e89] [cursor=pointer]':
+              - generic [ref=e90]: keyboard_arrow_down
+        - listitem [ref=e91]:
+          - generic [ref=e92]:
+            - 'link "Week 7: Kinetic Energy and Work" [ref=e94] [cursor=pointer]':
+              - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-7-kinetic-energy-and-work/
+            - 'button "Subsections for Week 7: Kinetic Energy and Work" [ref=e95] [cursor=pointer]':
+              - generic [ref=e96]: keyboard_arrow_down
+        - listitem [ref=e97]:
+          - generic [ref=e98]:
+            - 'link "Week 8: Potential Energy and Energy Conservation" [ref=e100] [cursor=pointer]':
+              - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-8-potential-energy-and-energy-conservation/
+            - 'button "Subsections for Week 8: Potential Energy and Energy Conservation" [ref=e101] [cursor=pointer]':
+              - generic [ref=e102]: keyboard_arrow_down
+        - listitem [ref=e103]:
+          - generic [ref=e104]:
+            - 'link "Week 9: Collision Theory" [ref=e106] [cursor=pointer]':
+              - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-9-collision-theory/
+            - 'button "Subsections for Week 9: Collision Theory" [ref=e107] [cursor=pointer]':
+              - generic [ref=e108]: keyboard_arrow_down
+        - listitem [ref=e109]:
+          - generic [ref=e110]:
+            - 'link "Week 10: Rotational Motion" [ref=e112] [cursor=pointer]':
+              - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-10-rotational-motion/
+            - 'button "Subsections for Week 10: Rotational Motion" [ref=e113] [cursor=pointer]':
+              - generic [ref=e114]: keyboard_arrow_down
+        - listitem [ref=e115]:
+          - generic [ref=e116]:
+            - 'link "Week 11: Angular Momentum" [ref=e118] [cursor=pointer]':
+              - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-11-angular-momentum/
+            - 'button "Subsections for Week 11: Angular Momentum" [ref=e119] [cursor=pointer]':
+              - generic [ref=e120]: keyboard_arrow_down
+        - listitem [ref=e121]:
+          - generic [ref=e122]:
+            - 'link "Week 12: Rotations and Translation - Rolling" [ref=e124] [cursor=pointer]':
+              - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-12-rotations-and-translation-rolling/
+            - 'button "Subsections for Week 12: Rotations and Translation - Rolling" [ref=e125] [cursor=pointer]':
+              - generic [ref=e126]: keyboard_arrow_down
+    - generic [ref=e130]:
+      - generic [ref=e132]:
+        - banner [ref=e134]:
+          - generic [ref=e136]:
+            - generic [ref=e137]: Assignments
+            - heading "8.01 Classical Mechanics Pset 2" [level=2] [ref=e138]
+        - generic [ref=e139]:
+          - generic [ref=e140]:
+            - generic [ref=e141]: "Description:"
+            - paragraph [ref=e143]: This file contains information regarding classical mechanics problem set 2.
+          - generic [ref=e144]:
+            - generic [ref=e145]: "Resource Type:"
+            - generic [ref=e146]: Assignments
+          - generic [ref=e149]:
+            - generic [ref=e150]:
+              - link "Download file" [ref=e151] [cursor=pointer]:
+                - /url: /courses/8-01sc-classical-mechanics-fall-2016/1ebafbf9c9cca8e1ab191ad5ad9026e0_MIT8_01F16_pset2.pdf
+                - generic [ref=e153]: pdf
+                - generic [ref=e154]:
+                  - img [ref=e156]
+                  - generic [ref=e157]: 383 kB
+              - generic [ref=e158]: 8.01 Classical Mechanics Pset 2
+            - link "Download File" [ref=e161] [cursor=pointer]:
+              - /url: /courses/8-01sc-classical-mechanics-fall-2016/1ebafbf9c9cca8e1ab191ad5ad9026e0_MIT8_01F16_pset2.pdf
+          - iframe [ref=e164]:
+            
+      - button "Course Info" [expanded] [ref=e165] [cursor=pointer]
+      - generic [ref=e166]:
+        - generic [ref=e167]:
+          - heading "Course Info" [level=2] [ref=e169]
+          - generic [ref=e172]:
+            - generic [ref=e173]:
+              - heading "Instructors" [level=5] [ref=e174]
+              - generic [ref=e176]:
+                - link "expand_more" [ref=e177] [cursor=pointer]:
+                  - /url: "#partial-collapse-container_instructors"
+                  - generic [ref=e179]: expand_more
+                - list [ref=e181]:
+                  - listitem [ref=e182]:
+                    - link "Prof. Deepto Chakrabarty" [ref=e183] [cursor=pointer]:
+                      - /url: /search/?q=Prof.+Deepto+Chakrabarty
+                  - listitem [ref=e184]:
+                    - link "Dr. Peter Dourmashkin" [ref=e185] [cursor=pointer]:
+                      - /url: /search/?q=Dr.+Peter+Dourmashkin
+                  - listitem [ref=e186]:
+                    - link "Dr. Michelle Tomasik" [ref=e187] [cursor=pointer]:
+                      - /url: /search/?q=Dr.+Michelle+Tomasik
+                  - listitem [ref=e188]:
+                    - link "Prof. Anna Frebel" [ref=e189] [cursor=pointer]:
+                      - /url: /search/?q=Prof.+Anna+Frebel
+                  - listitem [ref=e190]:
+                    - link "Prof. Vladan Vuletic" [ref=e191] [cursor=pointer]:
+                      - /url: /search/?q=Prof.+Vladan+Vuletic
+            - generic [ref=e193]:
+              - heading "Departments" [level=5] [ref=e194]
+              - list [ref=e196]:
+                - listitem [ref=e197]:
+                  - link "Physics" [ref=e198] [cursor=pointer]:
+                    - /url: /search/?d=Physics
+            - generic [ref=e199]:
+              - heading "As Taught In" [level=5] [ref=e200]
+              - generic [ref=e201]: Fall 2016
+            - generic [ref=e202]:
+              - heading "Level" [level=5] [ref=e203]
+              - link "Undergraduate" [ref=e205] [cursor=pointer]:
+                - /url: /search/?l=Undergraduate
+        - generic [ref=e206]:
+          - generic [ref=e207]:
+            - heading "Topics" [level=5] [ref=e208]
+            - list [ref=e209]:
+              - listitem [ref=e210]:
+                - generic [ref=e211]:
+                  - button "Science subtopics" [expanded] [ref=e212] [cursor=pointer]:
+                    - generic [ref=e213]: expand_more
+                  - link "Science" [ref=e215] [cursor=pointer]:
+                    - /url: /search/?t=Science
+                - list "Subtopics" [ref=e216]:
+                  - listitem [ref=e217]:
+                    - generic [ref=e218]:
+                      - button "Physics specialties" [expanded] [ref=e219] [cursor=pointer]:
+                        - generic [ref=e220]: expand_more
+                      - link "Physics" [ref=e222] [cursor=pointer]:
+                        - /url: /search/?t=Physics
+                    - list "Specialties" [ref=e223]:
+                      - listitem [ref=e224]:
+                        - link "Classical Mechanics" [ref=e226] [cursor=pointer]:
+                          - /url: /search/?t=Classical+Mechanics
+          - generic [ref=e227]:
+            - heading "Learning Resource Types" [level=5] [ref=e228]
+            - generic [ref=e230]:
+              - generic [ref=e233]:
+                - generic [ref=e234]: theaters
+                - generic [ref=e235]: Lecture Videos
+              - generic [ref=e238]:
+                - generic [ref=e239]: menu_book
+                - generic [ref=e240]: Open Textbooks
+              - generic [ref=e243]:
+                - generic [ref=e244]: assignment
+                - generic [ref=e245]: Problem Sets
+          - separator [ref=e246]
+          - button "Download Course" [ref=e248] [cursor=pointer]:
+            - generic [ref=e249]: Download Course
+  - generic [ref=e251]:
+    - generic [ref=e253]:
+      - generic [ref=e255]:
+        - link "MIT Open Learning" [ref=e256] [cursor=pointer]:
+          - /url: https://openlearning.mit.edu/
+          - img "MIT Open Learning" [ref=e257]
+        - generic [ref=e258]:
+          - generic [ref=e259]: Over 2,500 courses & materials
+          - generic [ref=e260]:
+            - text: Freely sharing knowledge with learners and educators around the world.
+            - link "Learn more" [ref=e261] [cursor=pointer]:
+              - /url: /about
+      - generic [ref=e263]:
+        - link "facebook" [ref=e265] [cursor=pointer]:
+          - /url: https://www.facebook.com/MITOCW
+          - img "facebook" [ref=e266]
+        - link "instagram" [ref=e268] [cursor=pointer]:
+          - /url: https://www.instagram.com/mitocw
+          - img "instagram" [ref=e269]
+        - link "x (formerly twitter)" [ref=e271] [cursor=pointer]:
+          - /url: https://twitter.com/MITOCW
+          - img "x (formerly twitter)" [ref=e272]
+        - link "youtube" [ref=e274] [cursor=pointer]:
+          - /url: https://www.youtube.com/mitocw
+          - img "youtube" [ref=e275]
+        - link "linkedin" [ref=e277] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/mit-opencourseware/
+          - img "linkedin" [ref=e278]
+        - link "bluesky" [ref=e280] [cursor=pointer]:
+          - /url: https://bsky.app/profile/mitocw.bsky.social
+          - img "bluesky" [ref=e281]
+        - link "mastodon" [ref=e283] [cursor=pointer]:
+          - /url: https://mastodon.social/@mitocw
+          - img "mastodon" [ref=e284]
+    - generic [ref=e286]:
+      - generic [ref=e288]:
+        - generic [ref=e289]: © 2001–2026 Massachusetts Institute of Technology
+        - link "Accessibility" [ref=e291] [cursor=pointer]:
+          - /url: https://accessibility.mit.edu
+        - link "Creative Commons License" [ref=e293] [cursor=pointer]:
+          - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+        - link "Terms and Conditions" [ref=e295] [cursor=pointer]:
+          - /url: /pages/privacy-and-terms-of-use/
+      - generic [ref=e298]:
+        - text: "Proud member of:"
+        - link "Open Education Global" [ref=e299] [cursor=pointer]:
+          - /url: https://www.oeglobal.org/
+          - img "Open Education Global" [ref=e300]

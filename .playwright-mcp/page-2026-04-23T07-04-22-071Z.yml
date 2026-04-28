@@ -1,0 +1,21 @@
+- generic [ref=e2]:
+  - generic [ref=e4]: Page Not Found
+  - generic [ref=e6]:
+    - heading "Sorry, the page you requested was not found." [level=3] [ref=e7]
+    - paragraph [ref=e8]: "If you are trying to access OCW content from a saved bookmark or from a link from another website:"
+    - list [ref=e9]:
+      - listitem [ref=e10]:
+        - text: The OCW content may have been updated to a new version, which you can find by
+        - link "searching" [ref=e11] [cursor=pointer]:
+          - /url: /search/
+        - text: for the course number or title.
+      - listitem [ref=e12]:
+        - text: The OCW content may have been retired by request of MIT departments and faculty. Retired and prior versions no longer on the live OCW website can be found in our
+        - link "DSpace archive" [ref=e13] [cursor=pointer]:
+          - /url: https://dspace.mit.edu/handle/1721.1/33971
+        - text: .
+    - text: If you still can't find what you're seeking, please
+    - link "contact us" [ref=e14] [cursor=pointer]:
+      - /url: https://mitocw.zendesk.com/hc/en-us/requests/new
+    - text: for help.
+    - paragraph

@@ -1,0 +1,8 @@
+.venv/
+.env
+downloads/
+state.json
+__pycache__/
+*.pyc
+.omni
+omnitype.txt

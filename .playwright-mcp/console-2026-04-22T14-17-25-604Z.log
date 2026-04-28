@@ -1,0 +1,2 @@
+[     119ms] [LOG] JQMIGRATE: Migrate is installed, version 3.4.1 @ https://illustrativemathematics.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1:1
+[     385ms] [WARNING] Hotjar not launching due to suspicious userAgent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36 @ https://static.hotjar.com/c/hotjar-3860653.js?sv=5:2

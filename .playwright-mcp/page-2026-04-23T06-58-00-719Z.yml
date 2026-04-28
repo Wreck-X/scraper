@@ -1,0 +1,508 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e4]:
+      - link "MIT OpenCourseWare" [ref=e7] [cursor=pointer]:
+        - /url: /
+        - img "MIT OpenCourseWare" [ref=e8]
+      - generic [ref=e9]:
+        - link "Give Now - Donate to MIT OpenCourseWare" [ref=e10] [cursor=pointer]:
+          - /url: https://giving.mit.edu/give/to/ocw/?utm_source=ocw&utm_medium=homepage_banner&utm_campaign=nextgen_home
+          - generic [ref=e11]: GIVE NOW
+        - link "about ocw" [ref=e12] [cursor=pointer]:
+          - /url: /about
+        - link "help & faqs" [ref=e13] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us
+        - link "contact us" [ref=e14] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us/requests/new
+    - generic [ref=e16]:
+      - generic [ref=e17]:
+        - generic [ref=e18]: Discover courses, materials, & teaching resources
+        - generic [ref=e19]:
+          - generic [ref=e21]:
+            - textbox "Search" [ref=e22]
+            - button "Search" [ref=e23] [cursor=pointer]
+          - generic [ref=e24]: OR
+          - link "Explore" [ref=e25] [cursor=pointer]:
+            - /url: /search/
+        - generic [ref=e26]:
+          - generic [ref=e27]:
+            - generic [ref=e28]: Are you new to OCW?
+            - link "Get Started" [ref=e29] [cursor=pointer]:
+              - /url: /pages/get-started
+          - generic [ref=e30]:
+            - generic [ref=e31]: Looking for teaching materials?
+            - link "Educators Start Here" [ref=e32] [cursor=pointer]:
+              - /url: /educator
+      - generic [ref=e33]:
+        - heading "Unlocking knowledge, Empowering Minds." [level=2] [ref=e34]:
+          - text: Unlocking knowledge,
+          - text: Empowering Minds.
+        - generic [ref=e35]:
+          - text: Free lecture notes, exams, and videos from MIT.
+          - text: No registration required.
+        - link "Learn More about the OCW mission" [ref=e36] [cursor=pointer]:
+          - /url: /about
+    - generic [ref=e37]:
+      - list [ref=e38]:
+        - listitem [ref=e39] [cursor=pointer]
+        - listitem [ref=e40] [cursor=pointer]
+        - listitem [ref=e41] [cursor=pointer]
+      - generic [ref=e42]:
+        - button "Previous" [ref=e43] [cursor=pointer]:
+          - generic [ref=e44]: keyboard_arrow_left
+          - generic [ref=e45]: Previous
+        - generic [ref=e50]:
+          - 'heading "MIT Learn: \"a whole new front door to the Institute\"" [level=2] [ref=e51]'
+          - heading "Connect with all of MIT’s lifelong learning opportunities" [level=3] [ref=e52]
+          - link "Explore MIT Learn" [ref=e53] [cursor=pointer]:
+            - /url: https://learn.mit.edu/
+        - button "Next" [ref=e54] [cursor=pointer]:
+          - generic [ref=e55]: keyboard_arrow_right
+          - generic [ref=e56]: Next
+    - generic [ref=e57]:
+      - generic [ref=e60]:
+        - generic [ref=e61]:
+          - heading "Featured Courses" [level=2] [ref=e62]
+          - generic [ref=e63]:
+            - button "keyboard_arrow_left Previous" [ref=e64] [cursor=pointer]:
+              - generic [ref=e65]: keyboard_arrow_left
+              - text: Previous
+            - button "Next keyboard_arrow_right" [ref=e66] [cursor=pointer]:
+              - text: Next
+              - generic [ref=e67]: keyboard_arrow_right
+        - generic [ref=e69]:
+          - generic [ref=e71]:
+            - link [ref=e72] [cursor=pointer]:
+              - /url: /courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/
+            - generic [ref=e73]:
+              - generic [ref=e74]:
+                - text: RES.16-002 |
+                - link "Non-Credit" [ref=e75] [cursor=pointer]:
+                  - /url: /search/?l=Non-Credit
+              - link "How to CAD Almost Anything" [ref=e78] [cursor=pointer]:
+                - /url: /courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/
+              - generic [ref=e79]:
+                - text: "Instructor:"
+                - link "Andy G. Eskenazi" [ref=e80] [cursor=pointer]:
+                  - /url: /search/?q=Andy+G.+Eskenazi
+              - generic [ref=e81]:
+                - text: "Topics:"
+                - link "Engineering" [ref=e82] [cursor=pointer]:
+                  - /url: /search/?t=Engineering
+                - text: ","
+                - link "Aerospace Engineering" [ref=e83] [cursor=pointer]:
+                  - /url: /search/?t=Aerospace+Engineering
+                - text: ","
+                - link "Mechanical Engineering" [ref=e84] [cursor=pointer]:
+                  - /url: /search/?t=Mechanical+Engineering
+          - generic [ref=e86]:
+            - link [ref=e87] [cursor=pointer]:
+              - /url: /courses/res-10-001-making-science-and-engineering-pictures-a-practical-guide-to-presenting-your-work-spring-2026/
+            - generic [ref=e88]:
+              - generic [ref=e89]:
+                - text: RES.10-001 |
+                - link "Undergraduate" [ref=e90] [cursor=pointer]:
+                  - /url: /search/?l=Undergraduate
+              - 'link "Making Science and Engineering Pictures: A Practical Guide to Presenting Your Work" [ref=e93] [cursor=pointer]':
+                - /url: /courses/res-10-001-making-science-and-engineering-pictures-a-practical-guide-to-presenting-your-work-spring-2026/
+              - generic [ref=e94]:
+                - text: "Instructor:"
+                - link "Felice C. Frankel" [ref=e95] [cursor=pointer]:
+                  - /url: /search/?q=Felice+C.+Frankel
+              - generic [ref=e96]:
+                - text: "Topics:"
+                - link "Engineering" [ref=e97] [cursor=pointer]:
+                  - /url: /search/?t=Engineering
+                - text: ","
+                - link "Computer Science" [ref=e98] [cursor=pointer]:
+                  - /url: /search/?t=Computer+Science
+                - text: ","
+                - link "Artificial Intelligence" [ref=e99] [cursor=pointer]:
+                  - /url: /search/?t=Artificial+Intelligence
+          - generic [ref=e101]:
+            - link [ref=e102] [cursor=pointer]:
+              - /url: /courses/es-010-chemistry-of-sports-spring-2013/
+            - generic [ref=e103]:
+              - generic [ref=e104]:
+                - text: ES.010 |
+                - link "Undergraduate" [ref=e105] [cursor=pointer]:
+                  - /url: /search/?l=Undergraduate
+              - link "Chemistry of Sports" [ref=e108] [cursor=pointer]:
+                - /url: /courses/es-010-chemistry-of-sports-spring-2013/
+              - generic [ref=e109]:
+                - text: "Instructors:"
+                - link "Dr. Patricia Christie" [ref=e110] [cursor=pointer]:
+                  - /url: /search/?q=Dr.+Patricia+Christie
+                - text: ","
+                - link "Mr. Steve Lyons" [ref=e111] [cursor=pointer]:
+                  - /url: /search/?q=Mr.+Steve+Lyons
+              - generic [ref=e112]:
+                - text: "Topics:"
+                - link "Health and Medicine" [ref=e113] [cursor=pointer]:
+                  - /url: /search/?t=Health+and+Medicine
+                - text: ","
+                - link "Anatomy and Physiology" [ref=e114] [cursor=pointer]:
+                  - /url: /search/?t=Anatomy+and+Physiology
+                - text: ","
+                - link "Health and Exercise Science" [ref=e115] [cursor=pointer]:
+                  - /url: /search/?t=Health+and+Exercise+Science
+          - generic [ref=e117]:
+            - link [ref=e118] [cursor=pointer]:
+              - /url: /courses/21m-s53-chinese-popular-musics-in-dialogue-spring-2014/
+            - generic [ref=e119]:
+              - generic [ref=e120]:
+                - text: 21M.S53 |
+                - link "Undergraduate" [ref=e121] [cursor=pointer]:
+                  - /url: /search/?l=Undergraduate
+              - link "Chinese Popular Musics in Dialogue" [ref=e124] [cursor=pointer]:
+                - /url: /courses/21m-s53-chinese-popular-musics-in-dialogue-spring-2014/
+              - generic [ref=e125]:
+                - text: "Instructor:"
+                - link "Dr. Meredith Schweig" [ref=e126] [cursor=pointer]:
+                  - /url: /search/?q=Dr.+Meredith+Schweig
+              - generic [ref=e127]:
+                - text: "Topics:"
+                - link "Fine Arts" [ref=e128] [cursor=pointer]:
+                  - /url: /search/?t=Fine+Arts
+                - text: ","
+                - link "Music" [ref=e129] [cursor=pointer]:
+                  - /url: /search/?t=Music
+                - text: ","
+                - link "Music History" [ref=e130] [cursor=pointer]:
+                  - /url: /search/?t=Music+History
+      - generic [ref=e131]:
+        - heading "Discover Collections" [level=2] [ref=e132]
+        - generic [ref=e133]:
+          - paragraph [ref=e134]: "OCW offers course content and materials related to a wide range of collections. Below are some topics available for you to explore:"
+          - generic [ref=e135]:
+            - link "Africana Studies" [ref=e136] [cursor=pointer]:
+              - /url: /collections/africana-studies/
+              - paragraph [ref=e138]: Africana Studies
+            - link "Energy" [ref=e139] [cursor=pointer]:
+              - /url: /collections/energy/
+              - paragraph [ref=e141]: Energy
+            - link "Entrepreneurship" [ref=e142] [cursor=pointer]:
+              - /url: /collections/entrepreneurship/
+              - paragraph [ref=e144]: Entrepreneurship
+            - link "Environment & Sustainability" [ref=e145] [cursor=pointer]:
+              - /url: /collections/environment/
+              - paragraph [ref=e147]: Environment & Sustainability
+            - link "Introductory Programming" [ref=e148] [cursor=pointer]:
+              - /url: /collections/introductory-programming/
+              - paragraph [ref=e150]: Introductory Programming
+            - link "Introductory Science and Math" [ref=e151] [cursor=pointer]:
+              - /url: /collections/introductory-science-and-math/
+              - paragraph [ref=e153]: Introductory Science and Math
+            - link "MBA First-Semester Core" [ref=e154] [cursor=pointer]:
+              - /url: /collections/sloan-mba-first-semester-core/
+              - paragraph [ref=e156]: MBA First-Semester Core
+            - link "MIT Open Learning Library" [ref=e157] [cursor=pointer]:
+              - /url: /collections/mit-open-learning-library/
+              - paragraph [ref=e159]: MIT Open Learning Library
+            - link "OCW Scholar" [ref=e160] [cursor=pointer]:
+              - /url: /collections/ocw-scholar/
+              - paragraph [ref=e162]: OCW Scholar
+            - link "Transportation" [ref=e163] [cursor=pointer]:
+              - /url: /collections/transportation/
+              - paragraph [ref=e165]: Transportation
+      - generic [ref=e168]:
+        - generic [ref=e169]:
+          - heading "New Courses" [level=2] [ref=e170]
+          - generic [ref=e171]:
+            - button "keyboard_arrow_left Previous" [ref=e172] [cursor=pointer]:
+              - generic [ref=e173]: keyboard_arrow_left
+              - text: Previous
+            - button "Next keyboard_arrow_right" [ref=e174] [cursor=pointer]:
+              - text: Next
+              - generic [ref=e175]: keyboard_arrow_right
+        - generic [ref=e177]:
+          - generic [ref=e179]:
+            - link [ref=e180] [cursor=pointer]:
+              - /url: /courses/6-s890-topics-in-multiagent-learning-fall-2024/
+            - generic [ref=e181]:
+              - generic [ref=e182]:
+                - text: 6.S890 |
+                - link "Graduate" [ref=e183] [cursor=pointer]:
+                  - /url: /search/?l=Graduate
+              - link "Topics in Multiagent Learning" [ref=e186] [cursor=pointer]:
+                - /url: /courses/6-s890-topics-in-multiagent-learning-fall-2024/
+              - generic [ref=e187]:
+                - text: "Instructor:"
+                - link "Prof. Gabriele Farina" [ref=e188] [cursor=pointer]:
+                  - /url: /search/?q=Prof.+Gabriele+Farina
+              - generic [ref=e189]:
+                - text: "Topics:"
+                - link "Engineering" [ref=e190] [cursor=pointer]:
+                  - /url: /search/?t=Engineering
+                - text: ","
+                - link "Computer Science" [ref=e191] [cursor=pointer]:
+                  - /url: /search/?t=Computer+Science
+                - text: ","
+                - link "Artificial Intelligence" [ref=e192] [cursor=pointer]:
+                  - /url: /search/?t=Artificial+Intelligence
+          - generic [ref=e194]:
+            - link [ref=e195] [cursor=pointer]:
+              - /url: /courses/6-7220j-nonlinear-optimization-spring-2025/
+            - generic [ref=e196]:
+              - generic [ref=e197]:
+                - text: 6.7220J |
+                - link "Graduate" [ref=e198] [cursor=pointer]:
+                  - /url: /search/?l=Graduate
+              - link "Nonlinear Optimization" [ref=e201] [cursor=pointer]:
+                - /url: /courses/6-7220j-nonlinear-optimization-spring-2025/
+              - generic [ref=e202]:
+                - text: "Instructor:"
+                - link "Prof. Gabriele Farina" [ref=e203] [cursor=pointer]:
+                  - /url: /search/?q=Prof.+Gabriele+Farina
+              - generic [ref=e204]:
+                - text: "Topics:"
+                - link "Engineering" [ref=e205] [cursor=pointer]:
+                  - /url: /search/?t=Engineering
+                - text: ","
+                - link "Computer Science" [ref=e206] [cursor=pointer]:
+                  - /url: /search/?t=Computer+Science
+                - text: ","
+                - link "Theory of Computation" [ref=e207] [cursor=pointer]:
+                  - /url: /search/?t=Theory+of+Computation
+          - generic [ref=e209]:
+            - link [ref=e210] [cursor=pointer]:
+              - /url: /courses/4-241j-the-making-of-cities-spring-2025/
+            - generic [ref=e211]:
+              - generic [ref=e212]:
+                - text: 4.241J |
+                - link "Graduate" [ref=e213] [cursor=pointer]:
+                  - /url: /search/?l=Graduate
+              - link "The Making of Cities" [ref=e216] [cursor=pointer]:
+                - /url: /courses/4-241j-the-making-of-cities-spring-2025/
+              - generic [ref=e217]:
+                - text: "Instructor:"
+                - link "Dr. Roi Salgueiro Barrio" [ref=e218] [cursor=pointer]:
+                  - /url: /search/?q=Dr.+Roi+Salgueiro+Barrio
+              - generic [ref=e219]:
+                - text: "Topics:"
+                - link "Fine Arts" [ref=e220] [cursor=pointer]:
+                  - /url: /search/?t=Fine+Arts
+                - text: ","
+                - link "Architecture" [ref=e221] [cursor=pointer]:
+                  - /url: /search/?t=Architecture
+                - text: ","
+                - link "Social Science" [ref=e222] [cursor=pointer]:
+                  - /url: /search/?t=Social+Science
+          - generic [ref=e224]:
+            - link [ref=e225] [cursor=pointer]:
+              - /url: /courses/21h-151-dynastic-china-fall-2024/
+            - generic [ref=e226]:
+              - generic [ref=e227]:
+                - text: 21H.151 |
+                - link "Undergraduate" [ref=e228] [cursor=pointer]:
+                  - /url: /search/?l=Undergraduate
+              - link "Dynastic China" [ref=e231] [cursor=pointer]:
+                - /url: /courses/21h-151-dynastic-china-fall-2024/
+              - generic [ref=e232]:
+                - text: "Instructor:"
+                - link "Prof. Tristan G. Brown" [ref=e233] [cursor=pointer]:
+                  - /url: /search/?q=Prof.+Tristan+G.+Brown
+              - generic [ref=e234]:
+                - text: "Topics:"
+                - link "Humanities" [ref=e235] [cursor=pointer]:
+                  - /url: /search/?t=Humanities
+                - text: ","
+                - link "History" [ref=e236] [cursor=pointer]:
+                  - /url: /search/?t=History
+                - text: ","
+                - link "Asian History" [ref=e237] [cursor=pointer]:
+                  - /url: /search/?t=Asian+History
+      - generic [ref=e239]:
+        - generic [ref=e240]:
+          - heading "Your Donation Makes a Difference" [level=2] [ref=e241]
+          - generic [ref=e242]:
+            - link "Learn more" [ref=e243] [cursor=pointer]:
+              - /url: /pages/why-give
+            - text: about how you can help MIT OpenCourseWare share knowledge with the world.
+        - link "Give Now - Donate to MIT OpenCourseWare" [ref=e245] [cursor=pointer]:
+          - /url: https://giving.mit.edu/give/to/ocw/?utm_source=ocw&utm_medium=homepage_banner&utm_campaign=nextgen_home
+          - generic [ref=e246]: GIVE NOW
+      - generic [ref=e247]:
+        - heading "OCW News" [level=2] [ref=e248]
+        - generic [ref=e249]:
+          - 'link "March 24, 2026 Call for Proposals: OEGlobal 2026" [ref=e251] [cursor=pointer]':
+            - /url: https://www.ocw-openmatters.org/2026/03/24/call-for-proposals-oeglobal-26/?utm_source=rss&utm_medium=rss&utm_campaign=call-for-proposals-oeglobal-26
+            - generic [ref=e253]:
+              - generic [ref=e254]: March 24, 2026
+              - 'heading "Call for Proposals: OEGlobal 2026" [level=3] [ref=e255]'
+          - generic [ref=e256]:
+            - link "20 Years of OCW in Japan March 11, 2026" [ref=e257] [cursor=pointer]:
+              - /url: https://www.ocw-openmatters.org/2026/03/11/20-years-of-ocw-in-japan/?utm_source=rss&utm_medium=rss&utm_campaign=20-years-of-ocw-in-japan
+              - generic [ref=e259]:
+                - heading "20 Years of OCW in Japan" [level=3] [ref=e261]
+                - generic [ref=e262]: March 11, 2026
+            - 'link "Voices from the Field: Key Learnings from Collaborations February 18, 2026" [ref=e263] [cursor=pointer]':
+              - /url: https://www.ocw-openmatters.org/2026/02/18/voices-from-the-field-key-learnings-from-collaborations/?utm_source=rss&utm_medium=rss&utm_campaign=voices-from-the-field-key-learnings-from-collaborations
+              - generic [ref=e265]:
+                - 'heading "Voices from the Field: Key Learnings from Collaborations" [level=3] [ref=e267]'
+                - generic [ref=e268]: February 18, 2026
+            - 'link "Voices from the Field: Collaborations Across Higher … February 18, 2026" [ref=e269] [cursor=pointer]':
+              - /url: https://www.ocw-openmatters.org/2026/02/18/voices-from-the-field-collaborations-across-higher-education-sectors/?utm_source=rss&utm_medium=rss&utm_campaign=voices-from-the-field-collaborations-across-higher-education-sectors
+              - generic [ref=e271]:
+                - 'heading "Voices from the Field: Collaborations Across Higher …" [level=3] [ref=e273]'
+                - generic [ref=e274]: February 18, 2026
+            - 'link "Voices from the Field: Collaborating with Community Colleges … February 18, 2026" [ref=e275] [cursor=pointer]':
+              - /url: https://www.ocw-openmatters.org/2026/02/18/voices-from-the-field-collaborating-with-community-colleges-to-amplify-the-power-of-open/?utm_source=rss&utm_medium=rss&utm_campaign=voices-from-the-field-collaborating-with-community-colleges-to-amplify-the-power-of-open
+              - generic [ref=e277]:
+                - 'heading "Voices from the Field: Collaborating with Community Colleges …" [level=3] [ref=e279]'
+                - generic [ref=e280]: February 18, 2026
+        - link "View All News Stories" [ref=e283] [cursor=pointer]:
+          - /url: https://www.ocw-openmatters.org/
+      - generic [ref=e284]:
+        - generic [ref=e286]:
+          - generic [ref=e287]:
+            - heading "OpenCourseWare Stories" [level=2] [ref=e288]
+            - paragraph [ref=e289]: Stories from the OpenCourseWare community reflect the profound impact of sharing knowledge and the transformative power of open education.
+          - generic [ref=e290]:
+            - button "Previous" [ref=e291] [cursor=pointer]:
+              - generic [ref=e292]: keyboard_arrow_left
+              - generic [ref=e293]: Previous
+            - generic [ref=e295]:
+              - link [ref=e298] [cursor=pointer]:
+                - /url: /stories/freesia-gaul/
+                - generic [ref=e300]:
+                  - img "Freesia Gaul" [ref=e302]
+                  - generic [ref=e303]:
+                    - generic [ref=e304]: Freesia Gaul
+                    - generic [ref=e305]:
+                      - generic [ref=e306]: Independent Learner
+                      - generic [ref=e307]: Australia
+                  - generic [ref=e308]:
+                    - generic [ref=e309]: Nineteen-year-old Freesia Gaul built a VR prototype thanks to MIT OpenCourseWare classes that provided “a solid foundation of knowledge and problem-solving abilities.” Stefanie Koperniak | MIT Open Learning When Freesia Gaul discovered MIT Open Learning’s OpenCourseWare at just 14 years old, it opened up a world of learning far beyond what her classrooms could offer. Her parents had started a skiing company, and the seasonal work meant that Gaul had to change schools every six months. Growing up in small towns in Australia and Canada, she relied on the internet to fuel her curiosity. “I went to 13 different schools, which was hard because you&rsquo;re in a different educational system every single time,” says Gaul. “That’s one of the reasons I gravitated toward online learning and teaching myself. Knowledge is something that exists beyond a curriculum.” The small towns she lived in often didn’t have a lot of resources, she says, so a computer served as a main tool for learning. She enjoyed engaging with Wikipedia, ultimately researching topics and writing and editing content for pages. In 2018, she discovered MIT OpenCourseWare, part of MIT Open Learning, and took her first course. OpenCouseWare offers free, online, open educational resources from more than 2,500 MIT undergraduate and graduate courses. “I really got started with the OpenCourseWare introductory electrical engineering classes, because I couldn’t find anything else quite like it online,” says Gaul, who was initially drawn to courses on circuits and electronics, such as 6.002 (Circuits and Electronics) and 6.01SC (Introduction to Electrical Engineering and Computer Science). “It really helped me in terms of understanding how electrical engineering worked in a practical sense, and I just started modding things.” In true MIT “mens et manus” (“mind and hand”) fashion, Gaul spent much of her childhood building and inventing, especially when she was able to access a 3D printer. She says that a highlight was when she built a life-sized, working version of a Mario Kart, constructed out of materials she had printed. Gaul calls herself a “serial learner,” and has taken many OpenCourseWare courses. In addition to classes on circuits and electronics, she also took courses in linear algebra, calculus, and quantum physics — in which she took a particular interest. When she was 15, she participated in Qubit by Qubit. Hosted by The Coding School, in collaboration with universities (including MIT) and tech companies, this two-semester course introduces high schoolers to quantum computing and quantum physics. During that time she started a blog called On Zero, representing the “zero state” of a qubit. “The ‘zero state’ in a quantum computer is the representation of creativity from nothing, infinite possibilities,” says Gaul. For the blog, she found different topics and researched them in depth. She would think of a topic or question, such as “What is color?” and then explore it in great detail. What she learned eventually led her to start asking questions such as “What is a hamiltonian?” and teaching quantum physics alongside PhDs. Building on these interests, Gaul chose to study quantum engineering at the University of New South Wales. She notes that on her first day of university, she participated in iQuHack, the MIT Quantum Hackathon. Her team worked to find a new way to approximate the value of a hyperbolic function using quantum logic, and received an honorable mention for “exceptional creativity.” Gaul’s passion for making things continued during her college days, especially in terms of innovating to solve a problem. When she found herself on a train, wanting to code a personal website on a computer with a dying battery, she wondered if there might be a way to make a glove that can act as a type of Bluetooth keyboard — essentially creating a way to type in the air. In her spare time, she started working on such a device, ultimately finding a less expensive way to build a lightweight, haptic, gesture-tracking glove with applications for virtual reality (VR) and robotics. Gaul says she has always had an interest in VR, using it to create her own worlds, reconstruct an old childhood house, and play Dungeons and Dragons with friends. She discovered a way to put into a glove some small linear resonant actuators, which can be found in a smartphone or gaming controller, and map to any object in VR so that the user can feel it. An early prototype that Gaul put together in her dorm room received a lot of attention on YouTube. She went on to win the People’s Choice award for it at the SxSW Sydney 2025 Tech and Innovation Festival. This design also sparked her co-founding of the tech startup On Zero, named after her childhood blog dedicated to the love of creation from nothing. Gaul sees the device, in general, as a way of “paying it forward,” making improved human-computer interaction available to many — from young students to professional technologists. She hopes to enable creative freedom in as many as she can. “The mind is just such a fun thing. I want to empower others to have the freedom to follow their curiosity, even if it&rsquo;s pointless on paper. “I’ve benefited from people going far beyond what they needed to do to help me,” says Gaul. “I see OpenCourseWare as a part of that. The free courses gave me a solid foundation of knowledge and problem-solving abilities. Without these, it wouldn’t be possible to do what I’m doing now.” This story was originally published on MIT News.
+                    - generic [ref=e310]: Read Full Story
+              - link [ref=e313] [cursor=pointer]:
+                - /url: /stories/hinata-yamahara/
+                - generic [ref=e315]:
+                  - img "Hinata Yamahara" [ref=e317]
+                  - generic [ref=e318]:
+                    - generic [ref=e319]: Hinata Yamahara
+                    - generic [ref=e320]:
+                      - generic [ref=e321]: High School Student
+                      - generic [ref=e322]: United States
+                  - generic [ref=e323]:
+                    - generic [ref=e324]: "High schooler Hinata Yamahara’s interest in urban planning was nurtured by free MIT resources, including OpenCourseWare. Lauren Rebecca Thacker | MIT Open Learning Hinata Yamahara was 10 years old, on a family trip to Osaka, Japan, when he started riding the train alone. Those train rides sparked an interest in something he didn&rsquo;t have words for at the time — how cities are built, and how people navigate them. Now at 17 and applying to colleges, Yamahara has made the connection that investigating cities and how they work is a foundation for urban planning. MIT OpenCourseWare, part of MIT Open Learning, helped him develop knowledge and deepen his passion for walkable, community-oriented urban spaces. At the time of his first, fateful Osaka train ride, Yamahara lived in Atlanta, after having spent most of his elementary school years in rural Tennessee. Before that, he and his family had lived in Los Angeles. In all those places, he says, it was difficult for kids to get around. In fact, getting around without a car could be a challenge for anyone. Whenever he visited family in Japan, he was in awe of the efficiency of the train system and the ease of learning how to navigate it, in addition to the mixed-use buildings that combined commercial and residential spaces. As a 10-year-old, he simply thought they “were really cool” and quite different from what he saw at home. Now, he reflects on the efficient use of space in a country that is much smaller than the expansive United States. Back at home, Yamahara continued to reimagine the spaces around him, often printing out satellite imagery and drawing new possibilities over what existed. “Maybe instead of a giant parking lot, I’d draw a subway station and connect it to another part of the map,” he says. “But it was all imaginary. I didn’t know what was possible in terms of regulations or looking at past examples. So, I started to do research and kept coming across OpenCourseWare.” He remembers a moment of confusion, followed by one of excitement: “What is OpenCourseWare?” and, “Wait, everything is free!?” OpenCourseWare, an open publication of course materials from across the MIT curriculum, allows users to browse content at their own pace. Learners can watch video lectures, read course notes, and hear from faculty experts, with no enrollment fees or start dates. Yamahara dove into the content, starting with 11.001J (Introduction to Urban Design and Development). He has since accessed a variety of courses and counts 11.948 (Power of Place: Media Technology, Youth, and City Design and Development) and 11.304J (Site and Infrastructure Systems Planning) among the most memorable. Exploring OpenCourseWare resources gave him a strong foundation to take his interest in urban planning and redesign into the real world. In summer 2025, Yamahara completed an internship with an Atlanta-area real estate firm working on a redesign project with a city agency. “Right now, this city has a downtown area with a lot of parking lots and empty retail spaces. I’m getting to learn firsthand how to develop it into something else,” he explains. “I’m part of meetings where we brainstorm how to create a community feeling, how to make a space creative and walkable, and how to make it somewhere people really want to be.” According to Yamahara, the experience draws on his appreciation for Japanese efficiency, as well as American inclusivity and his deep knowledge of zoning regulations, community-centered design, and transit equity — all gained through OpenCourseWare materials and resources. As Yamahara looks toward college and his future, he says he sees two paths influenced by MIT’s free educational resources. On one path, he studies urban planning, as OpenCourseWare materials have only reaffirmed his passion for the field and given him knowledge and confidence. On another path, he imagines using his time as an undergraduate to explore other interests, including aviation and real estate. On that path, OpenCourseWare would allow him to continue his urban planning education independently. He’s grateful that he could take advantage of OpenCourseWare resources without submitting an application and considering tuition and financial aid. All he needed was an interest and a determination to learn, and he had both. “OpenCourseWare has helped me grow from a kid with questions into a student designing solutions,” Yamahara says. “I still ride the train in the U.S. and Japan, but now, I bring a vision with me, too.” To explore additional lifelong learning offerings from MIT, visit MIT Learn. This story was originally published on MIT News."
+                    - generic [ref=e325]: Read Full Story
+              - link [ref=e328] [cursor=pointer]:
+                - /url: /stories/salim-al-hassanieh/
+                - generic [ref=e330]:
+                  - img "Salim Al-Hassanieh" [ref=e332]
+                  - generic [ref=e333]:
+                    - generic [ref=e334]: Salim Al-Hassanieh
+                    - generic [ref=e335]:
+                      - generic [ref=e336]: Educator
+                      - generic [ref=e337]: Syria
+                  - generic [ref=e338]:
+                    - generic [ref=e339]: Retired professor Salim Al-Hassanieh has turned to MIT Open Learning’s OpenCourseWare resources for decades, enriching his research and teaching. Lauren Rebecca Thacker | MIT Open Learning Salim Al-Hassanieh has moved a lot over the course of his education and career. Born in Syria, he received his PhD from Université de Rennes in France and taught management sciences, organizational development, and information systems at University of Damascus and institutions in Jordan and Saudi Arabia. These days, he’s retired and divides his time between Syria and Germany. But Al-Hassanieh knows that with MIT OpenCourseWare, part of MIT Open Learning, you don’t need to move at all to experience American higher education. “I frequently recommended OpenCourseWare to my students and colleagues, particularly those with international aspirations,” he says. “I often told them, ‘If you want to study in America without leaving your home, go to MIT OpenCourseWare.’” Al-Hassanieh first remembers becoming aware of MIT and the Sloan School of Management in 1997, when he was researching a book project. Years later, when he was working on another book, “Managing by Creativity,” he revisited MIT and discovered OpenCourseWare. “When I found OpenCourseWare, I was immediately drawn to the quality, openness, and academic rigor of the platform,” he recalls. “I continue to consult OpenCourseWare regularly and receive its newsletter to this day, at the age of 80 years old.” He views open education resources as a beacon, saying that they can be a “vital gateway” for learners who may not otherwise have access to educational materials or the ability to travel. Courses on project management, leadership, organizational behavior, creativity, entrepreneurship, and generative AI have aided Al-Hassanieh in his research and teaching over the years. He stresses that it is not just the course content that is so impactful, but also the practical, forward-looking style of instruction. Some lectures, particularly those which emphasize systems thinking, inspired Al-Hassanieh’s own curriculum design and left a lasting impression. The clear structure and self-paced nature of OpenCourseWare courses helped Al-Hassanieh improve his academic English, which in turn created new publishing opportunities for him and his students. In 2012, he wrote a cultural book in English, “Illuminations on Arab-Islamic Public Administration Contributions,” and, in 2024, wrote an English-Arabic encyclopedic dictionary called “Your Comprehensive Guide to Success in Knowledge Management,” published by the Arab Administrative Development Organization (ARADO). “My research and my students’ learning journeys benefited from my English language learning,” he says. “I often encouraged my students to use OpenCourseWare not only to deepen their subject knowledge, but also to strengthen their English in an academic context.” Al-Hassanieh continues to learn from OpenCourseWare — even in retirement. He is actively conducting research, examining ideas relevant to political transitions, especially in the context of Syria. He explores lectures on generative AI and just this year wrote the Arabic-language book “Unlocking the Potential of GAI,” also published by ARADO. In his retirement, Al-Hassanieh prioritizes hope and peace alongside learning. He spends six months of the year in Berlin to be close to his adult children, who are surgeons there. He follows the news of changing politics in Syria and the world and says, “I hope that resources like OpenCourseWare can continue to showcase a narrative of knowledge sharing and educational empowerment.”
+                    - generic [ref=e340]: Read Full Story
+            - button "Next" [ref=e341] [cursor=pointer]:
+              - generic [ref=e342]: keyboard_arrow_right
+              - generic [ref=e343]: Next
+        - link "View All OCW Stories" [ref=e345] [cursor=pointer]:
+          - /url: /stories/
+      - generic [ref=e347]:
+        - generic [ref=e348]:
+          - heading "Share your OCW story. We'd love to hear from you!" [level=5] [ref=e349]
+          - paragraph [ref=e350]: How OCW has made an impact in your life.
+        - link "” Share your Story" [ref=e351] [cursor=pointer]:
+          - /url: https://forms.gle/LvmpocNJBujDafqt9
+      - generic [ref=e354]:
+        - generic [ref=e356]:
+          - generic [ref=e357]: STAY CONNECTED WITH OCW
+          - generic [ref=e358]:
+            - link "facebook" [ref=e360] [cursor=pointer]:
+              - /url: https://www.facebook.com/MITOCW
+              - img "facebook" [ref=e361]
+            - link "instagram" [ref=e363] [cursor=pointer]:
+              - /url: https://www.instagram.com/mitocw
+              - img "instagram" [ref=e364]
+            - link "x (formerly twitter)" [ref=e366] [cursor=pointer]:
+              - /url: https://twitter.com/MITOCW
+              - img "x (formerly twitter)" [ref=e367]
+            - link "youtube" [ref=e369] [cursor=pointer]:
+              - /url: https://www.youtube.com/mitocw
+              - img "youtube" [ref=e370]
+            - link "linkedin" [ref=e372] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/mit-opencourseware
+              - img "linkedin" [ref=e373]
+            - link "bluesky" [ref=e375] [cursor=pointer]:
+              - /url: https://bsky.app/profile/mitocw.bsky.social
+              - img "bluesky" [ref=e376]
+            - link "mastodon" [ref=e378] [cursor=pointer]:
+              - /url: https://mastodon.social/@mitocw
+              - img "mastodon" [ref=e379]
+        - generic [ref=e381]:
+          - generic [ref=e382]: SUBSCRIBE TO THE OCW NEWSLETTER
+          - generic [ref=e383]:
+            - textbox "Subscribe to the OCW Newsletter" [ref=e385]:
+              - /placeholder: Your email address...
+            - link "SIGN ME UP" [ref=e387] [cursor=pointer]:
+              - /url: "#"
+      - generic [ref=e389]:
+        - heading "Our Corporate and Foundation Supporters" [level=2] [ref=e390]
+        - generic [ref=e391]:
+          - img "Ab Initio" [ref=e393]
+          - img "MathWorks" [ref=e395]
+          - img "William and Flora Hewlett Foundation" [ref=e397]
+          - img "Andrew W. Mellon Foundation" [ref=e399]
+    - contentinfo [ref=e400]:
+      - generic [ref=e401]:
+        - generic [ref=e402]:
+          - link "MIT Open Learning" [ref=e404] [cursor=pointer]:
+            - /url: https://openlearning.mit.edu/
+            - img "MIT Open Learning" [ref=e405]
+          - generic [ref=e406]:
+            - link "Accessibility" [ref=e407] [cursor=pointer]:
+              - /url: https://accessibility.mit.edu
+            - link "Creative Commons License" [ref=e408] [cursor=pointer]:
+              - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+            - link "Terms and Conditions" [ref=e409] [cursor=pointer]:
+              - /url: /pages/privacy-and-terms-of-use/
+        - generic [ref=e410]:
+          - paragraph [ref=e412]:
+            - text: MIT OpenCourseWare is an online publication of materials from over 2,500 MIT courses, freely sharing knowledge with learners and educators around the world.
+            - link "Learn more" [ref=e413] [cursor=pointer]:
+              - /url: /about
+          - paragraph [ref=e415]:
+            - text: "PROUD MEMBER OF :"
+            - link "Open Education Global" [ref=e416] [cursor=pointer]:
+              - /url: https://www.oeglobal.org/
+              - img "Open Education Global" [ref=e417]
+        - generic [ref=e418]:
+          - paragraph [ref=e420]: © 2001–2026 Massachusetts Institute of Technology
+          - list [ref=e422]:
+            - listitem [ref=e423]:
+              - link "facebook" [ref=e424] [cursor=pointer]:
+                - /url: https://www.facebook.com/MITOCW
+                - img "facebook" [ref=e425]
+            - listitem [ref=e426]:
+              - link "instagram" [ref=e427] [cursor=pointer]:
+                - /url: https://www.instagram.com/mitocw
+                - img "instagram" [ref=e428]
+            - listitem [ref=e429]:
+              - link "x (formerly twitter)" [ref=e430] [cursor=pointer]:
+                - /url: https://twitter.com/MITOCW
+                - img "x (formerly twitter)" [ref=e431]
+            - listitem [ref=e432]:
+              - link "youtube" [ref=e433] [cursor=pointer]:
+                - /url: https://www.youtube.com/mitocw
+                - img "youtube" [ref=e434]
+            - listitem [ref=e435]:
+              - link "linkedin" [ref=e436] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/mit-opencourseware/
+                - img "linkedin" [ref=e437]
+            - listitem [ref=e438]:
+              - link "bluesky" [ref=e439] [cursor=pointer]:
+                - /url: https://bsky.app/profile/mitocw.bsky.social
+                - img "bluesky" [ref=e440]
+            - listitem [ref=e441]:
+              - link "mastodon" [ref=e442] [cursor=pointer]:
+                - /url: https://mastodon.social/@mitocw
+                - img "mastodon" [ref=e443]
+  - button "Open feedback survey" [ref=e444] [cursor=pointer]:
+    - iframe [ref=e445]:
+      - generic [ref=f1e4] [cursor=pointer]: Feedback

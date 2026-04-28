@@ -1,0 +1,245 @@
+- generic [active] [ref=e1]:
+  - link "Skip to Main Content" [ref=e2] [cursor=pointer]:
+    - /url: "#page-content"
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - link "PhET Home Page" [ref=e7] [cursor=pointer]:
+        - /url: /
+        - img "PhET Home Page" [ref=e9]
+      - link "University of Colorado" [ref=e11] [cursor=pointer]:
+        - /url: http://www.colorado.edu
+        - img "University of Colorado" [ref=e13]
+    - generic [ref=e15]:
+      - search
+      - navigation [ref=e16]:
+        - generic [ref=e17]: Website Navigation
+        - menubar [ref=e18]:
+          - listitem:
+            - menuitem "Simulations" [ref=e19]:
+              - generic [ref=e20]: Simulations
+            - menu [ref=e21]:
+              - listitem [ref=e22]:
+                - menuitem [ref=e23] [cursor=pointer]: All Sims
+              - listitem [ref=e24]:
+                - menuitem [ref=e25] [cursor=pointer]: Physics
+              - listitem [ref=e26]:
+                - menuitem [ref=e27] [cursor=pointer]: Math & Statistics
+              - listitem [ref=e28]:
+                - menuitem [ref=e29] [cursor=pointer]: Chemistry
+              - listitem [ref=e30]:
+                - menuitem [ref=e31] [cursor=pointer]: Earth & Space
+              - listitem [ref=e32]:
+                - menuitem [ref=e33] [cursor=pointer]: Biology
+              - listitem [ref=e34]:
+                - menuitem [ref=e35] [cursor=pointer]: Translated Sims
+              - listitem [ref=e36]:
+                - menuitem [ref=e37] [cursor=pointer]: Customizable Sims
+          - listitem:
+            - menuitem "Studio" [ref=e38]:
+              - generic [ref=e39]: Studio
+            - menu [ref=e40]:
+              - listitem [ref=e41]:
+                - menuitem [ref=e42] [cursor=pointer]: About Studio
+              - listitem [ref=e43]:
+                - menuitem [ref=e44] [cursor=pointer]: Customizable Sims
+              - listitem [ref=e45]:
+                - menuitem [ref=e46] [cursor=pointer]: Start a Free Trial
+              - listitem [ref=e47]:
+                - menuitem [ref=e48] [cursor=pointer]: Purchase a License
+          - listitem:
+            - menuitem "Teaching" [ref=e49]:
+              - generic [ref=e50]: Teaching
+            - menu [ref=e51]:
+              - listitem [ref=e52]:
+                - menuitem [ref=e53] [cursor=pointer]: Activities
+              - listitem [ref=e54]:
+                - menuitem [ref=e55] [cursor=pointer]: Contribute an Activity
+              - listitem [ref=e56]:
+                - menuitem [ref=e57] [cursor=pointer]: Activity Contribution Guidelines
+              - listitem [ref=e58]:
+                - menuitem [ref=e59] [cursor=pointer]: Virtual Workshops
+              - listitem [ref=e60]:
+                - menuitem [ref=e61] [cursor=pointer]: Teaching with PhET
+          - listitem:
+            - menuitem "Research" [ref=e62] [cursor=pointer]:
+              - generic [ref=e63]: Research
+          - listitem:
+            - menuitem "Initiatives" [ref=e64]:
+              - generic [ref=e65]: Initiatives
+            - menu [ref=e66]:
+              - listitem [ref=e67]:
+                - menuitem [ref=e68] [cursor=pointer]: Inclusive Design
+              - listitem [ref=e69]:
+                - menuitem [ref=e70] [cursor=pointer]: PhET Global
+              - listitem [ref=e71]:
+                - menuitem [ref=e72] [cursor=pointer]: Data Fluency
+              - listitem [ref=e73]:
+                - menuitem [ref=e74] [cursor=pointer]: DEIB in STEM Ed
+              - listitem [ref=e75]:
+                - menuitem [ref=e76] [cursor=pointer]: SceneryStack OSE
+              - listitem [ref=e77]:
+                - menuitem [ref=e78] [cursor=pointer]: Impact Report
+      - search [ref=e79]:
+        - button "Search" [ref=e81] [cursor=pointer]:
+          - img [ref=e82]
+      - generic [ref=e88]:
+        - button [ref=e90] [cursor=pointer]:
+          - img [ref=e91]
+        - listitem [ref=e94]:
+          - button "Sign in / Register" [ref=e95] [cursor=pointer]
+  - main [ref=e96]
+  - contentinfo [ref=e103]:
+    - generic [ref=e104]:
+      - generic [ref=e105]:
+        - separator [ref=e106]
+        - generic [ref=e107]:
+          - link "Like us on Facebook" [ref=e109] [cursor=pointer]:
+            - /url: https://www.facebook.com/pages/PhET-Interactive-Simulations/161503243888932?v=wall
+            - generic [ref=e110]: 
+          - link "Follow us on Twitter" [ref=e112] [cursor=pointer]:
+            - /url: https://twitter.com/PhETSims
+            - generic [ref=e113]: 
+          - link "LinkedIn" [ref=e115] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/phet-interactive-simulations
+            - generic [ref=e116]: 
+          - link "Follow us on Instagram" [ref=e118] [cursor=pointer]:
+            - /url: https://www.instagram.com/phetsims/
+            - generic [ref=e119]: 
+          - link "Watch us on Youtube" [ref=e121] [cursor=pointer]:
+            - /url: https://www.youtube.com/channel/UCMRZ0-ci4ifGBF1bJvrcDRQ
+            - generic [ref=e122]: 
+        - separator [ref=e123]
+      - generic [ref=e124]:
+        - generic [ref=e125]:
+          - link "About PhET" [ref=e126] [cursor=pointer]:
+            - /url: /en/about
+            - generic [ref=e127]: About PhET
+          - link "Our Team" [ref=e128] [cursor=pointer]:
+            - /url: /en/about/team
+            - generic [ref=e129]: Our Team
+          - link "Our Supporters" [ref=e130] [cursor=pointer]:
+            - /url: /en/our-supporters
+            - generic [ref=e131]: Our Supporters
+          - link "Partnerships" [ref=e132] [cursor=pointer]:
+            - /url: /en/partnerships
+            - generic [ref=e133]: Partnerships
+        - generic [ref=e134]:
+          - link "Accessibility" [ref=e135] [cursor=pointer]:
+            - /url: /en/inclusive-design/accessibility-statement
+            - generic [ref=e136]: Accessibility
+          - link "Offline Access" [ref=e137] [cursor=pointer]:
+            - /url: /en/offline-access
+            - generic [ref=e138]: Offline Access
+          - link "Help Center" [ref=e139] [cursor=pointer]:
+            - /url: /en/help-center/getting-started
+            - generic [ref=e140]: Help Center
+          - link "Privacy Policy" [ref=e141] [cursor=pointer]:
+            - /url: /en/privacy-policy
+            - generic [ref=e142]: Privacy Policy
+        - generic [ref=e143]:
+          - link "Source Code" [ref=e144] [cursor=pointer]:
+            - /url: /en/about/source-code
+            - generic [ref=e145]: Source Code
+          - link "Licensing" [ref=e146] [cursor=pointer]:
+            - /url: /en/licensing
+            - generic [ref=e147]: Licensing
+          - link "For Translators" [ref=e148] [cursor=pointer]:
+            - /url: /en/for-translators
+            - generic [ref=e149]: For Translators
+          - link "Contact" [ref=e150] [cursor=pointer]:
+            - /url: /en/about/contact
+            - generic [ref=e151]: Contact
+      - generic [ref=e153]:
+        - generic [ref=e155]: 
+        - combobox "Choose Language" [ref=e156]:
+          - option "English" [selected]
+          - option "العربية"
+          - option "Azərbaycanca"
+          - option "Euskara"
+          - option "Беларуская"
+          - option "Bosanski"
+          - option "简体中文"
+          - option "正體中文"
+          - option "Hrvatski"
+          - option "Česky"
+          - option "Dansk"
+          - option "Nederlands"
+          - option "Eesti"
+          - option "Suomi"
+          - option "Français"
+          - option "Galego"
+          - option "ქართული"
+          - option "Deutsch"
+          - option "Ελληνικά"
+          - option "અંગ્રેજી"
+          - option "Magyar"
+          - option "Bahasa Indonesia"
+          - option "Italiano"
+          - option "日本語"
+          - option "한국어"
+          - option "كوردي"
+          - option "Kurdî"
+          - option "Lietuvių"
+          - option "Македонски"
+          - option "मराठी"
+          - option "Монгол"
+          - option "Norsk bokmål"
+          - option "Norsk nynorsk"
+          - option "فارسی"
+          - option "polski"
+          - option "Português"
+          - option "Português do Brasil"
+          - option "Română"
+          - option "Српски"
+          - option "සිංහල"
+          - option "Slovensky"
+          - option "Español"
+          - option "Español Latinoamérica"
+          - option "ไทย"
+          - option "Türkçe"
+          - option "Українська"
+          - option "Oʻzbekcha"
+          - option "Tiếng Việt"
+      - generic [ref=e157]:
+        - link "Download on the App Store" [ref=e159] [cursor=pointer]:
+          - /url: https://apps.apple.com/us/app/phet-simulations/id1134126831
+          - img "Download on the App Store" [ref=e160]
+        - link "Get it on Google Play" [ref=e162] [cursor=pointer]:
+          - /url: https://play.google.com/store/apps/details?id=edu.colorado.phet.androidApp
+          - img "Google Play Badge" [ref=e163]
+      - link "Get Apps for Schools" [ref=e165] [cursor=pointer]:
+        - /url: /en/apps-for-schools
+        - paragraph [ref=e166]: Get Apps for Schools
+    - generic [ref=e168]:
+      - table [ref=e170]:
+        - rowgroup [ref=e171]:
+          - row "Moore Foundation National Science Foundation Hewlett Foundation Yidan Prize Mastercard Foundation" [ref=e172]:
+            - cell "Moore Foundation" [ref=e173]:
+              - link "Moore Foundation" [ref=e174] [cursor=pointer]:
+                - /url: http://www.moore.org/
+                - img "Moore Foundation" [ref=e175]
+            - cell "National Science Foundation" [ref=e176]:
+              - link "National Science Foundation" [ref=e177] [cursor=pointer]:
+                - /url: http://www.nsf.gov/
+                - img "National Science Foundation" [ref=e178]
+            - cell "Hewlett Foundation" [ref=e179]:
+              - link "Hewlett Foundation" [ref=e180] [cursor=pointer]:
+                - /url: http://www.hewlett.org/
+                - img "Hewlett Foundation" [ref=e181]
+            - cell "Yidan Prize" [ref=e182]:
+              - link "Yidan Prize" [ref=e183] [cursor=pointer]:
+                - /url: https://yidanprize.org/
+                - img "Yidan Prize" [ref=e184]
+            - cell "Mastercard Foundation" [ref=e185]:
+              - link "Mastercard Foundation" [ref=e186] [cursor=pointer]:
+                - /url: https://mastercardfdn.org/
+                - img "Mastercard Foundation" [ref=e187]
+      - generic [ref=e188]:
+        - link "PhET Home Page" [ref=e190] [cursor=pointer]:
+          - /url: /
+          - img "PhET Home Page" [ref=e191]
+        - link "©2026 University of Colorado. Some rights reserved." [ref=e193] [cursor=pointer]:
+          - /url: /en/licensing
+          - generic [ref=e194]: ©2026 University of Colorado.
+          - text: Some rights reserved.
+  - text: 

@@ -1,0 +1,8 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - heading "404" [level=1] [ref=e4]
+    - heading "Not Found" [level=2] [ref=e5]
+    - paragraph [ref=e6]: The resource requested could not be found on this server!
+  - generic [ref=e7]:
+    - text: Proudly powered by LiteSpeed Web Server
+    - paragraph [ref=e8]: Please be advised that LiteSpeed Technologies Inc. is not a web hosting company and, as such, has no control over content found on this site.

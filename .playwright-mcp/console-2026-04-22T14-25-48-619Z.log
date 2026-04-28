@@ -1,0 +1,10 @@
+[    3837ms] [INFO] %ciframe-resizer v5.5.9 (GPLv3) font-weight: bold; @ https://cs50.harvard.edu/ap/2024/assets/@iframe-resizer/parent/index.umd.js?1774189397:19
+[    3837ms] [WARNING] iframeResizer(Parent) [1mGPLv3 License Version[m
+
+This version of [3miframe-resizer[m is being used under the terms of the [1mGPL V3[m license. This license allows you to use [3miframe-resizer[m in Open Source projects, but it requires your project to be public, provide attribution and be licensed under version 3 or later of the GNU General Public License.
+
+If you are using this library in a non-open source project or website, you will need to purchase a low cost one time commercial license.
+
+For more information visit [4mhttps://iframe-resizer.com/pricing[m. @ https://cs50.harvard.edu/ap/2024/assets/@iframe-resizer/parent/index.umd.js?1774189397:19
+[    3841ms] [WARNING] Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('https://cs50.harvard.edu'). @ https://cs50.harvard.edu/ap/2024/assets/@iframe-resizer/parent/index.umd.js?1774189397:19
+[    3842ms] [WARNING] Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('https://cs50.harvard.edu'). @ https://cs50.harvard.edu/ap/2024/assets/@iframe-resizer/parent/index.umd.js?1774189397:19

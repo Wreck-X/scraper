@@ -1,0 +1,174 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#wp--skip-link--target"
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - paragraph [ref=e6]
+        - generic [ref=e7]:
+          - link "turtle" [ref=e9] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/
+            - img "turtle" [ref=e10]
+          - generic [ref=e11]:
+            - heading "The Biology Corner" [level=1] [ref=e12]:
+              - link "The Biology Corner" [ref=e13] [cursor=pointer]:
+                - /url: https://www.biologycorner.com
+            - paragraph [ref=e14]: Biology Teaching Resources
+        - figure [ref=e15]:
+          - img "two turtles" [ref=e16]
+        - navigation "My Classes" [ref=e17]:
+          - list [ref=e22]:
+            - listitem [ref=e23]:
+              - link "eye Anatomy" [ref=e24] [cursor=pointer]:
+                - /url: https://www.biologycorner.com/lesson-plans/anatomy/
+                - generic [ref=e25]:
+                  - img "eye" [ref=e26]
+                  - text: Anatomy
+            - listitem [ref=e27]:
+              - link "Cells" [ref=e28] [cursor=pointer]:
+                - /url: https://www.biologycorner.com/lesson-plans/cells/
+                - generic [ref=e29]: Cells
+            - listitem [ref=e30]:
+              - link "Evolution" [ref=e31] [cursor=pointer]:
+                - /url: https://www.biologycorner.com/lesson-plans/evolution-taxonomy/
+                - generic [ref=e32]: Evolution
+            - listitem [ref=e33]:
+              - link "dna Genetics" [ref=e34] [cursor=pointer]:
+                - /url: https://www.biologycorner.com/lesson-plans/genetics/
+                - generic [ref=e35]:
+                  - img "dna" [ref=e36]
+                  - text: Genetics
+            - listitem [ref=e37]:
+              - link "flower Ecology" [ref=e38] [cursor=pointer]:
+                - /url: https://www.biologycorner.com/lesson-plans/ecology/
+                - generic [ref=e39]:
+                  - img "flower" [ref=e40]
+                  - text: Ecology
+            - listitem [ref=e41]:
+              - link "flask Methods" [ref=e42] [cursor=pointer]:
+                - /url: https://www.biologycorner.com/lesson-plans/scientific-method/
+                - generic [ref=e43]:
+                  - img "flask" [ref=e44]
+                  - text: Methods
+            - listitem [ref=e45]:
+              - link "classes CLASSES" [ref=e46] [cursor=pointer]:
+                - /url: http://Classes
+                - generic [ref=e47]:
+                  - img "classes" [ref=e48]
+                  - strong [ref=e49]: CLASSES
+              - button "CLASSES submenu" [ref=e50] [cursor=pointer]:
+                - img [ref=e51]
+        - generic [ref=e53]:
+          - search [ref=e55]:
+            - generic [ref=e56]: Search
+            - generic [ref=e57]:
+              - searchbox "Search" [ref=e58]
+              - button "Search" [ref=e59] [cursor=pointer]:
+                - img [ref=e60]
+          - list [ref=e63]:
+            - listitem [ref=e64]:
+              - link "Facebook" [ref=e65] [cursor=pointer]:
+                - /url: https://www.facebook.com/biologycorner
+                - img [ref=e66]
+                - generic [ref=e68]: Facebook
+            - listitem [ref=e69]:
+              - link "Bluesky" [ref=e70] [cursor=pointer]:
+                - /url: https://bsky.app/profile/shannan.bsky.social
+                - img [ref=e71]
+                - generic [ref=e73]: Bluesky
+    - main [ref=e74]:
+      - heading "404" [level=1] [ref=e76]
+      - generic [ref=e77]:
+        - paragraph [ref=e78]: This page could not be found.
+        - search [ref=e79]:
+          - generic [ref=e80]: Search
+          - generic [ref=e81]:
+            - searchbox "Search" [ref=e82]
+            - button "Search" [ref=e83] [cursor=pointer]:
+              - img [ref=e84]
+    - contentinfo [ref=e87]:
+      - generic [ref=e88]:
+        - list [ref=e89]:
+          - listitem [ref=e90]:
+            - link "Twitter" [ref=e91] [cursor=pointer]:
+              - /url: https://twitter.com/musko101
+              - img [ref=e92]
+              - generic [ref=e94]: Twitter
+          - listitem [ref=e95]:
+            - link "Facebook" [ref=e96] [cursor=pointer]:
+              - /url: https://www.facebook.com/biologycorner
+              - img [ref=e97]
+              - generic [ref=e99]: Facebook
+          - listitem [ref=e100]:
+            - link "YouTube" [ref=e101] [cursor=pointer]:
+              - /url: https://www.youtube.com/channel/UCfkZW1KUkej6BZrLQBF09jA
+              - img [ref=e102]
+              - generic [ref=e104]: YouTube
+          - listitem [ref=e105]:
+            - link "Mail" [ref=e106] [cursor=pointer]:
+              - /url: mailto:muskopf1@gmail.com
+              - img [ref=e107]
+              - generic [ref=e109]: Mail
+        - generic [ref=e110]:
+          - generic [ref=e111]:
+            - heading "Biology Corner" [level=5] [ref=e112]
+            - figure [ref=e113]:
+              - link [ref=e114] [cursor=pointer]:
+                - /url: https://www.biologycorner.com/wp-content/uploads/tree_frog_flipped_60px.png
+            - paragraph [ref=e115]:
+              - link "Privacy Policy" [ref=e116] [cursor=pointer]:
+                - /url: https://www.biologycorner.com/about/privacy-policy/
+            - paragraph [ref=e117]:
+              - link "About" [ref=e118] [cursor=pointer]:
+                - /url: https://www.biologycorner.com/about/
+            - paragraph [ref=e119]:
+              - link "Sitemap" [ref=e120] [cursor=pointer]:
+                - /url: https://www.biologycorner.com/site-map/
+          - generic [ref=e121]:
+            - heading "Categories" [level=5] [ref=e122]
+            - list [ref=e123]:
+              - listitem [ref=e124]:
+                - link "Anatomy" [ref=e125] [cursor=pointer]:
+                  - /url: https://www.biologycorner.com/category/worksheets/anatomy/
+              - listitem [ref=e126]:
+                - link "AP Biology" [ref=e127] [cursor=pointer]:
+                  - /url: https://www.biologycorner.com/category/ap-biology/
+              - listitem [ref=e128]:
+                - link "Best Practices" [ref=e129] [cursor=pointer]:
+                  - /url: https://www.biologycorner.com/category/bio-tips/
+              - listitem [ref=e130]:
+                - link "Cell Biology" [ref=e131] [cursor=pointer]:
+                  - /url: https://www.biologycorner.com/category/worksheets/cell-biology/
+              - listitem [ref=e132]:
+                - link "Ecology" [ref=e133] [cursor=pointer]:
+                  - /url: https://www.biologycorner.com/category/worksheets/ecology/
+              - listitem [ref=e134]:
+                - link "Evolution" [ref=e135] [cursor=pointer]:
+                  - /url: https://www.biologycorner.com/category/worksheets/evolution/
+              - listitem [ref=e136]:
+                - link "Genetics" [ref=e137] [cursor=pointer]:
+                  - /url: https://www.biologycorner.com/category/worksheets/genetics/
+              - listitem [ref=e138]:
+                - link "News" [ref=e139] [cursor=pointer]:
+                  - /url: https://www.biologycorner.com/category/new/
+              - listitem [ref=e140]:
+                - link "Science Methods" [ref=e141] [cursor=pointer]:
+                  - /url: https://www.biologycorner.com/category/worksheets/science-methods/
+              - listitem [ref=e142]:
+                - link "Worksheets" [ref=e143] [cursor=pointer]:
+                  - /url: https://www.biologycorner.com/category/worksheets/
+          - generic [ref=e144]:
+            - heading "Usage Terms" [level=5] [ref=e145]
+            - paragraph [ref=e146]:
+              - link "Creative Commons License" [ref=e147] [cursor=pointer]:
+                - /url: http://creativecommons.org/licenses/by-nc-sa/4.0/
+                - img "Creative Commons License" [ref=e148]
+              - text: This work is licensed under a
+              - link "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License" [ref=e149] [cursor=pointer]:
+                - /url: http://creativecommons.org/licenses/by-nc-sa/4.0/
+              - text: .
+            - paragraph [ref=e150]: As an Amazon Associate, I earn from qualifying purchases.
+            - paragraph [ref=e151]:
+              - text: Stock images by
+              - link "Deposit Photos" [ref=e152] [cursor=pointer]:
+                - /url: https://depositphotos.com/

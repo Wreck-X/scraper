@@ -1,0 +1,448 @@
+- generic [active] [ref=e1]:
+  - alert [ref=e2]:
+    - button "Close" [ref=e3] [cursor=pointer]
+    - paragraph [ref=e4]:
+      - text: Interested in
+      - link "a verified certificate or a professional certificate" [ref=e5] [cursor=pointer]:
+        - /url: ../../#how-to-take-this-course
+      - text: "?"
+  - generic [ref=e7]:
+    - complementary [ref=e8]:
+      - generic [ref=e9]:
+        - heading "CS50’s Introduction to Programming with Python" [level=1] [ref=e10]:
+          - link "CS50’s Introduction to Programming with Python" [ref=e11] [cursor=pointer]:
+            - /url: ../..
+        - paragraph [ref=e12]: OpenCourseWare
+        - paragraph [ref=e13]:
+          - link "Donate" [ref=e14] [cursor=pointer]:
+            - /url: https://cs50.harvard.edu/donate
+            - text: Donate
+            - generic [ref=e15]: 
+        - paragraph [ref=e16]:
+          - link "David J. Malan" [ref=e17] [cursor=pointer]:
+            - /url: https://cs.harvard.edu/malan/
+          - link "malan@harvard.edu" [ref=e18] [cursor=pointer]:
+            - /url: mailto:malan@harvard.edu
+          - link "Facebook" [ref=e19] [cursor=pointer]:
+            - /url: https://www.facebook.com/dmalan
+            - generic [ref=e20]: 
+            - generic [ref=e21]: Facebook
+          - link "GitHub" [ref=e22] [cursor=pointer]:
+            - /url: https://github.com/dmalan
+            - generic [ref=e23]: 
+            - generic [ref=e24]: GitHub
+          - link "Instagram" [ref=e25] [cursor=pointer]:
+            - /url: https://www.instagram.com/davidjmalan/
+            - generic [ref=e26]: 
+            - generic [ref=e27]: Instagram
+          - link "LinkedIn" [ref=e28] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/malan/
+            - generic [ref=e29]: 
+            - generic [ref=e30]: LinkedIn
+          - link "Reddit" [ref=e31] [cursor=pointer]:
+            - /url: https://www.reddit.com/user/davidjmalan
+            - generic [ref=e32]: 
+            - generic [ref=e33]: Reddit
+          - link "Threads" [ref=e34] [cursor=pointer]:
+            - /url: https://www.threads.net/@davidjmalan
+            - generic [ref=e35]: 
+            - generic [ref=e36]: Threads
+          - link "Twitter" [ref=e37] [cursor=pointer]:
+            - /url: https://twitter.com/davidjmalan
+            - generic [ref=e38]: 
+            - generic [ref=e39]: Twitter
+      - navigation [ref=e40]:
+        - separator [ref=e41]
+        - list [ref=e42]:
+          - listitem [ref=e43]:
+            - generic [ref=e45]: 
+            - link " CS50x Puzzle Day" [ref=e46] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/x/puzzles/
+              - generic [ref=e47]: 
+              - text: CS50x Puzzle Day
+          - listitem [ref=e48]:
+            - generic [ref=e50]: 
+            - link " Zoom Meetings" [ref=e51] [cursor=pointer]:
+              - /url: ../../zoom/
+              - generic [ref=e52]: 
+              - text: Zoom Meetings
+        - separator [ref=e53]
+        - list [ref=e54]:
+          - listitem [ref=e55]:
+            - generic [ref=e57]: 
+            - link " CS50.ai" [ref=e58] [cursor=pointer]:
+              - /url: https://cs50.ai/
+              - generic [ref=e59]: 
+              - text: CS50.ai
+          - listitem [ref=e60]:
+            - generic [ref=e62]: 
+            - link " Ed Discussion" [ref=e63] [cursor=pointer]:
+              - /url: https://cs50.edx.org/ed
+              - generic [ref=e64]: 
+              - text: Ed Discussion
+            - text: for Q&A
+          - listitem [ref=e65]:
+            - generic [ref=e67]: 
+            - link " Visual Studio Code" [ref=e68] [cursor=pointer]:
+              - /url: https://cs50.dev/
+              - generic [ref=e69]: 
+              - text: Visual Studio Code
+        - separator [ref=e70]
+        - list [ref=e71]:
+          - listitem [ref=e72]:
+            - link "Functions, Variables" [ref=e73] [cursor=pointer]:
+              - /url: ../../weeks/0/
+          - listitem [ref=e74]:
+            - link "Conditionals" [ref=e75] [cursor=pointer]:
+              - /url: ../../weeks/1/
+          - listitem [ref=e76]:
+            - link "Loops" [ref=e77] [cursor=pointer]:
+              - /url: ../../weeks/2/
+          - listitem [ref=e78]:
+            - link "Exceptions" [ref=e79] [cursor=pointer]:
+              - /url: ../../weeks/3/
+          - listitem [ref=e80]:
+            - link "Libraries" [ref=e81] [cursor=pointer]:
+              - /url: ../../weeks/4/
+          - listitem [ref=e82]:
+            - link "Unit Tests" [ref=e83] [cursor=pointer]:
+              - /url: ../../weeks/5/
+          - listitem [ref=e84]:
+            - link "File I/O" [ref=e85] [cursor=pointer]:
+              - /url: ../../weeks/6/
+          - listitem [ref=e86]:
+            - link "Regular Expressions" [ref=e87] [cursor=pointer]:
+              - /url: ../../weeks/7/
+          - listitem [ref=e88]:
+            - link "Object-Oriented Programming" [ref=e89] [cursor=pointer]:
+              - /url: ../../weeks/8/
+          - listitem [ref=e90]:
+            - link "Et Cetera" [ref=e91] [cursor=pointer]:
+              - /url: ../../weeks/9/
+        - separator [ref=e92]
+        - list [ref=e93]:
+          - listitem [ref=e94]:
+            - generic [ref=e96]: 
+            - link "Final Project" [ref=e97] [cursor=pointer]:
+              - /url: ../../project/
+          - listitem [ref=e98]:
+            - generic [ref=e100]: 
+            - link "Gallery of Final Projects" [ref=e101] [cursor=pointer]:
+              - /url: ../../gallery/
+              - text: Gallery of Final Projects
+              - img [ref=e103]
+          - listitem:
+            - generic [ref=e105]: 
+          - listitem [ref=e106]:
+            - generic [ref=e108]: 
+            - link "Shorts" [ref=e109] [cursor=pointer]:
+              - /url: ../../shorts/
+        - separator [ref=e110]
+        - list [ref=e111]:
+          - listitem [ref=e112]:
+            - generic [ref=e114]: 
+            - link "Academic Honesty" [ref=e115] [cursor=pointer]:
+              - /url: ../../honesty/
+          - listitem [ref=e116]:
+            - generic [ref=e118]: 
+            - link "CS50 Certificate" [ref=e119] [cursor=pointer]:
+              - /url: ../../certificate/
+          - listitem [ref=e120]:
+            - generic [ref=e122]: 
+            - link "FAQs" [ref=e123] [cursor=pointer]:
+              - /url: ../../faqs/
+          - listitem [ref=e124]:
+            - generic [ref=e126]: 
+            - link "Gradebook" [ref=e127] [cursor=pointer]:
+              - /url: https://cs50.me/cs50p
+          - listitem [ref=e128]:
+            - generic [ref=e130]: 
+            - link "Staff" [ref=e131] [cursor=pointer]:
+              - /url: ../../staff/
+          - listitem:
+            - generic [ref=e133]: 
+        - separator [ref=e134]
+        - list [ref=e135]:
+          - listitem [ref=e136]:
+            - generic [ref=e138]: 
+            - link "Apple TV" [ref=e139] [cursor=pointer]:
+              - /url: https://apps.apple.com/us/app/cs50/id1631064453
+          - listitem [ref=e140]:
+            - generic [ref=e142]: 
+            - link "edX" [ref=e143] [cursor=pointer]:
+              - /url: https://cs50.edx.org/python
+          - listitem [ref=e144]:
+            - generic [ref=e146]: 
+            - link "freeCodeCamp" [ref=e147] [cursor=pointer]:
+              - /url: https://www.youtube.com/watch?v=nLRL_NcnK-4
+          - listitem [ref=e148]:
+            - generic [ref=e150]: 
+            - link "Google TV" [ref=e151] [cursor=pointer]:
+              - /url: https://play.google.com/store/apps/details?id=edu.harvard.cs50.googletv
+          - listitem:
+            - generic [ref=e153]: 
+          - listitem:
+            - generic [ref=e155]: 
+          - listitem:
+            - generic [ref=e157]: 
+          - listitem [ref=e158]:
+            - generic [ref=e160]: 
+            - link "Roku new" [ref=e161] [cursor=pointer]:
+              - /url: https://channelstore.roku.com/details/e338f60adfb133abc19eac2da9e5c505:40cee2a1909355bc4496086c8fa4a86f/cs50
+              - text: Roku
+              - generic [ref=e162]: new
+          - listitem [ref=e163]:
+            - generic [ref=e165]: 
+            - link "YouTube" [ref=e166] [cursor=pointer]:
+              - /url: https://youtube.com/playlist?list=PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V
+        - separator [ref=e167]
+        - list [ref=e168]:
+          - listitem [ref=e169]:
+            - generic [ref=e171]: 
+            - link "Status Page" [ref=e172] [cursor=pointer]:
+              - /url: https://cs50.statuspage.io/
+        - separator [ref=e173]
+        - list [ref=e174]:
+          - listitem [ref=e175]:
+            - generic [ref=e177]: 
+            - link "Communities" [ref=e178] [cursor=pointer]:
+              - /url: ../../communities/
+              - strong [ref=e179]: Communities
+          - listitem [ref=e180]:
+            - generic [ref=e182]: 
+            - link "Bluesky" [ref=e183] [cursor=pointer]:
+              - /url: https://bsky.app/profile/cs50.harvard.edu
+          - listitem [ref=e184]:
+            - generic [ref=e186]: 
+            - link "Clubhouse" [ref=e187] [cursor=pointer]:
+              - /url: https://www.clubhouse.com/club/cs50
+          - listitem [ref=e188]:
+            - generic [ref=e190]: 
+            - link "Discord" [ref=e191] [cursor=pointer]:
+              - /url: https://discord.gg/cs50
+            - generic [ref=e192]: Q&A
+          - listitem [ref=e193]:
+            - generic [ref=e195]: 
+            - link "Ed" [ref=e196] [cursor=pointer]:
+              - /url: https://cs50.edx.org/ed
+            - generic [ref=e197]: Q&A
+          - listitem [ref=e198]:
+            - generic [ref=e200]: 
+            - link "Facebook Group" [ref=e201] [cursor=pointer]:
+              - /url: https://www.facebook.com/groups/cs50/
+            - generic [ref=e202]: Q&A
+          - listitem [ref=e203]:
+            - generic [ref=e205]: 
+            - link "Facebook Page" [ref=e206] [cursor=pointer]:
+              - /url: https://www.facebook.com/cs50/
+          - listitem [ref=e207]:
+            - generic [ref=e209]: 
+            - link "GitHub" [ref=e210] [cursor=pointer]:
+              - /url: https://github.com/cs50
+          - listitem [ref=e211]:
+            - generic [ref=e213]: 
+            - link "Gitter" [ref=e214] [cursor=pointer]:
+              - /url: https://gitter.im/cs50/x
+            - generic [ref=e215]: Q&A
+          - listitem [ref=e216]:
+            - generic [ref=e218]: 
+            - link "Instagram" [ref=e219] [cursor=pointer]:
+              - /url: https://instagram.com/cs50
+          - listitem [ref=e220]:
+            - generic [ref=e222]: 
+            - link "LinkedIn Group" [ref=e223] [cursor=pointer]:
+              - /url: https://www.linkedin.com/groups/7437240/
+          - listitem [ref=e224]:
+            - generic [ref=e226]: 
+            - link "LinkedIn Page" [ref=e227] [cursor=pointer]:
+              - /url: https://www.linkedin.com/school/CS50/
+          - listitem [ref=e228]:
+            - generic [ref=e230]: 
+            - link "Medium" [ref=e231] [cursor=pointer]:
+              - /url: https://cs50.medium.com/
+          - listitem [ref=e232]:
+            - generic [ref=e234]: 
+            - link "Quora" [ref=e235] [cursor=pointer]:
+              - /url: https://www.quora.com/topic/CS50
+          - listitem [ref=e236]:
+            - generic [ref=e238]: 
+            - link "Reddit" [ref=e239] [cursor=pointer]:
+              - /url: https://www.reddit.com/r/cs50/
+            - generic [ref=e240]: Q&A
+          - listitem [ref=e241]:
+            - generic [ref=e243]: 
+            - link "Slack" [ref=e244] [cursor=pointer]:
+              - /url: https://cs50.edx.org/slack
+            - generic [ref=e245]: Q&A
+          - listitem [ref=e246]:
+            - generic [ref=e248]: 
+            - link "Snapchat" [ref=e249] [cursor=pointer]:
+              - /url: https://www.snapchat.com/add/cs50
+          - listitem [ref=e250]:
+            - generic [ref=e252]: 
+            - link "SoundCloud" [ref=e253] [cursor=pointer]:
+              - /url: https://soundcloud.com/cs50
+          - listitem [ref=e254]:
+            - generic [ref=e256]: 
+            - link "Stack Exchange" [ref=e257] [cursor=pointer]:
+              - /url: https://cs50.stackexchange.com/
+            - generic [ref=e258]: Q&A
+          - listitem [ref=e259]:
+            - generic [ref=e261]: 
+            - link "Telegram" [ref=e262] [cursor=pointer]:
+              - /url: https://t.me/cs50x
+          - listitem [ref=e263]:
+            - generic [ref=e265]: 
+            - link "TikTok" [ref=e266] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@cs50
+          - listitem [ref=e267]:
+            - generic [ref=e269]: 
+            - link "Threads" [ref=e270] [cursor=pointer]:
+              - /url: https://www.threads.net/@cs50
+          - listitem [ref=e271]:
+            - generic [ref=e273]: 
+            - link "X Account" [ref=e274] [cursor=pointer]:
+              - /url: https://x.com/cs50
+          - listitem [ref=e275]:
+            - generic [ref=e277]: 
+            - link "X Community" [ref=e278] [cursor=pointer]:
+              - /url: https://x.com/i/communities/1722308663522594923
+          - listitem [ref=e279]:
+            - generic [ref=e281]: 
+            - link "YouTube" [ref=e282] [cursor=pointer]:
+              - /url: https://www.youtube.com/subscription_center?add_user=cs50tv
+        - separator [ref=e283]
+        - list [ref=e284]:
+          - listitem [ref=e285]:
+            - generic [ref=e287]: 
+            - link "Courses" [ref=e288] [cursor=pointer]:
+              - /url: ../../courses/
+              - strong [ref=e289]: Courses
+          - listitem [ref=e290]:
+            - generic [ref=e292]: 
+            - link "CS50x" [ref=e293] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/x
+          - listitem [ref=e294]:
+            - generic [ref=e296]: 
+            - link "CS50 2D" [ref=e297] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/games
+          - listitem [ref=e298]:
+            - generic [ref=e300]: 
+            - link "CS50 AI" [ref=e301] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/ai
+          - listitem [ref=e302]:
+            - generic [ref=e304]: 
+            - link "CS50 Business" [ref=e305] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/business
+          - listitem [ref=e306]:
+            - generic [ref=e308]: 
+            - link "CS50 Cybersecurity" [ref=e309] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/cybersecurity
+          - listitem [ref=e310]:
+            - generic [ref=e312]: 
+            - link "CS50 for Lawyers" [ref=e313] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/law
+          - listitem [ref=e314]:
+            - generic [ref=e316]: 
+            - link "CS50 Python" [ref=e317] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/python
+          - listitem [ref=e318]:
+            - generic [ref=e320]: 
+            - link "CS50 R" [ref=e321] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/r
+          - listitem [ref=e322]:
+            - generic [ref=e324]: 
+            - link "CS50 Scratch" [ref=e325] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/scratch
+          - listitem [ref=e326]:
+            - generic [ref=e328]: 
+            - link "CS50 SQL" [ref=e329] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/sql
+          - listitem [ref=e330]:
+            - generic [ref=e332]: 
+            - link "CS50 Web" [ref=e333] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/web
+        - separator [ref=e334]
+        - paragraph [ref=e335]:
+          - link "Harvard Shop" [ref=e336] [cursor=pointer]:
+            - /url: https://cs50.harvardshop.com/
+            - img "Harvard Shop" [ref=e337]
+        - separator [ref=e338]
+        - paragraph [ref=e339]:
+          - link " License" [ref=e340] [cursor=pointer]:
+            - /url: ../../license/
+            - generic [ref=e341]: 
+            - text: License
+    - main [ref=e342]:
+      - heading "Problem Set 0" [level=1] [ref=e343]:
+        - link "Problem Set 0" [ref=e344] [cursor=pointer]:
+          - /url: "#problem-set-0"
+      - heading "What to Do" [level=2] [ref=e345]:
+        - link "What to Do" [ref=e346] [cursor=pointer]:
+          - /url: "#what-to-do"
+      - list [ref=e347]:
+        - listitem [ref=e348]:
+          - text: Submit
+          - link "this form" [ref=e349] [cursor=pointer]:
+            - /url: https://forms.cs50.io/27a35e60-490a-4e42-8574-6b55154ae760
+          - text: .
+        - listitem [ref=e350]:
+          - text: Visit
+          - link "this link" [ref=e351] [cursor=pointer]:
+            - /url: https://submit.cs50.io/invites/579861a2825849178cd11315c055bc49
+          - text: ", log in with your GitHub account, and click"
+          - strong [ref=e352]: Authorize CS50
+          - text: .
+        - listitem [ref=e353]:
+          - text: Check the box indicating that you’d like to grant course staff access to your submission, and click
+          - strong [ref=e354]: Join course
+          - text: .
+        - listitem [ref=e355]:
+          - text: Log into
+          - link "cs50.dev" [ref=e356] [cursor=pointer]:
+            - /url: https://cs50.dev/
+          - text: ", which is a cloud-based version of Visual Studio Code (VS Code) that provides you with your very own “codespace” with everything that you need for the course pre-installed. No need to download and install VS Code or Python on your own Mac or PC! If not already familiar, be sure to watch the"
+          - link "Visual Studio Code for CS50 Short" [ref=e357] [cursor=pointer]:
+            - /url: ../../shorts/visual_studio_code_for_cs50/
+          - text: for a full overview.
+        - listitem [ref=e358]:
+          - text: Once your codespace has loaded, close any
+          - strong [ref=e359]: Welcome
+          - text: tabs that might have opened by default
+        - listitem [ref=e360]:
+          - text: Execute
+          - code [ref=e361]: update50
+          - text: in your codespace’s terminal window to ensure that your codespace is up-to-date; if prompted, click
+          - strong [ref=e362]: Rebuild now
+          - text: .
+        - listitem [ref=e363]:
+          - text: "Submit all of the problems below:"
+          - list [ref=e364]:
+            - listitem [ref=e365]:
+              - generic [ref=e367]: 
+              - link "Indoor Voice" [ref=e368] [cursor=pointer]:
+                - /url: indoor/
+            - listitem [ref=e369]:
+              - generic [ref=e371]: 
+              - link "Playback Speed" [ref=e372] [cursor=pointer]:
+                - /url: playback/
+            - listitem [ref=e373]:
+              - generic [ref=e375]: 
+              - link "Making Faces" [ref=e376] [cursor=pointer]:
+                - /url: faces/
+            - listitem [ref=e377]:
+              - generic [ref=e379]: 
+              - link "Einstein" [ref=e380] [cursor=pointer]:
+                - /url: einstein/
+            - listitem [ref=e381]:
+              - generic [ref=e383]: 
+              - link "Tip Calculator" [ref=e384] [cursor=pointer]:
+                - /url: tip/
+      - heading "When to Do It" [level=2] [ref=e385]:
+        - link "When to Do It" [ref=e386] [cursor=pointer]:
+          - /url: "#when-to-do-it"
+      - paragraph [ref=e387]:
+        - text: By
+        - link "Friday, January 1, 2027 at 5:29 AM GMT+5:30" [ref=e388] [cursor=pointer]:
+          - /url: https://time.cs50.io/20261231T235900Z
+        - text: .

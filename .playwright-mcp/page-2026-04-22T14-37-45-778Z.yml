@@ -1,0 +1,193 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: expand_more
+    - generic [ref=e5]:
+      - link "MIT OpenCourseWare" [ref=e8] [cursor=pointer]:
+        - /url: /
+        - img "MIT OpenCourseWare" [ref=e9]
+      - generic [ref=e10]:
+        - link "search" [ref=e11] [cursor=pointer]:
+          - /url: /search/
+          - generic [ref=e12]: search
+        - link "Give Now - Donate to MIT OpenCourseWare" [ref=e13] [cursor=pointer]:
+          - /url: https://giving.mit.edu/give/to/ocw/?utm_source=ocw&utm_medium=homepage_banner&utm_campaign=nextgen_home
+          - generic [ref=e14]: GIVE NOW
+        - link "about ocw" [ref=e15] [cursor=pointer]:
+          - /url: /about
+        - link "help & faqs" [ref=e16] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us
+        - link "contact us" [ref=e17] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us/requests/new
+  - generic [ref=e21]:
+    - text: 18.994 | Fall 2004 | Undergraduate
+    - heading "Seminar in Geometry" [level=1] [ref=e22]:
+      - link "Seminar in Geometry" [ref=e23] [cursor=pointer]:
+        - /url: /courses/18-994-seminar-in-geometry-fall-2004/
+  - generic [ref=e25]:
+    - navigation "Course materials" [ref=e29]:
+      - list [ref=e30]:
+        - listitem [ref=e31]:
+          - link "Syllabus" [ref=e34] [cursor=pointer]:
+            - /url: /courses/18-994-seminar-in-geometry-fall-2004/pages/syllabus/
+        - listitem [ref=e35]:
+          - link "Calendar" [ref=e38] [cursor=pointer]:
+            - /url: /courses/18-994-seminar-in-geometry-fall-2004/pages/calendar/
+        - listitem [ref=e39]:
+          - link "Readings" [ref=e42] [cursor=pointer]:
+            - /url: /courses/18-994-seminar-in-geometry-fall-2004/pages/readings/
+        - listitem [ref=e43]:
+          - link "Lecture Notes" [ref=e46] [cursor=pointer]:
+            - /url: /courses/18-994-seminar-in-geometry-fall-2004/pages/lecture-notes/
+        - listitem [ref=e47]:
+          - link "Assignments" [ref=e50] [cursor=pointer]:
+            - /url: /courses/18-994-seminar-in-geometry-fall-2004/pages/assignments/
+        - listitem [ref=e51]:
+          - link "Projects" [ref=e54] [cursor=pointer]:
+            - /url: /courses/18-994-seminar-in-geometry-fall-2004/pages/projects/
+        - listitem [ref=e55]:
+          - link "Related Resources" [ref=e58] [cursor=pointer]:
+            - /url: /courses/18-994-seminar-in-geometry-fall-2004/pages/related-resources/
+    - generic [ref=e62]:
+      - generic [ref=e64]:
+        - banner [ref=e66]:
+          - generic [ref=e68]:
+            - generic [ref=e69]: Assignments
+            - heading "hwk1.pdf" [level=2] [ref=e70]
+        - generic [ref=e71]:
+          - generic [ref=e72]:
+            - generic [ref=e73]: "Description:"
+            - paragraph [ref=e75]: Assigned problems for homework.
+          - generic [ref=e76]:
+            - generic [ref=e77]: "Resource Type:"
+            - generic [ref=e78]: Assignments
+          - generic [ref=e81]:
+            - generic [ref=e82]:
+              - link "Download file" [ref=e83] [cursor=pointer]:
+                - /url: /courses/18-994-seminar-in-geometry-fall-2004/76c1dd035d4a0cc242f0c94d0f7324aa_hwk1.pdf
+                - generic [ref=e85]: pdf
+                - generic [ref=e86]:
+                  - img [ref=e88]
+                  - generic [ref=e89]: 35 kB
+              - generic [ref=e90]: hwk1.pdf
+            - link "Download File" [ref=e93] [cursor=pointer]:
+              - /url: /courses/18-994-seminar-in-geometry-fall-2004/76c1dd035d4a0cc242f0c94d0f7324aa_hwk1.pdf
+          - iframe [ref=e96]:
+            
+      - button "Course Info" [expanded] [ref=e97] [cursor=pointer]
+      - generic [ref=e98]:
+        - generic [ref=e99]:
+          - heading "Course Info" [level=2] [ref=e101]
+          - generic [ref=e104]:
+            - generic [ref=e105]:
+              - heading "Instructor" [level=5] [ref=e106]
+              - list [ref=e108]:
+                - listitem [ref=e109]:
+                  - link "Dr. Emma Carberry" [ref=e110] [cursor=pointer]:
+                    - /url: /search/?q=Dr.+Emma+Carberry
+            - generic [ref=e111]:
+              - heading "Departments" [level=5] [ref=e112]
+              - list [ref=e114]:
+                - listitem [ref=e115]:
+                  - link "Mathematics" [ref=e116] [cursor=pointer]:
+                    - /url: /search/?d=Mathematics
+            - generic [ref=e117]:
+              - heading "As Taught In" [level=5] [ref=e118]
+              - generic [ref=e119]: Fall 2004
+            - generic [ref=e120]:
+              - heading "Level" [level=5] [ref=e121]
+              - link "Undergraduate" [ref=e123] [cursor=pointer]:
+                - /url: /search/?l=Undergraduate
+        - generic [ref=e124]:
+          - generic [ref=e125]:
+            - heading "Topics" [level=5] [ref=e126]
+            - list [ref=e127]:
+              - listitem [ref=e128]:
+                - generic [ref=e129]:
+                  - button "Mathematics subtopics" [expanded] [ref=e130] [cursor=pointer]:
+                    - generic [ref=e131]: expand_more
+                  - link "Mathematics" [ref=e133] [cursor=pointer]:
+                    - /url: /search/?t=Mathematics
+                - list "Subtopics" [ref=e134]:
+                  - listitem [ref=e135]:
+                    - link "Calculus" [ref=e138] [cursor=pointer]:
+                      - /url: /search/?t=Calculus
+                    - list "Specialties"
+                  - listitem [ref=e139]:
+                    - link "Differential Equations" [ref=e142] [cursor=pointer]:
+                      - /url: /search/?t=Differential+Equations
+                    - list "Specialties"
+                  - listitem [ref=e143]:
+                    - link "Linear Algebra" [ref=e146] [cursor=pointer]:
+                      - /url: /search/?t=Linear+Algebra
+                    - list "Specialties"
+                  - listitem [ref=e147]:
+                    - link "Mathematical Analysis" [ref=e150] [cursor=pointer]:
+                      - /url: /search/?t=Mathematical+Analysis
+                    - list "Specialties"
+                  - listitem [ref=e151]:
+                    - link "Topology and Geometry" [ref=e154] [cursor=pointer]:
+                      - /url: /search/?t=Topology+and+Geometry
+                    - list "Specialties"
+          - generic [ref=e155]:
+            - heading "Learning Resource Types" [level=5] [ref=e156]
+            - generic [ref=e158]:
+              - generic [ref=e161]:
+                - generic [ref=e162]: notes
+                - generic [ref=e163]: Lecture Notes
+              - generic [ref=e166]:
+                - generic [ref=e167]: assignment
+                - generic [ref=e168]: Problem Sets
+              - generic [ref=e171]:
+                - generic [ref=e172]: grading
+                - generic [ref=e173]: Projects with Examples
+          - separator [ref=e174]
+          - button "Download Course" [ref=e176] [cursor=pointer]:
+            - generic [ref=e177]: Download Course
+  - generic [ref=e179]:
+    - generic [ref=e181]:
+      - generic [ref=e183]:
+        - link "MIT Open Learning" [ref=e184] [cursor=pointer]:
+          - /url: https://openlearning.mit.edu/
+          - img "MIT Open Learning" [ref=e185]
+        - generic [ref=e186]:
+          - generic [ref=e187]: Over 2,500 courses & materials
+          - generic [ref=e188]:
+            - text: Freely sharing knowledge with learners and educators around the world.
+            - link "Learn more" [ref=e189] [cursor=pointer]:
+              - /url: /about
+      - generic [ref=e191]:
+        - link "facebook" [ref=e193] [cursor=pointer]:
+          - /url: https://www.facebook.com/MITOCW
+          - img "facebook" [ref=e194]
+        - link "instagram" [ref=e196] [cursor=pointer]:
+          - /url: https://www.instagram.com/mitocw
+          - img "instagram" [ref=e197]
+        - link "x (formerly twitter)" [ref=e199] [cursor=pointer]:
+          - /url: https://twitter.com/MITOCW
+          - img "x (formerly twitter)" [ref=e200]
+        - link "youtube" [ref=e202] [cursor=pointer]:
+          - /url: https://www.youtube.com/mitocw
+          - img "youtube" [ref=e203]
+        - link "linkedin" [ref=e205] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/mit-opencourseware/
+          - img "linkedin" [ref=e206]
+        - link "bluesky" [ref=e208] [cursor=pointer]:
+          - /url: https://bsky.app/profile/mitocw.bsky.social
+          - img "bluesky" [ref=e209]
+        - link "mastodon" [ref=e211] [cursor=pointer]:
+          - /url: https://mastodon.social/@mitocw
+          - img "mastodon" [ref=e212]
+    - generic [ref=e214]:
+      - generic [ref=e216]:
+        - generic [ref=e217]: © 2001–2026 Massachusetts Institute of Technology
+        - link "Accessibility" [ref=e219] [cursor=pointer]:
+          - /url: https://accessibility.mit.edu
+        - link "Creative Commons License" [ref=e221] [cursor=pointer]:
+          - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+        - link "Terms and Conditions" [ref=e223] [cursor=pointer]:
+          - /url: /pages/privacy-and-terms-of-use/
+      - generic [ref=e226]:
+        - text: "Proud member of:"
+        - link "Open Education Global" [ref=e227] [cursor=pointer]:
+          - /url: https://www.oeglobal.org/
+          - img "Open Education Global" [ref=e228]

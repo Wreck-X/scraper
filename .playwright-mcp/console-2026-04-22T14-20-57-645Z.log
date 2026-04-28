@@ -1,0 +1,8 @@
+[    4697ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.biologycorner.com/worksheets/cells.html:0
+[    6561ms] [LOG] waldo dom loaded @ https://cdn.thisiswaldo.com/static/js/719.js:0
+[    6567ms] [LOG] init @ https://cdn.thisiswaldo.com/static/js/719.js:0
+[    6911ms] [WARNING]  is not a valid value for uspDnsText @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.biologycorner.com:1
+[    7105ms] [LOG] uspData set usp out of jurisiction value @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.biologycorner.com:1
+[    7105ms] [WARNING] Google basic consent is not applicable. @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.biologycorner.com:1
+[    7106ms] [WARNING] Regulation is not applicable, hence visit event is not sent. @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.biologycorner.com:1
+[    7107ms] [LOG] Regulation is not applicable, but make signalStatus as ready. @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.biologycorner.com:1

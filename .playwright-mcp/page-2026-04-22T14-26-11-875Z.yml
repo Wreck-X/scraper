@@ -1,0 +1,414 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=e3]:
+    - link "NCTE Books Essential Reading" [ref=e10] [cursor=pointer]:
+      - /url: https://servedbyadbutler.com/redirect.spark?MID=184280&plid=1860879&setID=578797&channelID=0&CID=0&banID=520744261&PID=0&textadID=0&tc=1&rnd=2393774&scheduleID=1792127&placementScheduleId=1792127&adItemScheduleId=0&adSize=728x90&metadata=%5B%5D&mt=1776867966982683&sw=1280&sh=720&spr=1&referrer=https%3A%2F%2Fwww.readwritethink.org%2Fclassroom-resources%2Flesson-plans%3Fgrade%3D9-12&request_uuid=b61f9c2f-971d-4a65-8741-402a7910f328&hc=7b013d26d448e749ba601af15947bce29f971268&location=
+      - img "NCTE Books Essential Reading" [ref=e11]
+    - banner [ref=e12]:
+      - generic [ref=e13]:
+        - link "ReadWriteThink - Powered by NCTE" [ref=e15] [cursor=pointer]:
+          - /url: https://www.readwritethink.org/
+          - generic [ref=e16]: ReadWriteThink - Powered by NCTE
+        - navigation [ref=e17]:
+          - list [ref=e18]:
+            - listitem [ref=e19]:
+              - link "About" [ref=e20] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e21]:
+              - link "Classroom Resources" [ref=e22] [cursor=pointer]:
+                - /url: /classroom-resources
+            - listitem [ref=e23]:
+              - link "Collections" [ref=e24] [cursor=pointer]:
+                - /url: /collections
+            - listitem [ref=e25]:
+              - link "Professional Development" [ref=e26] [cursor=pointer]:
+                - /url: /professional-development
+            - listitem [ref=e27]:
+              - link "Join NCTE(link is external)" [ref=e28] [cursor=pointer]:
+                - /url: https://ncte.org/membership/
+                - text: Join
+                - generic [ref=e29]:
+                  - text: NCTE
+                  - img "(link is external)" [ref=e30]
+            - listitem [ref=e33]:
+              - link "Contact Us" [ref=e34] [cursor=pointer]:
+                - /url: /contact
+      - text:     
+    - main [ref=e35]:
+      - generic [ref=e36]:
+        - navigation "Breadcrumb" [ref=e40]:
+          - heading "Breadcrumb" [level=2] [ref=e41]
+          - list [ref=e42]:
+            - listitem [ref=e43]:
+              - link "Home" [ref=e44] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e45]:
+              - link "Classroom Resources" [ref=e46] [cursor=pointer]:
+                - /url: /classroom-resources
+        - generic [ref=e49]:
+          - generic [ref=e50]:
+            - generic [ref=e51] [cursor=pointer]: Search
+            - textbox "Search" [ref=e52]:
+              - /placeholder: Start searching now
+          - button "" [ref=e54] [cursor=pointer]
+        - generic [ref=e55]:
+          - checkbox [ref=e56]
+          - generic [ref=e60]:
+            - heading "Lesson Plans" [level=1] [ref=e62]
+            - article [ref=e64]:
+              - generic [ref=e66]:
+                - generic [ref=e74]:
+                  - heading "Lesson Plans" [level=2] [ref=e75]
+                  - paragraph [ref=e76]: We have hundreds of standards-based lesson plans written and reviewed by educators using current research and the best instructional practices. Find the perfect one for your classroom.
+                - generic [ref=e78]:
+                  - heading "Featured Lesson Plans ................................................................................................................................................" [level=2] [ref=e79]:
+                    - generic [ref=e80]: Featured Lesson Plans ................................................................................................................................................
+                  - generic [ref=e81]:
+                    - 'link "Engineering the Perfect Poem by Using the Vocabulary of STEM Grades 7 - 10 Lesson Plan Type: Standard Lesson Engineering the Perfect Poem by Using the Vocabulary of STEM Read More" [ref=e84] [cursor=pointer]':
+                      - /url: /classroom-resources/lesson-plans/engineering-perfect-poem-using
+                      - img "Engineering the Perfect Poem by Using the Vocabulary of STEM" [ref=e87]
+                      - generic [ref=e88]:
+                        - paragraph [ref=e89]: Grades 7 - 10
+                        - paragraph [ref=e90]: "Lesson Plan Type: Standard Lesson"
+                        - heading "Engineering the Perfect Poem by Using the Vocabulary of STEM" [level=3] [ref=e91]:
+                          - generic [ref=e92]: Engineering the Perfect Poem by Using the Vocabulary of STEM
+                        - paragraph [ref=e93]: Read More
+                    - 'link "Hey Diddle, Diddle! Generating Rhymes for Analogy-Based Phonics Instruction Grades 1 Lesson Plan Type: Standard Lesson Hey Diddle, Diddle! Generating Rhymes for Analogy-Based Phonics Instruction Read More" [ref=e97] [cursor=pointer]':
+                      - /url: /classroom-resources/lesson-plans/diddle-diddle-generating-rhymes
+                      - img "Hey Diddle, Diddle! Generating Rhymes for Analogy-Based Phonics Instruction" [ref=e100]
+                      - generic [ref=e101]:
+                        - paragraph [ref=e102]: Grades 1
+                        - paragraph [ref=e103]: "Lesson Plan Type: Standard Lesson"
+                        - heading "Hey Diddle, Diddle! Generating Rhymes for Analogy-Based Phonics Instruction" [level=3] [ref=e104]:
+                          - generic [ref=e105]: Hey Diddle, Diddle! Generating Rhymes for Analogy-Based Phonics Instruction
+                        - paragraph [ref=e106]: Read More
+                    - 'link "Peer Edit With Perfection: Effective Strategies Grades 3 - 5 Lesson Plan Type: Standard Lesson Peer Edit With Perfection: Effective Strategies Read More" [ref=e110] [cursor=pointer]':
+                      - /url: /classroom-resources/lesson-plans/peer-edit-perfection
+                      - 'img "Peer Edit With Perfection: Effective Strategies" [ref=e113]'
+                      - generic [ref=e114]:
+                        - paragraph [ref=e115]: Grades 3 - 5
+                        - paragraph [ref=e116]: "Lesson Plan Type: Standard Lesson"
+                        - 'heading "Peer Edit With Perfection: Effective Strategies" [level=3] [ref=e117]':
+                          - generic [ref=e118]: "Peer Edit With Perfection: Effective Strategies"
+                        - paragraph [ref=e119]: Read More
+                - generic [ref=e123]:
+                  - heading "Most Popular ................................................................................................................................................" [level=2] [ref=e124]:
+                    - generic [ref=e125]: Most Popular ................................................................................................................................................
+                  - list [ref=e126]:
+                    - listitem [ref=e127] [cursor=pointer]: Most Emailed
+                    - text: "|"
+                    - listitem [ref=e128] [cursor=pointer]: Most Viewed
+                    - text: "|"
+                    - listitem [ref=e129] [cursor=pointer]: Most Shared
+                  - generic [ref=e130]:
+                    - generic [ref=e135]:
+                      - heading [level=2]
+                      - generic [ref=e136]:
+                        - link "Storyboarding the Transformation from Dr. Jekyll into Mr. Hyde Grades 9 - 12 Storyboarding the Transformation from Dr. Jekyll into Mr. Hyde Lesson Plan Read More" [ref=e139] [cursor=pointer]:
+                          - /url: /classroom-resources/lesson-plans/storyboarding-transformation-jekyll
+                          - img "Storyboarding the Transformation from Dr. Jekyll into Mr. Hyde" [ref=e142]
+                          - generic [ref=e143]:
+                            - paragraph [ref=e144]: Grades 9 - 12
+                            - heading "Storyboarding the Transformation from Dr. Jekyll into Mr. Hyde" [level=3] [ref=e145]:
+                              - generic [ref=e146]: Storyboarding the Transformation from Dr. Jekyll into Mr. Hyde
+                            - paragraph [ref=e147]: Lesson Plan
+                            - paragraph [ref=e148]: Read More
+                        - link "Acquiring New Vocabulary Through Book Discussion Groups Grades 3 - 5 Acquiring New Vocabulary Through Book Discussion Groups Lesson Plan Read More" [ref=e152] [cursor=pointer]:
+                          - /url: /classroom-resources/lesson-plans/acquiring-vocabulary-through-book
+                          - img "Acquiring New Vocabulary Through Book Discussion Groups" [ref=e155]
+                          - generic [ref=e156]:
+                            - paragraph [ref=e157]: Grades 3 - 5
+                            - heading "Acquiring New Vocabulary Through Book Discussion Groups" [level=3] [ref=e158]:
+                              - generic [ref=e159]: Acquiring New Vocabulary Through Book Discussion Groups
+                            - paragraph [ref=e160]: Lesson Plan
+                            - paragraph [ref=e161]: Read More
+                        - 'link "Thoughtful Threads: Sparking Rich Online Discussions Grades 5 - 12 Thoughtful Threads: Sparking Rich Online Discussions Lesson Plan Read More" [ref=e165] [cursor=pointer]':
+                          - /url: /classroom-resources/lesson-plans/thoughtful-threads-sparking-rich
+                          - 'img "Thoughtful Threads: Sparking Rich Online Discussions" [ref=e168]'
+                          - generic [ref=e169]:
+                            - paragraph [ref=e170]: Grades 5 - 12
+                            - 'heading "Thoughtful Threads: Sparking Rich Online Discussions" [level=3] [ref=e171]':
+                              - generic [ref=e172]: "Thoughtful Threads: Sparking Rich Online Discussions"
+                            - paragraph [ref=e173]: Lesson Plan
+                            - paragraph [ref=e174]: Read More
+                        - link "Teaching Point of View With <em>Two Bad Ants</em> Grades 3 - 5 Teaching Point of View With Two Bad Ants Lesson Plan Read More" [ref=e178] [cursor=pointer]:
+                          - /url: /classroom-resources/lesson-plans/teaching-point-view
+                          - img "Teaching Point of View With <em>Two Bad Ants</em>" [ref=e181]
+                          - generic [ref=e182]:
+                            - paragraph [ref=e183]: Grades 3 - 5
+                            - heading "Teaching Point of View With Two Bad Ants" [level=3] [ref=e184]:
+                              - generic [ref=e185]:
+                                - text: Teaching Point of View With
+                                - emphasis [ref=e186]: Two Bad Ants
+                            - paragraph [ref=e187]: Lesson Plan
+                            - paragraph [ref=e188]: Read More
+                        - 'link "A Picture''s Worth a Thousand Words: From Image to Detailed Narrative Grades 6 - 8 A Picture''s Worth a Thousand Words: From Image to Detailed Narrative Lesson Plan Read More" [ref=e192] [cursor=pointer]':
+                          - /url: /classroom-resources/lesson-plans/picture-worth-thousand-words
+                          - 'img "A Picture''s Worth a Thousand Words: From Image to Detailed Narrative" [ref=e195]'
+                          - generic [ref=e196]:
+                            - paragraph [ref=e197]: Grades 6 - 8
+                            - 'heading "A Picture''s Worth a Thousand Words: From Image to Detailed Narrative" [level=3] [ref=e198]':
+                              - generic [ref=e199]: "A Picture's Worth a Thousand Words: From Image to Detailed Narrative"
+                            - paragraph [ref=e200]: Lesson Plan
+                            - paragraph [ref=e201]: Read More
+                    - generic [ref=e207]:
+                      - heading [level=2]
+                      - generic [ref=e208]:
+                        - 'link "children coloring Grades 3 - 5 Artistic Elements: Exploring Art Through Descriptive Writing Lesson Plan Read More" [ref=e211] [cursor=pointer]':
+                          - /url: /classroom-resources/lesson-plans/artistic-elements-exploring-through
+                          - img "children coloring" [ref=e214]
+                          - generic [ref=e215]:
+                            - paragraph [ref=e216]: Grades 3 - 5
+                            - 'heading "Artistic Elements: Exploring Art Through Descriptive Writing" [level=3] [ref=e217]':
+                              - generic [ref=e218]: "Artistic Elements: Exploring Art Through Descriptive Writing"
+                            - paragraph [ref=e219]: Lesson Plan
+                            - paragraph [ref=e220]: Read More
+                        - 'link "Grades 3 - 5 Book Report Alternative: Writing Resumes for Characters in Historical Fiction Lesson Plan Read More" [ref=e224] [cursor=pointer]':
+                          - /url: /classroom-resources/lesson-plans/book-report-alternative-writing
+                          - img [ref=e227]
+                          - generic [ref=e228]:
+                            - paragraph [ref=e229]: Grades 3 - 5
+                            - 'heading "Book Report Alternative: Writing Resumes for Characters in Historical Fiction" [level=3] [ref=e230]':
+                              - generic [ref=e231]: "Book Report Alternative: Writing Resumes for Characters in Historical Fiction"
+                            - paragraph [ref=e232]: Lesson Plan
+                            - paragraph [ref=e233]: Read More
+                        - link "Grades 3 - 5 Can You Convince Me? Developing Persuasive Writing Lesson Plan Read More" [ref=e237] [cursor=pointer]:
+                          - /url: /classroom-resources/lesson-plans/convince-developing-persuasive-writing
+                          - img [ref=e240]
+                          - generic [ref=e241]:
+                            - paragraph [ref=e242]: Grades 3 - 5
+                            - heading "Can You Convince Me? Developing Persuasive Writing" [level=3] [ref=e243]:
+                              - generic [ref=e244]: Can You Convince Me? Developing Persuasive Writing
+                            - paragraph [ref=e245]: Lesson Plan
+                            - paragraph [ref=e246]: Read More
+                        - link "Inferring How and Why Characters Change Grades 3 - 5 Inferring How and Why Characters Change Lesson Plan Read More" [ref=e250] [cursor=pointer]:
+                          - /url: /classroom-resources/lesson-plans/inferring-characters-change
+                          - img "Inferring How and Why Characters Change" [ref=e253]
+                          - generic [ref=e254]:
+                            - paragraph [ref=e255]: Grades 3 - 5
+                            - heading "Inferring How and Why Characters Change" [level=3] [ref=e256]:
+                              - generic [ref=e257]: Inferring How and Why Characters Change
+                            - paragraph [ref=e258]: Lesson Plan
+                            - paragraph [ref=e259]: Read More
+                        - 'link "Literature Circles: Getting Started Grades 3 - 5 Literature Circles: Getting Started Lesson Plan Read More" [ref=e263] [cursor=pointer]':
+                          - /url: /classroom-resources/lesson-plans/literature-circles-getting-started
+                          - 'img "Literature Circles: Getting Started" [ref=e266]'
+                          - generic [ref=e267]:
+                            - paragraph [ref=e268]: Grades 3 - 5
+                            - 'heading "Literature Circles: Getting Started" [level=3] [ref=e269]':
+                              - generic [ref=e270]: "Literature Circles: Getting Started"
+                            - paragraph [ref=e271]: Lesson Plan
+                            - paragraph [ref=e272]: Read More
+                    - generic [ref=e278]:
+                      - heading [level=2]
+                      - generic [ref=e279]:
+                        - 'link "How-To Writing: Motivating Students to Write for a Real Purpose Grades 3 - 5 How-To Writing: Motivating Students to Write for a Real Purpose Lesson Plan Read More" [ref=e282] [cursor=pointer]':
+                          - /url: /classroom-resources/lesson-plans/writing-motivating-students-write
+                          - 'img "How-To Writing: Motivating Students to Write for a Real Purpose" [ref=e285]'
+                          - generic [ref=e286]:
+                            - paragraph [ref=e287]: Grades 3 - 5
+                            - 'heading "How-To Writing: Motivating Students to Write for a Real Purpose" [level=3] [ref=e288]':
+                              - generic [ref=e289]: "How-To Writing: Motivating Students to Write for a Real Purpose"
+                            - paragraph [ref=e290]: Lesson Plan
+                            - paragraph [ref=e291]: Read More
+                        - 'link "The Frog Beyond the Fairy Tale Character: Searching Informational Texts Grades K - 2 The Frog Beyond the Fairy Tale Character: Searching Informational Texts Lesson Plan Read More" [ref=e295] [cursor=pointer]':
+                          - /url: /classroom-resources/lesson-plans/frog-beyond-fairy-tale
+                          - 'img "The Frog Beyond the Fairy Tale Character: Searching Informational Texts" [ref=e298]'
+                          - generic [ref=e299]:
+                            - paragraph [ref=e300]: Grades K - 2
+                            - 'heading "The Frog Beyond the Fairy Tale Character: Searching Informational Texts" [level=3] [ref=e301]':
+                              - generic [ref=e302]: "The Frog Beyond the Fairy Tale Character: Searching Informational Texts"
+                            - paragraph [ref=e303]: Lesson Plan
+                            - paragraph [ref=e304]: Read More
+                        - link "Grades 3 - 5 Creating a Classroom Newspaper Lesson Plan Read More" [ref=e308] [cursor=pointer]:
+                          - /url: /classroom-resources/lesson-plans/creating-classroom-newspaper
+                          - img [ref=e311]
+                          - generic [ref=e312]:
+                            - paragraph [ref=e313]: Grades 3 - 5
+                            - heading "Creating a Classroom Newspaper" [level=3] [ref=e314]:
+                              - generic [ref=e315]: Creating a Classroom Newspaper
+                            - paragraph [ref=e316]: Lesson Plan
+                            - paragraph [ref=e317]: Read More
+                        - link "Persuasive Techniques in Advertising Grades 9 - 12 Persuasive Techniques in Advertising Lesson Plan Read More" [ref=e321] [cursor=pointer]:
+                          - /url: /classroom-resources/lesson-plans/persuasive-techniques-advertising
+                          - img "Persuasive Techniques in Advertising" [ref=e324]
+                          - generic [ref=e325]:
+                            - paragraph [ref=e326]: Grades 9 - 12
+                            - heading "Persuasive Techniques in Advertising" [level=3] [ref=e327]:
+                              - generic [ref=e328]: Persuasive Techniques in Advertising
+                            - paragraph [ref=e329]: Lesson Plan
+                            - paragraph [ref=e330]: Read More
+                        - 'link "Grades K - 2 Collaborating on a Class Book: Exploring Before-During-After Sequences Lesson Plan Read More" [ref=e334] [cursor=pointer]':
+                          - /url: /classroom-resources/lesson-plans/collaborating-class-book-exploring
+                          - img [ref=e337]
+                          - generic [ref=e338]:
+                            - paragraph [ref=e339]: Grades K - 2
+                            - 'heading "Collaborating on a Class Book: Exploring Before-During-After Sequences" [level=3] [ref=e340]':
+                              - generic [ref=e341]: "Collaborating on a Class Book: Exploring Before-During-After Sequences"
+                            - paragraph [ref=e342]: Lesson Plan
+                            - paragraph [ref=e343]: Read More
+                - generic [ref=e348]:
+                  - generic [ref=e349]:
+                    - heading "Minilessons" [level=3] [ref=e350]
+                    - paragraph [ref=e351]: Teach students the fundamentals by using these quick minilessons
+                    - link "See More " [ref=e352] [cursor=pointer]:
+                      - /url: /search/stype/648
+                  - generic [ref=e353]:
+                    - heading "Units" [level=3] [ref=e354]
+                    - paragraph [ref=e355]: Explore a unit of study through these engaging multiweek lessons.
+                    - link "See More " [ref=e356] [cursor=pointer]:
+                      - /url: /search/stype/649
+                  - generic [ref=e357]:
+                    - heading "Recurring Lessons" [level=3] [ref=e358]
+                    - paragraph [ref=e359]: Some lessons bear repeating; use these lessons daily, weekly, or monthly.
+                    - link "See More " [ref=e360] [cursor=pointer]:
+                      - /url: /search/stype/650
+            - navigation "Classroom Resources Navigation" [ref=e361]:
+              - heading "Classroom Resources Navigation" [level=2] [ref=e362]
+              - list [ref=e363]:
+                - listitem [ref=e364]:
+                  - link "Lesson Plans" [ref=e365] [cursor=pointer]:
+                    - /url: /classroom-resources/lesson-plans
+                - listitem [ref=e366]:
+                  - link "Teaching Comics" [ref=e367] [cursor=pointer]:
+                    - /url: /teaching-comics
+                - listitem [ref=e368]:
+                  - link "Teaching With Primary Resources" [ref=e369] [cursor=pointer]:
+                    - /url: /primary-source-strategies
+                - listitem [ref=e370]:
+                  - link "Calendar" [ref=e371] [cursor=pointer]:
+                    - /url: /calendar
+                - listitem [ref=e372]:
+                  - link "Printouts" [ref=e373] [cursor=pointer]:
+                    - /url: /classroom-resources/printouts
+                - listitem [ref=e374]:
+                  - link "Student Interactives" [ref=e375] [cursor=pointer]:
+                    - /url: /classroom-resources/student-interactives
+    - generic [ref=e381]:
+      - heading "Explore Resources by Grade" [level=2] [ref=e382]
+      - list [ref=e383]:
+        - listitem [ref=e384]:
+          - link "K" [ref=e385] [cursor=pointer]:
+            - /url: /grades/k
+            - generic [ref=e386]: K
+        - listitem [ref=e387]:
+          - link "1-2" [ref=e388] [cursor=pointer]:
+            - /url: /grades/1-2
+        - listitem [ref=e389]:
+          - link "3-4" [ref=e390] [cursor=pointer]:
+            - /url: /grades/3-4
+        - listitem [ref=e391]:
+          - link "5-6" [ref=e392] [cursor=pointer]:
+            - /url: /grades/5-6
+        - listitem [ref=e393]:
+          - link "7-8" [ref=e394] [cursor=pointer]:
+            - /url: /grades/7-8
+        - listitem [ref=e395]:
+          - link "9-10" [ref=e396] [cursor=pointer]:
+            - /url: /grades/9-10
+        - listitem [ref=e397]:
+          - link "11-12" [ref=e398] [cursor=pointer]:
+            - /url: /grades/11-12
+    - contentinfo [ref=e399]:
+      - generic [ref=e400]:
+        - generic [ref=e402]:
+          - generic [ref=e404]:
+            - paragraph [ref=e405]:
+              - img "RWT-logo" [ref=e406]
+            - paragraph [ref=e407]:
+              - img "Powered By NCTE" [ref=e408]
+          - navigation "Footer 1 Menu" [ref=e409]:
+            - heading "Footer 1 Menu" [level=2] [ref=e410]
+            - list [ref=e411]:
+              - listitem [ref=e412]:
+                - link "About" [ref=e413] [cursor=pointer]:
+                  - /url: /about
+              - listitem [ref=e414]:
+                - link "Classroom Resources" [ref=e415] [cursor=pointer]:
+                  - /url: /classroom-resources
+              - listitem [ref=e416]:
+                - link "Professional Development" [ref=e417] [cursor=pointer]:
+                  - /url: /professional-development
+              - listitem [ref=e418]:
+                - link "Collections" [ref=e419] [cursor=pointer]:
+                  - /url: /collections
+              - listitem [ref=e420]:
+                - link "Contact Us" [ref=e421] [cursor=pointer]:
+                  - /url: /contact
+          - navigation "Footer 2 Menu" [ref=e422]:
+            - heading "Footer 2 Menu" [level=2] [ref=e423]
+            - list [ref=e424]:
+              - listitem [ref=e425]:
+                - link "National Council of Teachers of English(link is external)" [ref=e426] [cursor=pointer]:
+                  - /url: https://ncte.org
+                  - text: National Council of Teachers of
+                  - generic [ref=e427]:
+                    - text: English
+                    - img "(link is external)" [ref=e428]
+              - listitem [ref=e431]:
+                - link "Contribute to RWT" [ref=e432] [cursor=pointer]:
+                  - /url: /contribute-to-readwritethink
+              - listitem [ref=e433]:
+                - link "FAQs" [ref=e434] [cursor=pointer]:
+                  - /url: /faq
+              - listitem [ref=e435]:
+                - link "Join NCTE(link is external)" [ref=e436] [cursor=pointer]:
+                  - /url: https://checkout.ncte.org/join
+                  - text: Join
+                  - generic [ref=e437]:
+                    - text: NCTE
+                    - img "(link is external)" [ref=e438]
+          - navigation "Footer 3 Menu" [ref=e441]:
+            - heading "Footer 3 Menu" [level=2] [ref=e442]
+            - list [ref=e443]:
+              - listitem [ref=e444]:
+                - link "Legal Notices" [ref=e445] [cursor=pointer]:
+                  - /url: /legal-notices
+              - listitem [ref=e446]:
+                - link "Privacy Policy" [ref=e447] [cursor=pointer]:
+                  - /url: /legal-notices#privacy
+              - listitem [ref=e448]:
+                - link "Promotional Materials" [ref=e449] [cursor=pointer]:
+                  - /url: /promotional-materials
+              - listitem [ref=e450]:
+                - link "Site Demonstrations" [ref=e451] [cursor=pointer]:
+                  - /url: /site-demonstrations
+        - generic [ref=e452]:
+          - list [ref=e454]:
+            - listitem [ref=e455]:
+              - link " Facebook(link is external)" [ref=e456] [cursor=pointer]:
+                - /url: http://www.facebook.com/ReadWriteThink.org
+                - text: 
+                - generic [ref=e458]:
+                  - text: Facebook
+                  - img "(link is external)" [ref=e459]
+            - listitem [ref=e462]:
+              - link " Twitter(link is external)" [ref=e463] [cursor=pointer]:
+                - /url: https://twitter.com/RWTnow
+                - text: 
+                - generic [ref=e465]:
+                  - text: Twitter
+                  - img "(link is external)" [ref=e466]
+            - listitem [ref=e469]:
+              - link " Instagram(link is external)" [ref=e470] [cursor=pointer]:
+                - /url: https://www.instagram.com/rwt_ncte/
+                - text: 
+                - generic [ref=e472]:
+                  - text: Instagram
+                  - img "(link is external)" [ref=e473]
+            - listitem [ref=e476]:
+              - link " Pinterest(link is external)" [ref=e477] [cursor=pointer]:
+                - /url: https://www.pinterest.com/rwtnow/
+                - text: 
+                - generic [ref=e479]:
+                  - text: Pinterest
+                  - img "(link is external)" [ref=e480]
+            - listitem [ref=e483]:
+              - link " YouTube(link is external)" [ref=e484] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UCGn872Q9PiqLAAYpEdG7xHw
+                - text: 
+                - generic [ref=e486]:
+                  - text: YouTube
+                  - img "(link is external)" [ref=e487]
+          - paragraph [ref=e490]: © NCTE 2026. All rights reserved

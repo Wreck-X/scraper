@@ -1,0 +1,187 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: expand_more expand_more chevron_right chevron_right
+    - generic [ref=e5]:
+      - link "MIT OpenCourseWare" [ref=e8] [cursor=pointer]:
+        - /url: /
+        - img "MIT OpenCourseWare" [ref=e9]
+      - generic [ref=e10]:
+        - link "search" [ref=e11] [cursor=pointer]:
+          - /url: /search/
+          - generic [ref=e12]: search
+        - link "Give Now - Donate to MIT OpenCourseWare" [ref=e13] [cursor=pointer]:
+          - /url: https://giving.mit.edu/give/to/ocw/?utm_source=ocw&utm_medium=homepage_banner&utm_campaign=nextgen_home
+          - generic [ref=e14]: GIVE NOW
+        - link "about ocw" [ref=e15] [cursor=pointer]:
+          - /url: /about
+        - link "help & faqs" [ref=e16] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us
+        - link "contact us" [ref=e17] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us/requests/new
+  - generic [ref=e21]:
+    - text: 21H.221 | Fall 2006 | Undergraduate
+    - heading "The Places of Migration in United States History" [level=1] [ref=e22]:
+      - link "The Places of Migration in United States History" [ref=e23] [cursor=pointer]:
+        - /url: /courses/21h-221-the-places-of-migration-in-united-states-history-fall-2006/
+  - generic [ref=e25]:
+    - navigation "Course materials" [ref=e29]:
+      - list [ref=e30]:
+        - listitem [ref=e31]:
+          - link "Syllabus" [ref=e34] [cursor=pointer]:
+            - /url: /courses/21h-221-the-places-of-migration-in-united-states-history-fall-2006/pages/syllabus/
+        - listitem [ref=e35]:
+          - link "Instructor Insights" [ref=e38] [cursor=pointer]:
+            - /url: /courses/21h-221-the-places-of-migration-in-united-states-history-fall-2006/pages/instructor-insights/
+        - listitem [ref=e39]:
+          - link "Readings" [ref=e42] [cursor=pointer]:
+            - /url: /courses/21h-221-the-places-of-migration-in-united-states-history-fall-2006/pages/readings/
+        - listitem [ref=e43]:
+          - link "Lecture Notes" [ref=e46] [cursor=pointer]:
+            - /url: /courses/21h-221-the-places-of-migration-in-united-states-history-fall-2006/pages/lecture-notes/
+        - listitem [ref=e47]:
+          - link "Assignments" [ref=e50] [cursor=pointer]:
+            - /url: /courses/21h-221-the-places-of-migration-in-united-states-history-fall-2006/pages/assignments/
+        - listitem [ref=e51]:
+          - link "Projects" [ref=e54] [cursor=pointer]:
+            - /url: /courses/21h-221-the-places-of-migration-in-united-states-history-fall-2006/pages/projects/
+    - generic [ref=e58]:
+      - generic [ref=e60]:
+        - banner [ref=e62]:
+          - generic [ref=e64]:
+            - generic [ref=e65]: Assignments
+            - heading "research_paper.pdf" [level=2] [ref=e66]
+        - generic [ref=e67]:
+          - generic [ref=e68]:
+            - generic [ref=e69]: "Description:"
+            - paragraph [ref=e71]: Instructions for the research paper.
+          - generic [ref=e72]:
+            - generic [ref=e73]: "Resource Type:"
+            - generic [ref=e74]: Assignments
+          - generic [ref=e77]:
+            - generic [ref=e78]:
+              - link "Download file" [ref=e79] [cursor=pointer]:
+                - /url: /courses/21h-221-the-places-of-migration-in-united-states-history-fall-2006/d12c85ffaf7ae225e8d751ef65e7ff48_research_paper.pdf
+                - generic [ref=e81]: pdf
+                - generic [ref=e82]:
+                  - img [ref=e84]
+                  - generic [ref=e85]: 21 kB
+              - generic [ref=e86]: research_paper.pdf
+            - link "Download File" [ref=e89] [cursor=pointer]:
+              - /url: /courses/21h-221-the-places-of-migration-in-united-states-history-fall-2006/d12c85ffaf7ae225e8d751ef65e7ff48_research_paper.pdf
+          - iframe [ref=e92]:
+            
+      - button "Course Info" [expanded] [ref=e93] [cursor=pointer]
+      - generic [ref=e94]:
+        - generic [ref=e95]:
+          - heading "Course Info" [level=2] [ref=e97]
+          - generic [ref=e100]:
+            - generic [ref=e101]:
+              - heading "Instructor" [level=5] [ref=e102]
+              - list [ref=e104]:
+                - listitem [ref=e105]:
+                  - link "Prof. Christopher Capozzola" [ref=e106] [cursor=pointer]:
+                    - /url: /search/?q=Prof.+Christopher+Capozzola
+            - generic [ref=e107]:
+              - heading "Departments" [level=5] [ref=e108]
+              - list [ref=e110]:
+                - listitem [ref=e111]:
+                  - link "History" [ref=e112] [cursor=pointer]:
+                    - /url: /search/?d=History
+            - generic [ref=e113]:
+              - heading "As Taught In" [level=5] [ref=e114]
+              - generic [ref=e115]: Fall 2006
+            - generic [ref=e116]:
+              - heading "Level" [level=5] [ref=e117]
+              - link "Undergraduate" [ref=e119] [cursor=pointer]:
+                - /url: /search/?l=Undergraduate
+        - generic [ref=e120]:
+          - generic [ref=e121]:
+            - heading "Topics" [level=5] [ref=e122]
+            - list [ref=e123]:
+              - listitem [ref=e124]:
+                - generic [ref=e125]:
+                  - button "Humanities subtopics" [expanded] [ref=e126] [cursor=pointer]:
+                    - generic [ref=e127]: expand_more
+                  - link "Humanities" [ref=e129] [cursor=pointer]:
+                    - /url: /search/?t=Humanities
+                - list "Subtopics" [ref=e130]:
+                  - listitem [ref=e131]:
+                    - generic [ref=e132]:
+                      - button "History specialties" [expanded] [ref=e133] [cursor=pointer]:
+                        - generic [ref=e134]: expand_more
+                      - link "History" [ref=e136] [cursor=pointer]:
+                        - /url: /search/?t=History
+                    - list "Specialties" [ref=e137]:
+                      - listitem [ref=e138]:
+                        - link "American History" [ref=e140] [cursor=pointer]:
+                          - /url: /search/?t=American+History
+              - listitem [ref=e141]:
+                - generic [ref=e142]:
+                  - button "Social Science subtopics" [ref=e143] [cursor=pointer]:
+                    - generic [ref=e144]: chevron_right
+                  - link "Social Science" [ref=e146] [cursor=pointer]:
+                    - /url: /search/?t=Social+Science
+                - text: chevron_right
+          - generic [ref=e147]:
+            - heading "Learning Resource Types" [level=5] [ref=e148]
+            - generic [ref=e150]:
+              - generic [ref=e153]:
+                - generic [ref=e154]: notes
+                - generic [ref=e155]: Lecture Notes
+              - generic [ref=e158]:
+                - generic [ref=e159]: podcasts
+                - generic [ref=e160]: Podcasts
+              - generic [ref=e163]:
+                - generic [ref=e164]: assignment_turned_in
+                - generic [ref=e165]: Written Assignments with Examples
+          - separator [ref=e166]
+          - button "Download Course" [ref=e168] [cursor=pointer]:
+            - generic [ref=e169]: Download Course
+  - generic [ref=e171]:
+    - generic [ref=e173]:
+      - generic [ref=e175]:
+        - link "MIT Open Learning" [ref=e176] [cursor=pointer]:
+          - /url: https://openlearning.mit.edu/
+          - img "MIT Open Learning" [ref=e177]
+        - generic [ref=e178]:
+          - generic [ref=e179]: Over 2,500 courses & materials
+          - generic [ref=e180]:
+            - text: Freely sharing knowledge with learners and educators around the world.
+            - link "Learn more" [ref=e181] [cursor=pointer]:
+              - /url: /about
+      - generic [ref=e183]:
+        - link "facebook" [ref=e185] [cursor=pointer]:
+          - /url: https://www.facebook.com/MITOCW
+          - img "facebook" [ref=e186]
+        - link "instagram" [ref=e188] [cursor=pointer]:
+          - /url: https://www.instagram.com/mitocw
+          - img "instagram" [ref=e189]
+        - link "x (formerly twitter)" [ref=e191] [cursor=pointer]:
+          - /url: https://twitter.com/MITOCW
+          - img "x (formerly twitter)" [ref=e192]
+        - link "youtube" [ref=e194] [cursor=pointer]:
+          - /url: https://www.youtube.com/mitocw
+          - img "youtube" [ref=e195]
+        - link "linkedin" [ref=e197] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/mit-opencourseware/
+          - img "linkedin" [ref=e198]
+        - link "bluesky" [ref=e200] [cursor=pointer]:
+          - /url: https://bsky.app/profile/mitocw.bsky.social
+          - img "bluesky" [ref=e201]
+        - link "mastodon" [ref=e203] [cursor=pointer]:
+          - /url: https://mastodon.social/@mitocw
+          - img "mastodon" [ref=e204]
+    - generic [ref=e206]:
+      - generic [ref=e208]:
+        - generic [ref=e209]: © 2001–2026 Massachusetts Institute of Technology
+        - link "Accessibility" [ref=e211] [cursor=pointer]:
+          - /url: https://accessibility.mit.edu
+        - link "Creative Commons License" [ref=e213] [cursor=pointer]:
+          - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+        - link "Terms and Conditions" [ref=e215] [cursor=pointer]:
+          - /url: /pages/privacy-and-terms-of-use/
+      - generic [ref=e218]:
+        - text: "Proud member of:"
+        - link "Open Education Global" [ref=e219] [cursor=pointer]:
+          - /url: https://www.oeglobal.org/
+          - img "Open Education Global" [ref=e220]

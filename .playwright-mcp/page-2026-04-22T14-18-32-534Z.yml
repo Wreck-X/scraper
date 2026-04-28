@@ -1,0 +1,295 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]: "Typesetting math: 100%"
+  - banner [ref=e3]:
+    - link [ref=e4] [cursor=pointer]:
+      - /url: https://www.illustrativemathematics.org/
+      - img [ref=e5]
+    - heading "Engage your students with effective distance learning resources. ACCESS RESOURCES>>" [level=5] [ref=e7]:
+      - text: Engage your students with effective distance learning resources.
+      - link "ACCESS RESOURCES>>" [ref=e9] [cursor=pointer]:
+        - /url: https://www.​illustrativemathematics.​org/distance-learning/
+    - navigation:
+      - generic:
+        - list:
+          - listitem
+  - generic [ref=e12]:
+    - generic [ref=e14]:
+      - link "Grade 8" [ref=e16] [cursor=pointer]:
+        - /url: ../../../../8.html
+        - generic [ref=e17]:
+          - generic [ref=e18]: Grade
+          - generic [ref=e19]: "8"
+      - link "Domain The Number System" [ref=e21] [cursor=pointer]:
+        - /url: ../../../NS.html
+        - generic [ref=e22]:
+          - generic [ref=e23]: Domain
+          - generic [ref=e24]: The Number System
+      - link "Cluster Know that there are numbers that are not rational, and approximate them by rational numbers." [ref=e26] [cursor=pointer]:
+        - /url: ../../A.html
+        - generic [ref=e27]:
+          - generic [ref=e28]: Cluster
+          - generic [ref=e29]: Know that there are numbers that are not rational, and approximate them by rational numbers.
+      - link "Task Calculating and Rounding Numbers" [ref=e31] [cursor=pointer]:
+        - /url: 766.html
+        - generic [ref=e32]:
+          - generic [ref=e33]: Task
+          - generic [ref=e34]: Calculating and Rounding Numbers
+    - generic [ref=e37]:
+      - generic [ref=e39]:
+        - link [ref=e40] [cursor=pointer]:
+          - /url: 338.html
+        - link [ref=e42] [cursor=pointer]:
+          - /url: 2066.html
+      - generic [ref=e45]:
+        - heading "Calculating and Rounding Numbers" [level=1] [ref=e46]
+        - generic [ref=e47]:
+          - link [ref=e49] [cursor=pointer]:
+            - /url: http://s3.amazonaws.com/illustrativemathematics/attachments/000/008/939/original/public_task_766.pdf?1462393629
+          - generic [ref=e54]: No Tags
+        - generic [ref=e56]:
+          - text: "Alignments to Content Standards:"
+          - link "8.NS.A" [ref=e57] [cursor=pointer]:
+            - /url: ../../A.html
+        - link "Student View" [ref=e60] [cursor=pointer]:
+          - /url: ../../../../../index.html
+        - generic [ref=e61]:
+          - heading "Task" [level=2] [ref=e62]
+          - paragraph
+          - paragraph [ref=e63]:
+            - text: Lucia's calculator gives a value of
+            - math [ref=e67]:
+              - generic [ref=e69]: "3.14159265"
+            - text: for
+            - math [ref=e72]:
+              - generic [ref=e75]: π
+            - text: .
+          - list [ref=e77]:
+            - listitem [ref=e78]:
+              - text: Is the equation
+              - math [ref=e82]:
+                - generic [ref=e84]:
+                  - generic [ref=e85]: π
+                  - text: =3.14159265
+              - text: valid? Explain.
+            - listitem [ref=e87]:
+              - text: When Lucia computes
+              - math [ref=e90]:
+                - generic [ref=e93]:
+                  - generic:
+                    - generic [ref=e95]: π
+                    - generic [ref=e97]: "2"
+              - text: on her calculator, using the
+              - math [ref=e100]:
+                - generic [ref=e103]: π
+              - text: and square buttons, it shows
+              - math [ref=e108]:
+                - generic [ref=e110]: 9.86960440.
+              - text: On the other hand, when she calculates
+              - math [ref=e113]:
+                - generic [ref=e115]:
+                  - text: (3.14159265
+                  - generic [ref=e116]:
+                    - generic:
+                      - generic [ref=e117]: )
+                      - generic [ref=e118]: "2"
+              - text: on her calculator it shows
+              - math [ref=e122]:
+                - generic [ref=e124]: 9.86960438.
+              - text: Explain why the calculator shows different answers for what appears to be the same quantity.
+        - generic [ref=e125]:
+          - heading "IM Commentary" [level=2] [ref=e126]
+          - paragraph
+          - paragraph [ref=e127]:
+            - text: Calculators are tremendously useful tools but sometimes they can mislead. Whenever dealing with an irrational number, such as
+            - math [ref=e130]:
+              - generic [ref=e133]: π
+            - text: ", the calculator makes an appropriate approximation. For practical purposes this is sufficient. It is important, however, when performing arithmetic operations, to be careful about the effects of working with rounded numbers. The approximation"
+            - math [ref=e137]:
+              - generic [ref=e139]: "3.14159265"
+            - text: for
+            - math [ref=e142]:
+              - generic [ref=e145]: π
+            - text: is a little too small, by a little more than three billionths. On the other hand, when asked to find
+            - math [ref=e149]:
+              - generic [ref=e152]:
+                - generic:
+                  - generic [ref=e154]: π
+                  - generic [ref=e156]: "2"
+            - text: the calculator has a built in algorithm which finds the correct answer to the nearest billionth. Calculators provide many opportunities, when appropriately studied, for understanding the mathematics behind its calculations.
+          - paragraph [ref=e157]:
+            - text: This task is intended for instructional (rather than assessment) purposes, providing an opportunity to discuss technology as it relates to irrational numbers and calculations in general. The task gives a concrete example where rounding and then multiplying does not yield the same answer as multiplying and then rounding. The teacher may wish to remind students of the mathematical symbols usually used where Lucia used "=." The symbols
+            - math [ref=e160]:
+              - generic [ref=e162]: ∼
+            - text: and
+            - math [ref=e165]:
+              - generic [ref=e167]: ≈
+            - text: are both used to mean "is approximately equal to" so Lucia could write
+            - math [ref=e170]:
+              - generic [ref=e172]:
+                - generic [ref=e173]: π
+                - text: ≈3.14159265
+            - text: and this would be correct.
+          - paragraph [ref=e175]:
+            - text: There are many variants on this theme if the teacher wishes to work with an expression other than
+            - math [ref=e178]:
+              - generic [ref=e181]: π
+            - text: . For example, a calculator will find, to eight decimal places, that
+            - math [ref=e186]:
+              - generic [ref=e188]:
+                - generic [ref=e189]:
+                  - generic:
+                    - generic [ref=e191]: "2"
+                    - generic [ref=e194]: √
+                - text: ≈1.41421356.
+            - text: If the student copies this number down and then enters it on the calculator and squares it, the calculator will show
+            - math [ref=e197]:
+              - generic [ref=e199]: "1.99999999"
+            - text: rather than
+            - math [ref=e202]:
+              - generic [ref=e204]: "2"
+            - text: . This also gives some insight into how a calculator works because if the expression on the screen, after calculating
+            - math [ref=e207]:
+              - generic [ref=e210]:
+                - generic:
+                  - generic [ref=e212]: "2"
+                  - generic [ref=e215]: √
+            - text: ", is squared directly, the calculator will show"
+            - math [ref=e218]:
+              - generic [ref=e220]: "2"
+            - text: ": in other words, the calculator has stored in its memory, in this case, more information than is shown on the screen!"
+          - paragraph [ref=e221]:
+            - text: The teacher may also wish to discuss with students the fact that this issue comes up with fractions as well. If the students compute
+            - math [ref=e224]:
+              - generic [ref=e227]:
+                - generic:
+                  - generic [ref=e228]: "1"
+                  - generic [ref=e229]: "17"
+            - text: on a calculator they will find
+            - math [ref=e234]:
+              - generic [ref=e236]: "0.05882353"
+            - text: (or perhaps a few extra digits) but this can not be correct because the decimal expansion of
+            - math [ref=e239]:
+              - generic [ref=e242]:
+                - generic:
+                  - generic [ref=e243]: "1"
+                  - generic [ref=e244]: "17"
+            - text: is not terminating.
+        - generic [ref=e247]:
+          - heading "Solution" [level=2] [ref=e248]
+          - paragraph
+          - list [ref=e249]:
+            - listitem [ref=e250]:
+              - paragraph [ref=e251]:
+                - text: The equation
+                - math [ref=e255]:
+                  - generic [ref=e257]:
+                    - generic [ref=e258]: π
+                    - text: =3.14159265
+                - text: is not valid. The number
+                - math [ref=e262]:
+                  - generic [ref=e265]: π
+                - text: is irrational while
+                - math [ref=e269]:
+                  - generic [ref=e271]: "3.14159265"
+                - text: is a rational number. As an irrational number, the decimal expansion of
+                - math [ref=e274]:
+                  - generic [ref=e277]: π
+                - text: never repeats and
+                - math [ref=e281]:
+                  - generic [ref=e283]: "3.14159265"
+                - text: is the best approximation with
+                - math [ref=e286]:
+                  - generic [ref=e288]: "8"
+                - text: decimal places. To thirty places, the best approximation of
+                - math [ref=e291]:
+                  - generic [ref=e294]: π
+                - text: is
+                - math [ref=e299]:
+                  - generic [ref=e301]: 3.141592653589793238462643383279.
+              - paragraph [ref=e302]:
+                - text: For numbers like
+                - math [ref=e305]:
+                  - generic [ref=e308]: π
+                - text: ","
+                - math [ref=e312]:
+                  - generic [ref=e314]: e
+                - text: ", and"
+                - math [ref=e317]:
+                  - generic [ref=e320]:
+                    - generic:
+                      - generic [ref=e322]: "2"
+                      - generic [ref=e325]: √
+                - text: which have explicit symbols to represent them, it is best to use the symbol rather than converting to a rounded off decimal. In other words, Lucia can just leave the
+                - math [ref=e328]:
+                  - generic [ref=e331]: π
+                - text: without trying to convert to a decimal. In computational contexts where what is sought is not an exact expression but an approximate answer, then it would be appropriate and even necessary to write
+                - math [ref=e336]:
+                  - generic [ref=e338]:
+                    - generic [ref=e339]: π
+                    - text: ≈3.14159265
+                - text: using the approximately equal to sign
+                - math [ref=e343]:
+                  - generic [ref=e345]: ≈
+                - text: instead of the equals sign
+                - math [ref=e348]:
+                  - generic [ref=e350]: =
+                - text: .
+            - listitem [ref=e351]:
+              - paragraph [ref=e352]:
+                - text: When asked to perform the calculation of
+                - math [ref=e355]:
+                  - generic [ref=e357]:
+                    - text: (3.14159265
+                    - generic [ref=e358]:
+                      - generic:
+                        - generic [ref=e359]: )
+                        - generic [ref=e360]: "2"
+                - text: the calculator will find this quantity and round to the nearest hundred millionth since the display only allows to show the answer to the nearest hundred millionth. On the other hand, when asked to find
+                - math [ref=e363]:
+                  - generic [ref=e366]:
+                    - generic:
+                      - generic [ref=e368]: π
+                      - generic [ref=e370]: "2"
+                - text: ", rather than taking an approximate value for"
+                - math [ref=e373]:
+                  - generic [ref=e376]: π
+                - text: and then squaring, the calculator has a built in algorithm which can find the quantity
+                - math [ref=e380]:
+                  - generic [ref=e383]:
+                    - generic:
+                      - generic [ref=e385]: π
+                      - generic [ref=e387]: "2"
+                - text: to the desired level of precision, in this case to the nearest hundred millionth.
+              - paragraph [ref=e388]:
+                - text: The fact that the calculator reads different numbers for
+                - math [ref=e391]:
+                  - generic [ref=e394]:
+                    - generic:
+                      - generic [ref=e396]: π
+                      - generic [ref=e398]: "2"
+                - text: and for
+                - math [ref=e401]:
+                  - generic [ref=e403]:
+                    - text: (3.14159265
+                    - generic [ref=e404]:
+                      - generic:
+                        - generic [ref=e405]: )
+                        - generic [ref=e406]: "2"
+                - text: "indirectly answers (a): since these quantities are not equal, it cannot be that"
+                - math [ref=e409]:
+                  - generic [ref=e411]:
+                    - generic [ref=e412]: π
+                    - text: =3.14159265
+                - text: .
+  - contentinfo [ref=e414]:
+    - generic [ref=e417]:
+      - link:
+        - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+        - img [ref=e418] [cursor=pointer]
+      - paragraph [ref=e419]:
+        - text: Typeset May 4, 2016 at 18:58:52. Licensed by
+        - link "Illustrative Mathematics" [ref=e420] [cursor=pointer]:
+          - /url: https://www.illustrativemathematics.org
+        - text: under a
+        - link "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License." [ref=e421] [cursor=pointer]:
+          - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en_US

@@ -1,0 +1,156 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: expand_more expand_more
+    - generic [ref=e5]:
+      - link "MIT OpenCourseWare" [ref=e8] [cursor=pointer]:
+        - /url: /
+        - img "MIT OpenCourseWare" [ref=e9]
+      - generic [ref=e10]:
+        - link "search" [ref=e11] [cursor=pointer]:
+          - /url: /search/
+          - generic [ref=e12]: search
+        - link "Give Now - Donate to MIT OpenCourseWare" [ref=e13] [cursor=pointer]:
+          - /url: https://giving.mit.edu/give/to/ocw/?utm_source=ocw&utm_medium=homepage_banner&utm_campaign=nextgen_home
+          - generic [ref=e14]: GIVE NOW
+        - link "about ocw" [ref=e15] [cursor=pointer]:
+          - /url: /about
+        - link "help & faqs" [ref=e16] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us
+        - link "contact us" [ref=e17] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us/requests/new
+    - generic [ref=e21]:
+      - text: 7.22 | Fall 2005 | Undergraduate
+      - heading "Developmental Biology" [level=1] [ref=e22]:
+        - link "Developmental Biology" [ref=e23] [cursor=pointer]:
+          - /url: /courses/7-22-developmental-biology-fall-2005/
+  - generic [ref=e25]:
+    - navigation "Course materials" [ref=e29]:
+      - list [ref=e30]:
+        - listitem [ref=e31]:
+          - link "Syllabus" [ref=e34] [cursor=pointer]:
+            - /url: /courses/7-22-developmental-biology-fall-2005/pages/syllabus/
+        - listitem [ref=e35]:
+          - link "Calendar" [ref=e38] [cursor=pointer]:
+            - /url: /courses/7-22-developmental-biology-fall-2005/pages/calendar/
+        - listitem [ref=e39]:
+          - link "Readings" [ref=e42] [cursor=pointer]:
+            - /url: /courses/7-22-developmental-biology-fall-2005/pages/readings/
+        - listitem [ref=e43]:
+          - link "Assignments" [ref=e46] [cursor=pointer]:
+            - /url: /courses/7-22-developmental-biology-fall-2005/pages/assignments/
+        - listitem [ref=e47]:
+          - link "Exams" [ref=e50] [cursor=pointer]:
+            - /url: /courses/7-22-developmental-biology-fall-2005/pages/exams/
+        - listitem [ref=e51]:
+          - link "Study Materials" [ref=e54] [cursor=pointer]:
+            - /url: /courses/7-22-developmental-biology-fall-2005/pages/study-materials/
+    - generic [ref=e57]:
+      - generic [ref=e59]:
+        - heading "Course Description" [level=4] [ref=e60]
+        - generic [ref=e61]:
+          - text: This graduate and advanced undergraduate level lecture and literature discussion course covers the current understanding of the molecular mechanisms that regulate animal development. Evolutionary mechanisms are emphasized as well as the discussion of relevant diseases. Vertebrate (mouse, chick, frog, fish) and …
+          - button "Show more" [ref=e62] [cursor=pointer]
+      - generic [ref=e64]:
+        - heading "Course Info" [level=2] [ref=e66]
+        - generic [ref=e68]:
+          - generic [ref=e69]:
+            - generic [ref=e70]:
+              - heading "Instructors" [level=5] [ref=e71]
+              - list [ref=e73]:
+                - listitem [ref=e74]:
+                  - link "Prof. Hazel Sive" [ref=e75] [cursor=pointer]:
+                    - /url: /search/?q=Prof.+Hazel+Sive
+                - listitem [ref=e76]:
+                  - link "Prof. Martha Constantine-Paton" [ref=e77] [cursor=pointer]:
+                    - /url: /search/?q=Prof.+Martha+Constantine-Paton
+            - generic [ref=e78]:
+              - heading "Departments" [level=5] [ref=e79]
+              - list [ref=e81]:
+                - listitem [ref=e82]:
+                  - link "Biology" [ref=e83] [cursor=pointer]:
+                    - /url: /search/?d=Biology
+          - generic [ref=e86]:
+            - heading "Topics" [level=5] [ref=e87]
+            - list [ref=e88]:
+              - listitem [ref=e89]:
+                - generic [ref=e90]:
+                  - button "Science subtopics" [expanded] [ref=e91] [cursor=pointer]:
+                    - generic [ref=e92]: expand_more
+                  - link "Science" [ref=e94] [cursor=pointer]:
+                    - /url: /search/?t=Science
+                - list "Subtopics" [ref=e95]:
+                  - listitem [ref=e96]:
+                    - generic [ref=e97]:
+                      - button "Biology specialties" [expanded] [ref=e98] [cursor=pointer]:
+                        - generic [ref=e99]: expand_more
+                      - link "Biology" [ref=e101] [cursor=pointer]:
+                        - /url: /search/?t=Biology
+                    - list "Specialties" [ref=e102]:
+                      - listitem [ref=e103]:
+                        - link "Developmental Biology" [ref=e105] [cursor=pointer]:
+                          - /url: /search/?t=Developmental+Biology
+      - generic [ref=e107]:
+        - heading "Learning Resource Types" [level=5] [ref=e108]
+        - generic [ref=e110]:
+          - generic [ref=e113]:
+            - generic [ref=e114]: assignment
+            - generic [ref=e115]: Presentation Assignments
+          - generic [ref=e118]:
+            - generic [ref=e119]: assignment
+            - generic [ref=e120]: Written Assignments
+    - generic [ref=e124]:
+      - generic [ref=e125]:
+        - img "A diagram demonstrating normal vs. animal half alone development of a sea urchin." [ref=e127]
+        - generic [ref=e128]: Normal development and animal half development of an early sea urchin embryo. (Image by MIT OpenCourseWare.)
+      - generic [ref=e129]:
+        - separator [ref=e130]
+        - button "Download Course" [ref=e132] [cursor=pointer]:
+          - generic [ref=e133]: Download Course
+  - generic [ref=e135]:
+    - generic [ref=e137]:
+      - generic [ref=e139]:
+        - link "MIT Open Learning" [ref=e140] [cursor=pointer]:
+          - /url: https://openlearning.mit.edu/
+          - img "MIT Open Learning" [ref=e141]
+        - generic [ref=e142]:
+          - generic [ref=e143]: Over 2,500 courses & materials
+          - generic [ref=e144]:
+            - text: Freely sharing knowledge with learners and educators around the world.
+            - link "Learn more" [ref=e145] [cursor=pointer]:
+              - /url: /about
+      - generic [ref=e147]:
+        - link "facebook" [ref=e149] [cursor=pointer]:
+          - /url: https://www.facebook.com/MITOCW
+          - img "facebook" [ref=e150]
+        - link "instagram" [ref=e152] [cursor=pointer]:
+          - /url: https://www.instagram.com/mitocw
+          - img "instagram" [ref=e153]
+        - link "x (formerly twitter)" [ref=e155] [cursor=pointer]:
+          - /url: https://twitter.com/MITOCW
+          - img "x (formerly twitter)" [ref=e156]
+        - link "youtube" [ref=e158] [cursor=pointer]:
+          - /url: https://www.youtube.com/mitocw
+          - img "youtube" [ref=e159]
+        - link "linkedin" [ref=e161] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/mit-opencourseware/
+          - img "linkedin" [ref=e162]
+        - link "bluesky" [ref=e164] [cursor=pointer]:
+          - /url: https://bsky.app/profile/mitocw.bsky.social
+          - img "bluesky" [ref=e165]
+        - link "mastodon" [ref=e167] [cursor=pointer]:
+          - /url: https://mastodon.social/@mitocw
+          - img "mastodon" [ref=e168]
+    - generic [ref=e170]:
+      - generic [ref=e172]:
+        - generic [ref=e173]: © 2001–2026 Massachusetts Institute of Technology
+        - link "Accessibility" [ref=e175] [cursor=pointer]:
+          - /url: https://accessibility.mit.edu
+        - link "Creative Commons License" [ref=e177] [cursor=pointer]:
+          - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+        - link "Terms and Conditions" [ref=e179] [cursor=pointer]:
+          - /url: /pages/privacy-and-terms-of-use/
+      - generic [ref=e182]:
+        - text: "Proud member of:"
+        - link "Open Education Global" [ref=e183] [cursor=pointer]:
+          - /url: https://www.oeglobal.org/
+          - img "Open Education Global" [ref=e184]

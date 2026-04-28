@@ -1,0 +1,11 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - link "MIT OpenCourseWare" [ref=e8] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e10]
+    - main [ref=e17]:
+      - generic [ref=e22]
+  - button "Open feedback survey" [ref=e593] [cursor=pointer]:
+    - iframe [ref=e594]:
+      - generic [ref=f5e4] [cursor=pointer]: Feedback

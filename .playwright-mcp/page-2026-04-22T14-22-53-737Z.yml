@@ -1,0 +1,136 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - heading "The Human Cheek Cell Print Friendly and PDF" [level=1] [ref=e4]:
+        - text: The Human Cheek Cell
+        - link "Print Friendly and PDF" [ref=e5] [cursor=pointer]:
+          - /url: https://www.printfriendly.com
+          - img "Print Friendly and PDF" [ref=e6]
+      - paragraph:
+        - img "microscope" [ref=e7]
+      - heading "Procedure:" [level=3] [ref=e8]
+      - paragraph [ref=e9]: "1. Put a drop of methylene blue on a slide. Caution: methylene blue will stain clothes and skin."
+      - paragraph [ref=e10]: 2. Gently scrape the inside of your cheek with the flat side of a toothpick. Scrape lightly.
+      - paragraph [ref=e11]: 3. Stir the end of the toothpick in the stain and throw the toothpick away.
+      - paragraph [ref=e12]: 4. Place a coverslip onto the slide.
+      - paragraph [ref=e13]: 5. Use the SCANNING objective first and use the coarse adjustment knob to bring the slide into focus. Cells will appear very tiny at this magnification.
+      - insertion [ref=e15]:
+        - iframe [ref=e17]:
+          
+      - paragraph [ref=e18]: 6. Switch to LOW POWER and use the coarse adjustment knob. Cells should be visible, but they will be small and look like nearly clear purplish blobs. If you are looking at something very dark purple, it is probably not a cell.
+      - paragraph [ref=e19]: 7. Once you think you have located a cell, switch to HIGH POWER and focus using the fine adjustment knob. (Remember, do NOT use the coarse adjustment knob at this point.)
+      - heading "Observations:" [level=3] [ref=e20]:
+        - strong [ref=e21]: "Observations:"
+      - paragraph [ref=e22]:
+        - text: Sketch the cell at low and high power.
+        - generic [ref=e23]:
+          - text: Label the
+          - strong [ref=e24]: nucleus
+          - text: ","
+          - strong [ref=e25]: cytoplasm,
+          - text: and
+          - strong [ref=e26]: cell membrane
+          - text: of a single cell
+        - text: . Draw your cells to scale.
+      - paragraph [ref=e27]
+      - heading "Analysis" [level=3] [ref=e28]
+      - paragraph [ref=e29]: 1. Why is methylene blue necessary?
+      - generic:
+        - insertion:
+          - generic:
+            - iframe
+      - paragraph [ref=e30]:
+        - text: 2. The light
+        - link "microscope" [ref=e31] [cursor=pointer]:
+          - /url: "#"
+          - img [ref=e32]
+          - text: microscope
+        - text: used in the lab is not powerful enough to view other organelles in the cheek cell. What parts of the cell were visible.
+        - link "Binoculars, Telescopes & Optical Devices" [ref=e34] [cursor=pointer]:
+          - img [ref=e36]
+          - text: Binoculars, Telescopes & Optical Devices
+      - paragraph [ref=e38]: 3. List 2 organelles that were NOT visible but could be found in cells if you had a microscope with a better magnification.
+      - paragraph [ref=e41]: 4. Keeping in mind that the mouth is the first site of chemical digestion in a human. Your saliva starts the process of breaking down the food you eat. Keeping this in mind, what organelle do you think would be numerous inside the cells of your mouth?
+      - paragraph [ref=e42]
+      - paragraph [ref=e43]:
+        - link "download pdf" [ref=e44] [cursor=pointer]:
+          - /url: https://drive.google.com/open?id=1fdwhfHZXbnjHY0ayw9HmrSSy0ls-zuzG
+          - img "download pdf" [ref=e45]
+        - link "google doc" [ref=e46] [cursor=pointer]:
+          - /url: https://drive.google.com/open?id=10p7oYlIBNiGffDV3eZ7huCiSEN473m7YxvJpTBj7bYc
+          - img "google doc" [ref=e47]
+      - separator [ref=e48]
+      - heading "Other Microscope Resources" [level=2] [ref=e49]
+      - generic:
+        - insertion:
+          - generic:
+            - iframe
+      - paragraph [ref=e50]:
+        - link "Introduction to the Microscope" [ref=e51] [cursor=pointer]:
+          - /url: https://www.biologycorner.com/2018/08/25/microscope-introduction-e-lab/
+        - text: – E Lab – explore how to use a light microscope (
+        - link "Letter E Slides" [ref=e52] [cursor=pointer]:
+          - /url: https://amzn.to/41QRQhO
+        - text: )
+      - paragraph [ref=e53]:
+        - link "Observing Plant Cells" [ref=e54] [cursor=pointer]:
+          - /url: http://biologycorner.com/worksheets/cell_lab_plant.html
+        - text: – microscope observation of onion and elodea
+      - paragraph [ref=e55]:
+        - link "Comparing Plant and Animal Cells" [ref=e56] [cursor=pointer]:
+          - /url: https://www.biologycorner.com/worksheets/cell-lab-plants-animal.html
+        - text: – compare onion cells to human cheek cells
+      - paragraph [ref=e57]:
+        - 'link "Investigation: Banana Starch and Plastids" [ref=e58] [cursor=pointer]':
+          - /url: https://www.biologycorner.com/2022/10/08/investigation-bananas-starch-and-plastids/
+        - text: – compare a ripe banana to a green banana by viewing plastids stained with iodine
+      - generic [ref=e60]:
+        - generic [ref=e62]:
+          - link "N/A":
+            - /url: https://www.amazon.com/dp/B09TW8CFB7?tag=biologycorn0b-20&linkCode=ogi&th=1&psc=1
+          - img "N/A" [ref=e63]
+        - link "Light Microscope" [ref=e66] [cursor=pointer]:
+          - /url: https://www.amazon.com/dp/B09TW8CFB7?tag=biologycorn0b-20&linkCode=ogi&th=1&psc=1
+    - generic [ref=e67]:
+      - iframe [ref=e71]:
+        
+      - paragraph
+      - insertion [ref=e72]:
+        - iframe [ref=e74]:
+          
+  - contentinfo [ref=e75]:
+    - paragraph [ref=e76]:
+      - text: ©
+      - link "Biologycorner.com" [ref=e77] [cursor=pointer]:
+        - /url: https://www.biologycorner.com/
+    - paragraph [ref=e78]:
+      - link "Creative Commons License" [ref=e79] [cursor=pointer]:
+        - /url: http://creativecommons.org/licenses/by-nc-sa/4.0/
+        - img "Creative Commons License" [ref=e80]
+      - text: This work is licensed under a
+      - link "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License" [ref=e81] [cursor=pointer]:
+        - /url: http://creativecommons.org/licenses/by-nc-sa/4.0/
+      - text: .
+    - insertion:
+      - generic:
+        - iframe
+  - generic [ref=e82]:
+    - generic [ref=e83]:
+      - generic [ref=e84]: "136"
+      - generic [ref=e85]: Shares
+    - generic [ref=e86] [cursor=pointer]:
+      - img "whatsapp sharing button" [ref=e87]
+      - generic [ref=e88]: Share
+    - generic [ref=e89] [cursor=pointer]:
+      - img "facebook sharing button" [ref=e90]
+      - generic [ref=e91]: Share
+    - generic [ref=e92] [cursor=pointer]:
+      - img "twitter sharing button" [ref=e93]
+      - generic [ref=e94]: Post
+    - generic [ref=e95] [cursor=pointer]:
+      - img "odnoklassniki sharing button" [ref=e96]
+      - generic [ref=e97]: Share
+    - generic [ref=e98] [cursor=pointer]:
+      - img "messenger sharing button" [ref=e99]
+      - generic [ref=e100]: Share
+    - img "arrow_left sharing button" [ref=e103] [cursor=pointer]

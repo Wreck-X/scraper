@@ -1,0 +1,296 @@
+- generic [ref=e2]:
+  - banner [ref=e5]:
+    - link "Skip to Content" [ref=e6] [cursor=pointer]:
+      - /url: "#main-content"
+    - generic [ref=e8]:
+      - generic [ref=e9]:
+        - link "The College Board Global Navigation" [ref=e11] [cursor=pointer]:
+          - /url: "#widget-menu-control"
+          - text:  
+          - generic [ref=e12]:
+            - generic [ref=e13]: 
+            - generic [ref=e14]: Open Global Navigation Panel
+        - generic [ref=e15]:
+          - link " The College Board" [ref=e16] [cursor=pointer]:
+            - /url: https://www.collegeboard.org
+            - text: 
+            - generic [ref=e17]: The College Board
+          - text: 
+          - link "AP" [ref=e18] [cursor=pointer]:
+            - /url: /
+            - text: 
+            - generic [ref=e19]: AP
+      - generic [ref=e20]:
+        - text:  
+        - link "Sign in" [ref=e23] [cursor=pointer]:
+          - /url: "#widget-login-control"
+          - strong [ref=e25]: Sign In
+          - generic [ref=e26]: 
+        - generic [ref=e27]:
+          - generic [ref=e30]:
+            - generic [ref=e31]:
+              - textbox "College Board Search" [ref=e32]:
+                - /placeholder: Search
+              - button "Submit Search" [disabled] [ref=e33]:
+                - generic [ref=e34]: 
+            - status [ref=e35]
+          - text: 
+    - generic:
+      - generic: 
+  - generic [ref=e36]:
+    - navigation "Navigation for AP Central" [ref=e39]:
+      - link "AP Central" [ref=e41] [cursor=pointer]:
+        - /url: /
+      - navigation "Menu for AP Central" [ref=e43]:
+        - list [ref=e44]:
+          - listitem [ref=e45]:
+            - link "Home" [ref=e46] [cursor=pointer]:
+              - /url: /
+              - generic [ref=e47]: 
+              - generic [ref=e48]: Home
+          - listitem [ref=e49]:
+            - link "Dates & Deadlines" [ref=e50] [cursor=pointer]:
+              - /url: /about-ap/school-year-timeline
+              - generic [ref=e51]: Dates & Deadlines
+          - listitem [ref=e52]:
+            - link "About AP" [ref=e54] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e55]: About AP
+              - generic [ref=e56]: 
+              - text: 
+          - listitem [ref=e57]:
+            - link "AP Courses & Exams" [ref=e59] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e60]: AP Courses & Exams
+              - generic [ref=e61]: 
+              - text: 
+          - listitem [ref=e62]:
+            - link "Exam Ordering, Administration & Scores" [ref=e64] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e65]: Exam Ordering, Administration & Scores
+              - generic [ref=e66]: 
+              - text: 
+          - text:    
+          - listitem [ref=e67]:
+            - button "More" [ref=e69] [cursor=pointer]:
+              - generic [ref=e70]: More
+              - generic [ref=e71]: 
+              - text: 
+      - text: 
+    - generic:            
+  - main [ref=e72]:
+    - navigation "breadcrumbs" [ref=e78]:
+      - list [ref=e79]:
+        - listitem [ref=e80]:
+          - link "Home" [ref=e81] [cursor=pointer]:
+            - /url: /
+          - text: /
+        - listitem [ref=e82]:
+          - link "AP Courses and Exams" [ref=e83] [cursor=pointer]:
+            - /url: /courses
+          - text: /
+        - listitem [ref=e84]:
+          - link "AP Chemistry" [ref=e85] [cursor=pointer]:
+            - /url: /courses/ap-chemistry
+          - text: /
+        - listitem [ref=e86]:
+          - link "The Exam" [ref=e87] [cursor=pointer]:
+            - /url: /courses/ap-chemistry/exam
+          - text: /
+        - listitem [ref=e88]:
+          - generic [ref=e89]: "Active Page:"
+          - text: AP Chemistry Exam Questions
+    - generic [ref=e95]:
+      - text: 
+      - heading "AP Chemistry Exam Questions" [level=1] [ref=e102]
+      - generic [ref=e103]:
+        - heading "Free-Response Questions (FRQs) and Scoring Information" [level=2] [ref=e104]
+        - region "AP Chemistry studies ap classroom gray box" [ref=e108]:
+          - paragraph [ref=e111]:
+            - text: AP Central provides access to the three most recent years of released exam materials. Educators authorized to teach this course can always access comprehensive and secure practice questions in
+            - link "AP Classroom" [ref=e112] [cursor=pointer]:
+              - /url: https://apclassroom.collegeboard.org/7/home?unit=-9
+            - text: from years prior to those listed on AP Central.
+        - paragraph [ref=e113]: Download free-response questions from exams from the past three years, along with scoring guidelines, sample responses from exam takers, and scoring distributions.
+        - paragraph [ref=e114]:
+          - text: If you are using assistive technology and need help accessing these PDFs in another format, contact Services for Students with Disabilities at 212-713-8333 or by email at
+          - link "ssd@info.collegeboard.org" [ref=e115] [cursor=pointer]:
+            - /url: mailto:ssd@info.collegeboard.org
+          - text: .
+        - generic [ref=e119]:
+          - generic [ref=e120]:
+            - generic:
+              - heading [level=2]
+            - generic [ref=e121]:
+              - button "Expand all -" [ref=e122] [cursor=pointer]: Expand All
+              - button "Collapse all -" [ref=e123] [cursor=pointer]: Collapse All
+          - generic [ref=e124]:
+            - 'link "2025: Free-Response Questions" [ref=e126] [cursor=pointer]':
+              - /url: "#"
+              - 'heading "2025: Free-Response Questions" [level=3] [ref=e127]':
+                - generic [ref=e128]: "2025: Free-Response Questions"
+            - 'link "2024: Free-Response Questions" [ref=e133] [cursor=pointer]':
+              - /url: "#"
+              - 'heading "2024: Free-Response Questions" [level=3] [ref=e134]':
+                - generic [ref=e135]: "2024: Free-Response Questions"
+            - 'link "2023: Free-Response Questions" [ref=e140] [cursor=pointer]':
+              - /url: "#"
+              - 'heading "2023: Free-Response Questions" [level=3] [ref=e141]':
+                - generic [ref=e142]: "2023: Free-Response Questions"
+  - contentinfo [ref=e147]:
+    - region "Footer" [ref=e150]:
+      - link "Back to top of page" [ref=e152] [cursor=pointer]:
+        - /url: "#cbw-header"
+        - text: Top
+      - generic [ref=e155]:
+        - generic [ref=e157]:
+          - heading "Programs" [level=2] [ref=e159]
+          - list [ref=e161]:
+            - listitem [ref=e162]:
+              - link "SAT®" [ref=e163] [cursor=pointer]:
+                - /url: https://satsuite.collegeboard.org/sat?navId=gf-sat
+                - text: SAT
+                - superscript [ref=e164]: ®
+            - listitem [ref=e165]:
+              - link "PSAT/NMSQT®" [ref=e166] [cursor=pointer]:
+                - /url: https://satsuite.collegeboard.org/psat-nmsqt?navId=gf-pn
+                - text: PSAT/NMSQT
+                - superscript [ref=e167]: ®
+            - listitem [ref=e168]:
+              - link "PSAT™ 10" [ref=e169] [cursor=pointer]:
+                - /url: https://satsuite.collegeboard.org/psat-10?navId=gf-p10
+                - text: PSAT
+                - superscript [ref=e170]: ™
+                - text: "10"
+            - listitem [ref=e171]:
+              - link "PSAT™ 8/9" [ref=e172] [cursor=pointer]:
+                - /url: https://satsuite.collegeboard.org/psat-8-9?navId=gf-p89
+                - text: PSAT
+                - superscript [ref=e173]: ™
+                - text: 8/9
+            - listitem [ref=e174]:
+              - link "SpringBoard®" [ref=e175] [cursor=pointer]:
+                - /url: https://springboard.collegeboard.org/?navId=gf-sb
+                - text: SpringBoard
+                - superscript [ref=e176]: ®
+            - listitem [ref=e177]:
+              - link "Pre-AP®" [ref=e178] [cursor=pointer]:
+                - /url: https://pre-ap.collegeboard.org/?navId=gf-preap
+                - text: Pre-AP
+                - superscript [ref=e179]: ®
+            - listitem [ref=e180]:
+              - link "AP®" [ref=e181] [cursor=pointer]:
+                - /url: https://ap.collegeboard.org/?navId=gf-ap
+                - text: AP
+                - superscript [ref=e182]: ®
+            - listitem [ref=e183]:
+              - link "BigFuture®" [ref=e184] [cursor=pointer]:
+                - /url: https://bigfuture.collegeboard.org/?navId=gf-cp
+                - text: BigFuture
+                - superscript [ref=e185]: ®
+            - listitem [ref=e186]:
+              - link "ACCUPLACER®" [ref=e187] [cursor=pointer]:
+                - /url: https://accuplacer.collegeboard.org/?navId=gf-accu
+                - text: ACCUPLACER
+                - superscript [ref=e188]: ®
+            - listitem [ref=e189]:
+              - link "CLEP®" [ref=e190] [cursor=pointer]:
+                - /url: https://clep.collegeboard.org/?navId=gf-clep
+                - text: CLEP
+                - superscript [ref=e191]: ®
+            - listitem [ref=e192]:
+              - link "CSS Profile®" [ref=e193] [cursor=pointer]:
+                - /url: https://cssprofile.collegeboard.org/?navId=gf-css
+                - text: CSS Profile
+                - superscript [ref=e194]: ®
+            - listitem [ref=e195]:
+              - link "Search" [ref=e196] [cursor=pointer]:
+                - /url: https://highered.collegeboard.org/recruitment-admissions/enrollment-solutions/college-board-search?navId=gf-cbsch
+            - listitem [ref=e197]:
+              - link "PowerFAIDS™" [ref=e198] [cursor=pointer]:
+                - /url: https://powerfaids.collegeboard.org/?navId=gf-pfaid
+                - text: PowerFAIDS
+                - superscript [ref=e199]: ™
+        - generic [ref=e201]:
+          - heading "College Board" [level=2] [ref=e203]
+          - list [ref=e205]:
+            - listitem [ref=e206]:
+              - link "About Us" [ref=e207] [cursor=pointer]:
+                - /url: https://about.collegeboard.org/?navId=gf-abt
+            - listitem [ref=e208]:
+              - link "Careers" [ref=e209] [cursor=pointer]:
+                - /url: https://careers.collegeboard.org/?navId=gf-car
+            - listitem [ref=e210]:
+              - link "Membership" [ref=e211] [cursor=pointer]:
+                - /url: https://membership.collegeboard.org/?navId=gf-mem
+            - listitem [ref=e212]:
+              - 'link "All Access: News for Members" [ref=e213] [cursor=pointer]':
+                - /url: https://allaccess.collegeboard.org/?navId=gf-allaccess
+            - listitem [ref=e214]:
+              - link "Newsroom" [ref=e215] [cursor=pointer]:
+                - /url: https://newsroom.collegeboard.org/?navId=gf-news
+            - listitem [ref=e216]:
+              - link "Research" [ref=e217] [cursor=pointer]:
+                - /url: https://research.collegeboard.org/?navId=gf-rsch
+            - listitem [ref=e218]:
+              - link "Services for Students with Disabilities" [ref=e219] [cursor=pointer]:
+                - /url: https://accommodations.collegeboard.org/?navId=gf-ssd
+            - listitem [ref=e220]:
+              - link "Bluebook™ Digital Testing" [ref=e221] [cursor=pointer]:
+                - /url: https://bluebook.collegeboard.org/?navId=gf-bb
+                - text: Bluebook
+                - superscript [ref=e222]: ™
+                - text: Digital Testing
+            - listitem [ref=e223]:
+              - link "Educational Opportunity Center" [ref=e224] [cursor=pointer]:
+                - /url: https://information.collegeboard.org/educational-opportunity-center/?navId=gf-eoc
+            - listitem [ref=e225]:
+              - link "College Board Blog" [ref=e226] [cursor=pointer]:
+                - /url: https://blog.collegeboard.org/?navId=gf-blog
+            - listitem [ref=e227]:
+              - link "Accessibility Services" [ref=e228] [cursor=pointer]:
+                - /url: https://information.collegeboard.org/accessibility-consulting-services?navId=gf-accessibility
+        - list [ref=e233]:
+          - listitem [ref=e234]:
+            - link "Help" [ref=e235] [cursor=pointer]:
+              - /url: https://support.collegeboard.org/?navId=gf-help
+          - listitem [ref=e236]:
+            - link "Contact Us" [ref=e237] [cursor=pointer]:
+              - /url: https://about.collegeboard.org/contact-us?navId=gf-contact
+          - listitem [ref=e238]:
+            - link "Doing Business" [ref=e239] [cursor=pointer]:
+              - /url: https://about.collegeboard.org/doing-business?navId=gf-bus
+          - listitem [ref=e240]:
+            - link "Compliance" [ref=e241] [cursor=pointer]:
+              - /url: https://secure.ethicspoint.com/domain/en/report_custom.asp?clientid=18136&navId=gf-comp
+          - listitem [ref=e242]:
+            - link "Legal Terms for Students" [ref=e243] [cursor=pointer]:
+              - /url: https://privacy.collegeboard.org/student-legal-terms?navId=gf-stterms
+          - listitem [ref=e244]:
+            - link "Legal Terms for Educators and Institutions" [ref=e245] [cursor=pointer]:
+              - /url: https://privacy.collegeboard.org/educator-legal-terms?navId=gf-edterms
+          - listitem [ref=e246]:
+            - link "Manage Cookies" [ref=e247] [cursor=pointer]:
+              - /url: https://privacy.collegeboard.org/manage-cookies?navId=gf-mc
+          - listitem [ref=e248]:
+            - link "Privacy Center" [ref=e249] [cursor=pointer]:
+              - /url: https://privacy.collegeboard.org/?navId=gf-pp
+          - listitem [ref=e250]:
+            - link "Cookie and Web Technologies Notice" [ref=e251] [cursor=pointer]:
+              - /url: https://privacy.collegeboard.org/cookie-notice?navId=gf-cn
+          - listitem [ref=e252]:
+            - link "Privacy Settings" [ref=e253] [cursor=pointer]:
+              - /url: https://my.collegeboard.org/profile/privacy?navId=gf-ps
+          - listitem [ref=e254]:
+            - link "Your Privacy Choices" [ref=e255] [cursor=pointer]:
+              - /url: https://privacyportal.onetrust.com/webform/65a38c3f-4f1f-4acc-9e16-9a9cd7f86053/0778664e-3676-4fa8-846c-a4b9b1b504dd?navId=gf-pc
+          - listitem [ref=e256]:
+            - link "Copyright and Trademark Permissions" [ref=e257] [cursor=pointer]:
+              - /url: https://privacy.collegeboard.org/copyright-trademark?navId=gf-permissions
+          - listitem [ref=e258]:
+            - link "Report Cheating" [ref=e259] [cursor=pointer]:
+              - /url: https://forms.collegeboard.org/reportcheating/s/?navId=gf-rc
+      - paragraph [ref=e262]:
+        - text: © 2026 College Board
+        - generic [ref=e263]: "|"
+        - text: PSAT/NMSQT is a registered trademark of the College Board and National Merit Scholarship Corporation.

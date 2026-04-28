@@ -1,0 +1,161 @@
+- generic [ref=e2]:
+  - generic [ref=e3]: Loaded page ""
+  - link "skip to main content" [ref=e4] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e5]:
+    - generic [ref=e7]:
+      - navigation "Upper Menu" [ref=e8]:
+        - list [ref=e9]:
+          - listitem [ref=e10]:
+            - link "Order Print" [ref=e11] [cursor=pointer]:
+              - /url: /print/
+          - listitem [ref=e12]:
+            - link "Our Impact" [ref=e13] [cursor=pointer]:
+              - /url: /impact
+          - listitem [ref=e14]:
+            - link "Supporters" [ref=e15] [cursor=pointer]:
+              - /url: /foundation
+          - listitem [ref=e16]:
+            - link "Blog" [ref=e17] [cursor=pointer]:
+              - /url: /blog
+          - listitem [ref=e18]:
+            - link "Give" [ref=e19] [cursor=pointer]:
+              - /url: https://riceconnect.rice.edu/donation/support-openstax-header
+          - listitem [ref=e20]:
+            - link "Help" [ref=e21] [cursor=pointer]:
+              - /url: https://help.openstax.org/s/
+          - listitem [ref=e22]:
+            - link "Rice University logo" [ref=e23] [cursor=pointer]:
+              - /url: http://www.rice.edu
+              - img "Rice University logo" [ref=e24]
+      - navigation "Main" [ref=e25]:
+        - generic [ref=e26]:
+          - generic [ref=e27]:
+            - link "Openstax" [ref=e29] [cursor=pointer]:
+              - /url: /
+              - img "OpenStax logo" [ref=e30]
+            - generic [ref=e31]: Access. The future of education.
+          - list [ref=e32]:
+            - listitem [ref=e33]:
+              - button "Subjects" [ref=e35] [cursor=pointer]:
+                - text: Subjects
+                - img [ref=e36]
+            - listitem [ref=e38]:
+              - button "Technology" [ref=e40] [cursor=pointer]:
+                - text: Technology
+                - img [ref=e41]
+            - listitem [ref=e43]:
+              - button "What we do" [ref=e45] [cursor=pointer]:
+                - text: What we do
+                - img [ref=e46]
+            - listitem
+            - listitem [ref=e48]:
+              - link "Log in" [ref=e49] [cursor=pointer]:
+                - /url: https://openstax.org/accounts/login/?r=https%3A%2F%2Fopenstax.org%2Fdetails%2Fbooks%2Fbooks
+  - complementary "Donation campaign announcement" [ref=e51]:
+    - button "dismiss" [ref=e52] [cursor=pointer]:
+      - img [ref=e53]
+    - generic [ref=e55]:
+      - generic [ref=e56]: If everyone reading this gave $15, that would be enough to keep high-quality educational resources free for everyone for years to come.
+      - link "Give $15 to support learners everywhere!" [ref=e57] [cursor=pointer]:
+        - /url: https://riceconnect.rice.edu/donation/support-openstax-banner
+        - img [ref=e58]
+        - text: Give $15 to support learners everywhere!
+        - img [ref=e60]
+  - img [ref=e64]
+  - contentinfo [ref=e71]:
+    - generic [ref=e72]:
+      - generic [ref=e74]:
+        - generic [ref=e75]:
+          - heading "OpenStax’s mission is to make an amazing education accessible for all." [level=2] [ref=e76]
+          - paragraph [ref=e77]:
+            - text: OpenStax is part of Rice University, which is a 501(c)(3) nonprofit.
+            - link "Give today" [ref=e78] [cursor=pointer]:
+              - /url: https://riceconnect.rice.edu/donation/support-openstax-footer
+            - text: and help us reach more students.
+        - generic [ref=e79]:
+          - heading "Help" [level=3] [ref=e80]
+          - list [ref=e81]:
+            - listitem [ref=e82]:
+              - link "Contact Us" [ref=e83] [cursor=pointer]:
+                - /url: /contact
+            - listitem [ref=e84]:
+              - link "Support Center" [ref=e85] [cursor=pointer]:
+                - /url: https://help.openstax.org/s/
+            - listitem [ref=e86]:
+              - link "frequently asked questions" [ref=e87] [cursor=pointer]:
+                - /url: /faq
+                - text: FAQ
+            - listitem [ref=e88]:
+              - link "Order Print" [ref=e89] [cursor=pointer]:
+                - /url: /print/
+            - listitem [ref=e90]:
+              - link "System Status" [ref=e91] [cursor=pointer]:
+                - /url: https://status.openstax.org/
+        - generic [ref=e92]:
+          - heading "OpenStax" [level=3] [ref=e93]
+          - list [ref=e94]:
+            - listitem [ref=e95]:
+              - link "Press" [ref=e96] [cursor=pointer]:
+                - /url: /press
+            - listitem [ref=e97]:
+              - link "Newsletter" [ref=e98] [cursor=pointer]:
+                - /url: http://www2.openstax.org/l/218812/2016-10-04/lvk
+            - listitem [ref=e99]:
+              - link "Careers" [ref=e100] [cursor=pointer]:
+                - /url: /careers
+        - generic [ref=e101]:
+          - heading "Policies" [level=3] [ref=e102]
+          - list [ref=e103]:
+            - listitem [ref=e104]:
+              - link "Accessibility Statement" [ref=e105] [cursor=pointer]:
+                - /url: /accessibility-statement
+            - listitem [ref=e106]:
+              - link "Terms of Use" [ref=e107] [cursor=pointer]:
+                - /url: /tos
+            - listitem [ref=e108]:
+              - link "Licensing" [ref=e109] [cursor=pointer]:
+                - /url: /license
+            - listitem [ref=e110]:
+              - link "Privacy Notice" [ref=e111] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=e112]:
+              - button "Manage cookies" [ref=e113] [cursor=pointer]
+      - generic [ref=e115]:
+        - generic [ref=e116]:
+          - generic [ref=e117]:
+            - text: © 1999-2026, Rice University. Except where otherwise noted, textbooks on this site are licensed under a
+            - link "Creative Commons Attribution-NonCommerical-ShareAlike 4.0 International License" [ref=e118] [cursor=pointer]:
+              - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en
+            - text: .
+          - generic [ref=e119]:
+            - text: Advanced Placement
+            - superscript [ref=e120]: ®
+            - text: and AP
+            - superscript [ref=e121]: ®
+            - text: are trademarks registered and/or owned by the College Board, which is not affiliated with, and does not endorse, this site.
+        - list [ref=e122]:
+          - listitem [ref=e123]:
+            - link "OpenStax on Facebook" [ref=e124] [cursor=pointer]:
+              - /url: https://www.facebook.com/openstax
+              - img [ref=e125]
+          - listitem [ref=e127]:
+            - link "OpenStax on X" [ref=e128] [cursor=pointer]:
+              - /url: https://twitter.com/openstax
+              - img [ref=e129]
+          - listitem [ref=e131]:
+            - link "OpenStax on LinkedIn" [ref=e132] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/openstax
+              - img [ref=e133]
+          - listitem [ref=e135]:
+            - link "OpenStax on Instagram" [ref=e136] [cursor=pointer]:
+              - /url: https://www.instagram.com/openstax/
+              - img [ref=e137]
+          - listitem [ref=e139]:
+            - link "OpenStax on YouTube" [ref=e140] [cursor=pointer]:
+              - /url: https://www.youtube.com/openstax/
+              - img [ref=e141]
+          - listitem [ref=e143]:
+            - link "Rice University logo" [ref=e144] [cursor=pointer]:
+              - /url: http://www.rice.edu
+              - img "Rice University logo" [ref=e145]

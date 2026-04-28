@@ -1,0 +1,797 @@
+- generic [active] [ref=e1]:
+  - alert [ref=e2]:
+    - paragraph [ref=e3]:
+      - text: This is CS50x 2024, an older version of the course. See
+      - link "cs50.harvard.edu/x/2025" [ref=e4] [cursor=pointer]:
+        - /url: https://cs50.harvard.edu/x/2025
+      - text: for the latest!
+  - generic [ref=e6]:
+    - complementary [ref=e7]:
+      - generic [ref=e8]:
+        - heading "This is CS50" [level=1] [ref=e9]:
+          - link "This is CS50" [ref=e10] [cursor=pointer]:
+            - /url: ../../..
+        - heading "CS50’s Introduction to Computer Science" [level=2] [ref=e11]
+        - paragraph [ref=e12]: OpenCourseWare
+        - paragraph [ref=e13]:
+          - link "Donate" [ref=e14] [cursor=pointer]:
+            - /url: https://cs50.harvard.edu/donate
+            - text: Donate
+            - generic [ref=e15]: 
+        - paragraph [ref=e16]:
+          - link "David J. Malan" [ref=e17] [cursor=pointer]:
+            - /url: https://cs.harvard.edu/malan/
+          - link "malan@harvard.edu" [ref=e18] [cursor=pointer]:
+            - /url: mailto:malan@harvard.edu
+          - link "Facebook" [ref=e19] [cursor=pointer]:
+            - /url: https://www.facebook.com/dmalan
+            - generic [ref=e20]: 
+            - generic [ref=e21]: Facebook
+          - link "GitHub" [ref=e22] [cursor=pointer]:
+            - /url: https://github.com/dmalan
+            - generic [ref=e23]: 
+            - generic [ref=e24]: GitHub
+          - link "Instagram" [ref=e25] [cursor=pointer]:
+            - /url: https://www.instagram.com/davidjmalan/
+            - generic [ref=e26]: 
+            - generic [ref=e27]: Instagram
+          - link "LinkedIn" [ref=e28] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/malan/
+            - generic [ref=e29]: 
+            - generic [ref=e30]: LinkedIn
+          - link "Reddit" [ref=e31] [cursor=pointer]:
+            - /url: https://www.reddit.com/user/davidjmalan
+            - generic [ref=e32]: 
+            - generic [ref=e33]: Reddit
+          - link "Threads" [ref=e34] [cursor=pointer]:
+            - /url: https://www.threads.net/@davidjmalan
+            - generic [ref=e35]: 
+            - generic [ref=e36]: Threads
+          - link "Twitter" [ref=e37] [cursor=pointer]:
+            - /url: https://twitter.com/davidjmalan
+            - generic [ref=e38]: 
+            - generic [ref=e39]: Twitter
+      - navigation [ref=e40]:
+        - separator [ref=e41]
+        - list [ref=e42]:
+          - listitem [ref=e43]:
+            - generic [ref=e45]: 
+            - link " CS50x Puzzle Day 2025" [ref=e46] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/x/puzzles/
+              - generic [ref=e47]: 
+              - text: CS50x Puzzle Day 2025
+          - listitem [ref=e48]:
+            - generic [ref=e50]: 
+            - link " Zoom Meetings new" [ref=e51] [cursor=pointer]:
+              - /url: ../../../zoom/
+              - generic [ref=e52]: 
+              - text: Zoom Meetings
+              - generic [ref=e53]: new
+        - separator [ref=e54]
+        - list [ref=e55]:
+          - listitem [ref=e56]:
+            - generic [ref=e58]: 
+            - link " CS50.ai" [ref=e59] [cursor=pointer]:
+              - /url: https://cs50.ai/
+              - generic [ref=e60]: 
+              - text: CS50.ai
+          - listitem [ref=e61]:
+            - generic [ref=e63]: 
+            - link " Ed Discussion" [ref=e64] [cursor=pointer]:
+              - /url: https://cs50.edx.org/ed
+              - generic [ref=e65]: 
+              - text: Ed Discussion
+            - text: for Q&A
+          - listitem [ref=e66]:
+            - generic [ref=e68]: 
+            - link " Visual Studio Code" [ref=e69] [cursor=pointer]:
+              - /url: https://cs50.dev/
+              - generic [ref=e70]: 
+              - text: Visual Studio Code
+        - separator [ref=e71]
+        - list [ref=e72]:
+          - listitem [ref=e73]:
+            - generic [ref=e75]: 
+            - link "CS50 Educator Workshop" [ref=e76] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/workshop/
+          - listitem [ref=e77]:
+            - generic [ref=e79]: 
+            - link "CS50x Puzzle Day 2024" [ref=e80] [cursor=pointer]:
+              - /url: ../../../puzzles/
+          - listitem [ref=e81]:
+            - generic [ref=e83]: 
+            - link "Gallery of Final Projects" [ref=e84] [cursor=pointer]:
+              - /url: ../../../gallery/
+              - text: Gallery of Final Projects
+              - img [ref=e86]
+          - listitem [ref=e87]:
+            - generic [ref=e89]: 
+            - link "What’s new for 2024?" [ref=e90] [cursor=pointer]:
+              - /url: ../../../new/
+        - separator [ref=e91]
+        - list [ref=e92]:
+          - listitem [ref=e93]:
+            - generic [ref=e95]: 
+            - link "Week 0" [ref=e96] [cursor=pointer]:
+              - /url: ../../../weeks/0/
+            - text: Scratch
+          - listitem [ref=e97]:
+            - generic [ref=e99]: 
+            - link "Week 1" [ref=e100] [cursor=pointer]:
+              - /url: ../../../weeks/1/
+            - text: C
+          - listitem [ref=e101]:
+            - generic [ref=e103]: 
+            - link "Week 2" [ref=e104] [cursor=pointer]:
+              - /url: ../../../weeks/2/
+            - text: Arrays
+          - listitem [ref=e105]:
+            - generic [ref=e107]: 
+            - link "Week 3" [ref=e108] [cursor=pointer]:
+              - /url: ../../../weeks/3/
+            - text: Algorithms
+          - listitem [ref=e109]:
+            - generic [ref=e111]: 
+            - link "Week 4" [ref=e112] [cursor=pointer]:
+              - /url: ../../../weeks/4/
+            - text: Memory
+          - listitem [ref=e113]:
+            - generic [ref=e115]: 
+            - link "Week 5" [ref=e116] [cursor=pointer]:
+              - /url: ../../../weeks/5/
+            - text: Data Structures
+          - listitem [ref=e117]:
+            - generic [ref=e119]: 
+            - link "Week 6" [ref=e120] [cursor=pointer]:
+              - /url: ../../../weeks/6/
+            - text: Python
+          - listitem [ref=e121]:
+            - generic [ref=e123]: 
+            - link "Week 6.5" [ref=e124] [cursor=pointer]:
+              - /url: ../../../weeks/ai/
+            - text: Artificial Intelligence
+          - listitem [ref=e125]:
+            - generic [ref=e127]: 
+            - link "Week 7" [ref=e128] [cursor=pointer]:
+              - /url: ../../../weeks/7/
+            - text: SQL
+          - listitem [ref=e129]:
+            - generic [ref=e131]: 
+            - link "Week 8" [ref=e132] [cursor=pointer]:
+              - /url: ../../../weeks/8/
+            - text: HTML, CSS, JavaScript
+          - listitem [ref=e133]:
+            - generic [ref=e135]: 
+            - link "Week 9" [ref=e136] [cursor=pointer]:
+              - /url: ../../../weeks/9/
+            - text: Flask
+          - listitem [ref=e137]:
+            - generic [ref=e139]: 
+            - link "Week 10" [ref=e140] [cursor=pointer]:
+              - /url: ../../../weeks/10/
+            - text: Cybersecurity
+        - list [ref=e141]:
+          - listitem [ref=e142]:
+            - generic [ref=e144]: 
+            - link " Additional Practice" [ref=e145] [cursor=pointer]:
+              - /url: ../../../practice/
+              - generic [ref=e146]: 
+              - text: Additional Practice
+        - separator [ref=e147]
+        - list [ref=e148]:
+          - listitem [ref=e149]:
+            - generic [ref=e151]: 
+            - link "Final Project" [ref=e152] [cursor=pointer]:
+              - /url: ../../../project/
+          - listitem [ref=e153]:
+            - generic [ref=e155]: 
+            - link "Gallery of Final Projects" [ref=e156] [cursor=pointer]:
+              - /url: ../../../gallery/
+              - text: Gallery of Final Projects
+              - img [ref=e158]
+          - listitem [ref=e159]:
+            - generic [ref=e161]: 
+            - link "Seminars" [ref=e162] [cursor=pointer]:
+              - /url: ../../../seminars/
+          - listitem:
+            - generic [ref=e164]: 
+        - separator [ref=e165]
+        - list [ref=e166]:
+          - listitem [ref=e167]:
+            - generic [ref=e169]: 
+            - link "Academic Honesty" [ref=e170] [cursor=pointer]:
+              - /url: ../../../honesty/
+          - listitem [ref=e171]:
+            - generic [ref=e173]: 
+            - link "CS50 Certificate" [ref=e174] [cursor=pointer]:
+              - /url: ../../../certificate/
+          - listitem [ref=e175]:
+            - generic [ref=e177]: 
+            - link "FAQs" [ref=e178] [cursor=pointer]:
+              - /url: ../../../faqs/
+          - listitem [ref=e179]:
+            - generic [ref=e181]: 
+            - link "Gradebook" [ref=e182] [cursor=pointer]:
+              - /url: https://cs50.me/cs50x
+          - listitem [ref=e183]:
+            - generic [ref=e185]: 
+            - link "Staff" [ref=e186] [cursor=pointer]:
+              - /url: ../../../staff/
+          - listitem [ref=e187]:
+            - generic [ref=e189]: 
+            - link "Syllabus" [ref=e190] [cursor=pointer]:
+              - /url: ../../../syllabus/
+        - separator [ref=e191]
+        - list [ref=e192]:
+          - listitem [ref=e193]:
+            - generic [ref=e195]: 
+            - link "Apple TV" [ref=e196] [cursor=pointer]:
+              - /url: https://apps.apple.com/us/app/cs50/id1631064453
+          - listitem [ref=e197]:
+            - generic [ref=e199]: 
+            - link "edX" [ref=e200] [cursor=pointer]:
+              - /url: https://cs50.edx.org/
+          - listitem [ref=e201]:
+            - generic [ref=e203]: 
+            - link "Google TV" [ref=e204] [cursor=pointer]:
+              - /url: https://play.google.com/store/apps/details?id=edu.harvard.cs50.googletv
+          - listitem [ref=e205]:
+            - generic [ref=e207]: 
+            - link "Harvard Extension School" [ref=e208] [cursor=pointer]:
+              - /url: https://web.dce.harvard.edu/extension/csci/e/50
+          - listitem:
+            - generic [ref=e210]: 
+          - listitem [ref=e211]:
+            - generic [ref=e213]: 
+            - link "Harvard Summer School" [ref=e214] [cursor=pointer]:
+              - /url: https://web.dce.harvard.edu/summer/csci/s/50
+          - listitem [ref=e215]:
+            - generic [ref=e217]: 
+            - link "Roku new" [ref=e218] [cursor=pointer]:
+              - /url: http://channelstore.roku.com/details/e338f60adfb133abc19eac2da9e5c505:40cee2a1909355bc4496086c8fa4a86f/cs50
+              - text: Roku
+              - generic [ref=e219]: new
+          - listitem [ref=e220]:
+            - generic [ref=e222]: 
+            - link "YouTube" [ref=e223] [cursor=pointer]:
+              - /url: https://www.youtube.com/playlist?list=PLhQjrBD2T381WAHyx1pq-sBfykqMBI7V4
+        - separator [ref=e224]
+        - list [ref=e225]:
+          - listitem [ref=e226]:
+            - generic [ref=e228]: 
+            - link "Manual Pages" [ref=e229] [cursor=pointer]:
+              - /url: https://man.cs50.io/
+          - listitem [ref=e230]:
+            - generic [ref=e232]: 
+            - link "Style Guide" [ref=e233] [cursor=pointer]:
+              - /url: https://cs50.readthedocs.io/style/c/
+        - separator [ref=e234]
+        - list [ref=e235]:
+          - listitem [ref=e236]:
+            - generic [ref=e238]: 
+            - link "Status Page" [ref=e239] [cursor=pointer]:
+              - /url: https://cs50.statuspage.io/
+        - separator [ref=e240]
+        - list [ref=e241]:
+          - listitem [ref=e242]:
+            - generic [ref=e244]: 
+            - link "Communities" [ref=e245] [cursor=pointer]:
+              - /url: ../../../communities/
+              - strong [ref=e246]: Communities
+          - listitem [ref=e247]:
+            - generic [ref=e249]: 
+            - link "Bluesky" [ref=e250] [cursor=pointer]:
+              - /url: https://bsky.app/profile/cs50.harvard.edu
+          - listitem [ref=e251]:
+            - generic [ref=e253]: 
+            - link "Clubhouse" [ref=e254] [cursor=pointer]:
+              - /url: https://www.clubhouse.com/club/cs50
+          - listitem [ref=e255]:
+            - generic [ref=e257]: 
+            - link "Discord" [ref=e258] [cursor=pointer]:
+              - /url: https://discord.gg/cs50
+            - generic [ref=e259]: Q&A
+          - listitem [ref=e260]:
+            - generic [ref=e262]: 
+            - link "Ed" [ref=e263] [cursor=pointer]:
+              - /url: https://cs50.edx.org/ed
+            - generic [ref=e264]: Q&A
+          - listitem [ref=e265]:
+            - generic [ref=e267]: 
+            - link "Facebook Group" [ref=e268] [cursor=pointer]:
+              - /url: https://www.facebook.com/groups/cs50/
+            - generic [ref=e269]: Q&A
+          - listitem [ref=e270]:
+            - generic [ref=e272]: 
+            - link "Facebook Page" [ref=e273] [cursor=pointer]:
+              - /url: https://www.facebook.com/cs50/
+          - listitem [ref=e274]:
+            - generic [ref=e276]: 
+            - link "GitHub" [ref=e277] [cursor=pointer]:
+              - /url: https://github.com/cs50
+          - listitem [ref=e278]:
+            - generic [ref=e280]: 
+            - link "Gitter" [ref=e281] [cursor=pointer]:
+              - /url: https://gitter.im/cs50/x
+            - generic [ref=e282]: Q&A
+          - listitem [ref=e283]:
+            - generic [ref=e285]: 
+            - link "Instagram" [ref=e286] [cursor=pointer]:
+              - /url: https://instagram.com/cs50
+          - listitem [ref=e287]:
+            - generic [ref=e289]: 
+            - link "LinkedIn Group" [ref=e290] [cursor=pointer]:
+              - /url: https://www.linkedin.com/groups/7437240/
+          - listitem [ref=e291]:
+            - generic [ref=e293]: 
+            - link "LinkedIn Page" [ref=e294] [cursor=pointer]:
+              - /url: https://www.linkedin.com/school/CS50/
+          - listitem [ref=e295]:
+            - generic [ref=e297]: 
+            - link "Medium" [ref=e298] [cursor=pointer]:
+              - /url: https://cs50.medium.com/
+          - listitem [ref=e299]:
+            - generic [ref=e301]: 
+            - link "Quora" [ref=e302] [cursor=pointer]:
+              - /url: https://www.quora.com/topic/CS50
+          - listitem [ref=e303]:
+            - generic [ref=e305]: 
+            - link "Reddit" [ref=e306] [cursor=pointer]:
+              - /url: https://www.reddit.com/r/cs50/
+            - generic [ref=e307]: Q&A
+          - listitem [ref=e308]:
+            - generic [ref=e310]: 
+            - link "Slack" [ref=e311] [cursor=pointer]:
+              - /url: https://cs50.edx.org/slack
+            - generic [ref=e312]: Q&A
+          - listitem [ref=e313]:
+            - generic [ref=e315]: 
+            - link "Snapchat" [ref=e316] [cursor=pointer]:
+              - /url: https://www.snapchat.com/add/cs50
+          - listitem [ref=e317]:
+            - generic [ref=e319]: 
+            - link "SoundCloud" [ref=e320] [cursor=pointer]:
+              - /url: https://soundcloud.com/cs50
+          - listitem [ref=e321]:
+            - generic [ref=e323]: 
+            - link "Stack Exchange" [ref=e324] [cursor=pointer]:
+              - /url: https://cs50.stackexchange.com/
+            - generic [ref=e325]: Q&A
+          - listitem [ref=e326]:
+            - generic [ref=e328]: 
+            - link "Telegram" [ref=e329] [cursor=pointer]:
+              - /url: https://t.me/cs50x
+          - listitem [ref=e330]:
+            - generic [ref=e332]: 
+            - link "TikTok" [ref=e333] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@cs50
+          - listitem [ref=e334]:
+            - generic [ref=e336]: 
+            - link "Threads" [ref=e337] [cursor=pointer]:
+              - /url: https://www.threads.net/@cs50
+          - listitem [ref=e338]:
+            - generic [ref=e340]: 
+            - link "X Account" [ref=e341] [cursor=pointer]:
+              - /url: https://x.com/cs50
+          - listitem [ref=e342]:
+            - generic [ref=e344]: 
+            - link "X Community" [ref=e345] [cursor=pointer]:
+              - /url: https://x.com/i/communities/1722308663522594923
+          - listitem [ref=e346]:
+            - generic [ref=e348]: 
+            - link "YouTube" [ref=e349] [cursor=pointer]:
+              - /url: http://www.youtube.com/subscription_center?add_user=cs50tv
+        - separator [ref=e350]
+        - list [ref=e351]:
+          - listitem [ref=e352]:
+            - generic [ref=e354]: 
+            - link "Courses" [ref=e355] [cursor=pointer]:
+              - /url: ../../../courses/
+              - strong [ref=e356]: Courses
+          - listitem [ref=e357]:
+            - generic [ref=e359]: 
+            - link "CS50x" [ref=e360] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/x
+          - listitem [ref=e361]:
+            - generic [ref=e363]: 
+            - link "CS50 AI" [ref=e364] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/ai
+          - listitem [ref=e365]:
+            - generic [ref=e367]: 
+            - link "CS50 Business" [ref=e368] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/business
+          - listitem [ref=e369]:
+            - generic [ref=e371]: 
+            - link "CS50 Cybersecurity" [ref=e372] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/cybersecurity
+          - listitem [ref=e373]:
+            - generic [ref=e375]: 
+            - link "CS50 for Lawyers" [ref=e376] [cursor=pointer]:
+              - /url: http://cs50.harvard.edu/law
+          - listitem [ref=e377]:
+            - generic [ref=e379]: 
+            - link "CS50 Python" [ref=e380] [cursor=pointer]:
+              - /url: http://cs50.harvard.edu/python
+          - listitem [ref=e381]:
+            - generic [ref=e383]: 
+            - link "CS50 R" [ref=e384] [cursor=pointer]:
+              - /url: http://cs50.harvard.edu/r
+          - listitem [ref=e385]:
+            - generic [ref=e387]: 
+            - link "CS50 Scratch" [ref=e388] [cursor=pointer]:
+              - /url: http://cs50.harvard.edu/scratch
+          - listitem [ref=e389]:
+            - generic [ref=e391]: 
+            - link "CS50 SQL" [ref=e392] [cursor=pointer]:
+              - /url: http://cs50.harvard.edu/sql
+          - listitem [ref=e393]:
+            - generic [ref=e395]: 
+            - link "CS50 Web" [ref=e396] [cursor=pointer]:
+              - /url: http://cs50.harvard.edu/web
+        - separator [ref=e397]
+        - paragraph [ref=e398]:
+          - link "Harvard Shop" [ref=e399] [cursor=pointer]:
+            - /url: https://cs50.harvardshop.com/
+            - img "Harvard Shop" [ref=e400]
+        - separator [ref=e401]
+        - paragraph [ref=e402]:
+          - link " License" [ref=e403] [cursor=pointer]:
+            - /url: ../../../license/
+            - generic [ref=e404]: 
+            - text: License
+    - main [ref=e405]:
+      - heading "DNA" [level=1] [ref=e406]:
+        - link "DNA" [ref=e407] [cursor=pointer]:
+          - /url: "#dna"
+      - heading "Problem to Solve" [level=2] [ref=e408]:
+        - link "Problem to Solve" [ref=e409] [cursor=pointer]:
+          - /url: "#problem-to-solve"
+      - paragraph [ref=e410]: DNA, the carrier of genetic information in living things, has been used in criminal justice for decades. But how, exactly, does DNA profiling work? Given a sequence of DNA, how can forensic investigators identify to whom it belongs?
+      - paragraph [ref=e411]:
+        - text: In a file called
+        - code [ref=e412]: dna.py
+        - text: in a folder called
+        - code [ref=e413]: dna
+        - text: ", implement a program that identifies to whom a sequence of DNA belongs."
+      - heading "Demo" [level=2] [ref=e414]:
+        - link "Demo" [ref=e415] [cursor=pointer]:
+          - /url: "#demo"
+      - iframe [ref=e417]:
+        - generic [active] [ref=f10e1]:
+          - generic [ref=f10e4]:
+            - generic [ref=f10e5]:
+              - img
+            - generic [ref=f10e20]:
+              - button "Play" [ref=f10e22] [cursor=pointer]
+              - textbox [ref=f10e24]:
+                - generic [ref=f10e25]: "--:--"
+              - button "Show keyboard shortcuts" [ref=f10e29] [cursor=pointer]:
+                - img [ref=f10e30]
+              - button "Toggle fullscreen mode" [ref=f10e32] [cursor=pointer]:
+                - img [ref=f10e33]
+          - paragraph [ref=f10e36]:
+            - text: Recorded with
+            - link "asciinema" [ref=f10e37] [cursor=pointer]:
+              - /url: https://asciinema.org/
+      - heading "Distribution Code" [level=2] [ref=e418]:
+        - link "Distribution Code" [ref=e419] [cursor=pointer]:
+          - /url: "#distribution-code"
+      - paragraph [ref=e420]: For this problem, you’ll extend the functionality of code provided to you by CS50’s staff.
+      - group [ref=e421]:
+        - generic "Download the distribution code" [ref=e422] [cursor=pointer]
+      - heading "Background" [level=2] [ref=e423]:
+        - link "Background" [ref=e424] [cursor=pointer]:
+          - /url: "#background"
+      - paragraph [ref=e425]: "DNA is really just a sequence of molecules called nucleotides, arranged into a particular shape (a double helix). Every human cell has billions of nucleotides arranged in sequence. Each nucleotide of DNA contains one of four different bases: adenine (A), cytosine (C), guanine (G), or thymine (T). Some portions of this sequence (i.e., genome) are the same, or at least very similar, across almost all humans, but other portions of the sequence have a higher genetic diversity and thus vary more across the population."
+      - paragraph [ref=e426]:
+        - text: One place where DNA tends to have high genetic diversity is in Short Tandem Repeats (STRs). An STR is a short sequence of DNA bases that tends to repeat consecutively numerous times at specific locations inside of a person’s DNA. The number of times any particular STR repeats varies a lot among individuals. In the DNA samples below, for example, Alice has the STR
+        - code [ref=e427]: AGAT
+        - text: repeated four times in her DNA, while Bob has the same STR repeated five times.
+      - paragraph [ref=e428]:
+        - img "Sample STRs" [ref=e429]
+      - paragraph [ref=e430]:
+        - text: Using multiple STRs, rather than just one, can improve the accuracy of DNA profiling. If the probability that two people have the same number of repeats for a single STR is 5%, and the analyst looks at 10 different STRs, then the probability that two DNA samples match purely by chance is about 1 in 1 quadrillion (assuming all STRs are independent of each other). So if two DNA samples match in the number of repeats for each of the STRs, the analyst can be pretty confident they came from the same person. CODIS, the FBI’s
+        - link "DNA database" [ref=e431] [cursor=pointer]:
+          - /url: https://www.fbi.gov/services/laboratory/biometric-analysis/codis/codis-and-ndis-fact-sheet
+        - text: ", uses 20 different STRs as part of its DNA profiling process."
+      - paragraph [ref=e432]: What might such a DNA database look like? Well, in its simplest form, you could imagine formatting a DNA database as a CSV file, wherein each row corresponds to an individual, and each column corresponds to a particular STR.
+      - code [ref=e436]: name,AGAT,AATG,TATC Alice,28,42,14 Bob,17,22,19 Charlie,36,18,25
+      - paragraph [ref=e437]:
+        - text: The data in the above file would suggest that Alice has the sequence
+        - code [ref=e438]: AGAT
+        - text: repeated 28 times consecutively somewhere in her DNA, the sequence
+        - code [ref=e439]: AATG
+        - text: repeated 42 times, and
+        - code [ref=e440]: TATC
+        - text: repeated 14 times. Bob, meanwhile, has those same three STRs repeated 17 times, 22 times, and 19 times, respectively. And Charlie has those same three STRs repeated 36, 18, and 25 times, respectively.
+      - paragraph [ref=e441]:
+        - text: So given a sequence of DNA, how might you identify to whom it belongs? Well, imagine that you looked through the DNA sequence for the longest consecutive sequence of repeated
+        - code [ref=e442]: AGAT
+        - text: s and found that the longest sequence was 17 repeats long. If you then found that the longest sequence of
+        - code [ref=e443]: AATG
+        - text: is 22 repeats long, and the longest sequence of
+        - code [ref=e444]: TATC
+        - text: is 19 repeats long, that would provide pretty good evidence that the DNA was Bob’s. Of course, it’s also possible that once you take the counts for each of the STRs, it doesn’t match anyone in your DNA database, in which case you have no match.
+      - paragraph [ref=e445]: In practice, since analysts know on which chromosome and at which location in the DNA an STR will be found, they can localize their search to just a narrow section of DNA. But we’ll ignore that detail for this problem.
+      - paragraph [ref=e446]: Your task is to write a program that will take a sequence of DNA and a CSV file containing STR counts for a list of individuals and then output to whom the DNA (most likely) belongs.
+      - heading "Specification" [level=2] [ref=e447]:
+        - link "Specification" [ref=e448] [cursor=pointer]:
+          - /url: "#specification"
+      - list [ref=e449]:
+        - listitem [ref=e450]:
+          - generic [ref=e452]: 
+          - text: The program should require as its first command-line argument the name of a CSV file containing the STR counts for a list of individuals and should require as its second command-line argument the name of a text file containing the DNA sequence to identify.
+          - list [ref=e453]:
+            - listitem [ref=e454]:
+              - generic [ref=e456]: 
+              - text: If your program is executed with the incorrect number of command-line arguments, your program should print an error message of your choice (with
+              - code [ref=e457]: print
+              - text: ). If the correct number of arguments are provided, you may assume that the first argument is indeed the filename of a valid CSV file and that the second argument is the filename of a valid text file.
+        - listitem [ref=e458]:
+          - generic [ref=e460]: 
+          - text: Your program should open the CSV file and read its contents into memory.
+          - list [ref=e461]:
+            - listitem [ref=e462]:
+              - generic [ref=e464]: 
+              - text: You may assume that the first row of the CSV file will be the column names. The first column will be the word
+              - code [ref=e465]: name
+              - text: and the remaining columns will be the STR sequences themselves.
+        - listitem [ref=e466]:
+          - generic [ref=e468]: 
+          - text: Your program should open the DNA sequence and read its contents into memory.
+        - listitem [ref=e469]:
+          - generic [ref=e471]: 
+          - text: For each of the STRs (from the first line of the CSV file), your program should compute the longest run of consecutive repeats of the STR in the DNA sequence to identify. Notice that we’ve defined a helper function for you,
+          - code [ref=e472]: longest_match
+          - text: ", which will do just that!"
+        - listitem [ref=e473]:
+          - generic [ref=e475]: 
+          - text: If the STR counts match exactly with any of the individuals in the CSV file, your program should print out the name of the matching individual.
+          - list [ref=e476]:
+            - listitem [ref=e477]:
+              - generic [ref=e479]: 
+              - text: You may assume that the STR counts will not match more than one individual.
+            - listitem [ref=e480]:
+              - generic [ref=e482]: 
+              - text: If the STR counts do not match exactly with any of the individuals in the CSV file, your program should print
+              - code [ref=e483]: No match
+              - text: .
+      - heading "Hints" [level=2] [ref=e484]:
+        - link "Hints" [ref=e485] [cursor=pointer]:
+          - /url: "#hints"
+      - list [ref=e486]:
+        - listitem [ref=e487]:
+          - generic [ref=e489]: 
+          - text: You may find Python’s
+          - link "csv" [ref=e490] [cursor=pointer]:
+            - /url: https://docs.python.org/3/library/csv.html
+            - code [ref=e491]: csv
+          - text: module helpful for reading CSV files into memory. Of particular help might be
+          - link "csv.DictReader" [ref=e492] [cursor=pointer]:
+            - /url: https://docs.python.org/3/library/csv.html#csv.DictReader
+            - code [ref=e493]: csv.DictReader
+          - text: .
+          - list [ref=e494]:
+            - listitem [ref=e495]:
+              - generic [ref=e497]: 
+              - text: For instance, if a file like
+              - code [ref=e498]: foo.csv
+              - text: has a header row, wherein each string is the name of some field, here’s how you might print those
+              - code [ref=e499]: fieldnames
+              - text: as a
+              - code [ref=e500]: list
+              - text: ":"
+              - code [ref=e504]: "import csv with open(\"foo.csv\") as file: reader = csv.DictReader(file) print(reader.fieldnames)"
+            - listitem [ref=e505]:
+              - generic [ref=e507]: 
+              - text: And here’s how you read all of the (other) rows from a CSV into a
+              - code [ref=e508]: list
+              - text: ", wherein each element is a"
+              - code [ref=e509]: dict
+              - text: "that represents that row:"
+              - code [ref=e513]: "import csv rows = [] with open(\"foo.csv\") as file: reader = csv.DictReader(file) for row in reader: rows.append(row)"
+        - listitem [ref=e514]:
+          - generic [ref=e516]: 
+          - text: The
+          - link "open" [ref=e517] [cursor=pointer]:
+            - /url: https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files
+            - code [ref=e518]: open
+          - text: and
+          - link "read" [ref=e519] [cursor=pointer]:
+            - /url: https://docs.python.org/3/tutorial/inputoutput.html#methods-of-file-objects
+            - code [ref=e520]: read
+          - text: functions might also prove useful for reading text files into memory.
+        - listitem [ref=e521]:
+          - generic [ref=e523]: 
+          - text: Consider what data structures might be helpful for keeping tracking of information in your program. A
+          - link "list" [ref=e524] [cursor=pointer]:
+            - /url: https://docs.python.org/3/tutorial/introduction.html#lists
+            - code [ref=e525]: list
+          - text: or a
+          - link "dict" [ref=e526] [cursor=pointer]:
+            - /url: https://docs.python.org/3/tutorial/datastructures.html#dictionaries
+            - code [ref=e527]: dict
+          - text: may prove useful.
+        - listitem [ref=e528]:
+          - generic [ref=e530]: 
+          - text: Remember we’ve defined a function (
+          - code [ref=e531]: longest_match
+          - text: ) that, given both a DNA sequence and an STR as inputs, returns the maximum number of times that the STR repeats. You can then use that function in other parts of your program!
+      - heading "Walkthrough" [level=2] [ref=e532]:
+        - link "Walkthrough" [ref=e533] [cursor=pointer]:
+          - /url: "#walkthrough"
+      - iframe [ref=e535]:
+        - generic [active] [ref=f9e1]:
+          - generic "YouTube Video Player" [ref=f9e3]
+          - generic [ref=f9e5]:
+            - generic:
+              - generic:
+                - button "Play video" [ref=f9e9] [cursor=pointer]
+                - button "Hide player controls" [ref=f9e11] [cursor=pointer]
+                - link "Watch on YouTube" [ref=f9e20] [cursor=pointer]:
+                  - /url: https://www.youtube.com/watch?v=j84b_EgntcQ
+                  - generic [ref=f9e23]:
+                    - text: Watch on
+                    - img [ref=f9e25]:
+                      - generic [ref=f9e27]:
+                        - img
+      - heading "How to Test" [level=2] [ref=e536]:
+        - link "How to Test" [ref=e537] [cursor=pointer]:
+          - /url: "#how-to-test"
+      - paragraph [ref=e538]:
+        - text: While
+        - code [ref=e539]: check50
+        - text: is available for this problem, you’re encouraged to first test your code on your own for each of the following.
+      - list [ref=e540]:
+        - listitem [ref=e541]:
+          - generic [ref=e543]: 
+          - text: Run your program as
+          - code [ref=e544]: python dna.py databases/small.csv sequences/1.txt
+          - text: . Your program should output
+          - code [ref=e545]: Bob
+          - text: .
+        - listitem [ref=e546]:
+          - generic [ref=e548]: 
+          - text: Run your program as
+          - code [ref=e549]: python dna.py databases/small.csv sequences/2.txt
+          - text: . Your program should output
+          - code [ref=e550]: No match
+          - text: .
+        - listitem [ref=e551]:
+          - generic [ref=e553]: 
+          - text: Run your program as
+          - code [ref=e554]: python dna.py databases/small.csv sequences/3.txt
+          - text: . Your program should output
+          - code [ref=e555]: No match
+          - text: .
+        - listitem [ref=e556]:
+          - generic [ref=e558]: 
+          - text: Run your program as
+          - code [ref=e559]: python dna.py databases/small.csv sequences/4.txt
+          - text: . Your program should output
+          - code [ref=e560]: Alice
+          - text: .
+        - listitem [ref=e561]:
+          - generic [ref=e563]: 
+          - text: Run your program as
+          - code [ref=e564]: python dna.py databases/large.csv sequences/5.txt
+          - text: . Your program should output
+          - code [ref=e565]: Lavender
+          - text: .
+        - listitem [ref=e566]:
+          - generic [ref=e568]: 
+          - text: Run your program as
+          - code [ref=e569]: python dna.py databases/large.csv sequences/6.txt
+          - text: . Your program should output
+          - code [ref=e570]: Luna
+          - text: .
+        - listitem [ref=e571]:
+          - generic [ref=e573]: 
+          - text: Run your program as
+          - code [ref=e574]: python dna.py databases/large.csv sequences/7.txt
+          - text: . Your program should output
+          - code [ref=e575]: Ron
+          - text: .
+        - listitem [ref=e576]:
+          - generic [ref=e578]: 
+          - text: Run your program as
+          - code [ref=e579]: python dna.py databases/large.csv sequences/8.txt
+          - text: . Your program should output
+          - code [ref=e580]: Ginny
+          - text: .
+        - listitem [ref=e581]:
+          - generic [ref=e583]: 
+          - text: Run your program as
+          - code [ref=e584]: python dna.py databases/large.csv sequences/9.txt
+          - text: . Your program should output
+          - code [ref=e585]: Draco
+          - text: .
+        - listitem [ref=e586]:
+          - generic [ref=e588]: 
+          - text: Run your program as
+          - code [ref=e589]: python dna.py databases/large.csv sequences/10.txt
+          - text: . Your program should output
+          - code [ref=e590]: Albus
+          - text: .
+        - listitem [ref=e591]:
+          - generic [ref=e593]: 
+          - text: Run your program as
+          - code [ref=e594]: python dna.py databases/large.csv sequences/11.txt
+          - text: . Your program should output
+          - code [ref=e595]: Hermione
+          - text: .
+        - listitem [ref=e596]:
+          - generic [ref=e598]: 
+          - text: Run your program as
+          - code [ref=e599]: python dna.py databases/large.csv sequences/12.txt
+          - text: . Your program should output
+          - code [ref=e600]: Lily
+          - text: .
+        - listitem [ref=e601]:
+          - generic [ref=e603]: 
+          - text: Run your program as
+          - code [ref=e604]: python dna.py databases/large.csv sequences/13.txt
+          - text: . Your program should output
+          - code [ref=e605]: No match
+          - text: .
+        - listitem [ref=e606]:
+          - generic [ref=e608]: 
+          - text: Run your program as
+          - code [ref=e609]: python dna.py databases/large.csv sequences/14.txt
+          - text: . Your program should output
+          - code [ref=e610]: Severus
+          - text: .
+        - listitem [ref=e611]:
+          - generic [ref=e613]: 
+          - text: Run your program as
+          - code [ref=e614]: python dna.py databases/large.csv sequences/15.txt
+          - text: . Your program should output
+          - code [ref=e615]: Sirius
+          - text: .
+        - listitem [ref=e616]:
+          - generic [ref=e618]: 
+          - text: Run your program as
+          - code [ref=e619]: python dna.py databases/large.csv sequences/16.txt
+          - text: . Your program should output
+          - code [ref=e620]: No match
+          - text: .
+        - listitem [ref=e621]:
+          - generic [ref=e623]: 
+          - text: Run your program as
+          - code [ref=e624]: python dna.py databases/large.csv sequences/17.txt
+          - text: . Your program should output
+          - code [ref=e625]: Harry
+          - text: .
+        - listitem [ref=e626]:
+          - generic [ref=e628]: 
+          - text: Run your program as
+          - code [ref=e629]: python dna.py databases/large.csv sequences/18.txt
+          - text: . Your program should output
+          - code [ref=e630]: No match
+          - text: .
+        - listitem [ref=e631]:
+          - generic [ref=e633]: 
+          - text: Run your program as
+          - code [ref=e634]: python dna.py databases/large.csv sequences/19.txt
+          - text: . Your program should output
+          - code [ref=e635]: Fred
+          - text: .
+        - listitem [ref=e636]:
+          - generic [ref=e638]: 
+          - text: Run your program as
+          - code [ref=e639]: python dna.py databases/large.csv sequences/20.txt
+          - text: . Your program should output
+          - code [ref=e640]: No match
+          - text: .
+      - heading "Correctness" [level=3] [ref=e641]:
+        - link "Correctness" [ref=e642] [cursor=pointer]:
+          - /url: "#correctness"
+      - code [ref=e646]: check50 cs50/problems/2024/x/dna
+      - heading "Style" [level=3] [ref=e647]:
+        - link "Style" [ref=e648] [cursor=pointer]:
+          - /url: "#style"
+      - code [ref=e652]: style50 dna.py
+      - heading "How to Submit" [level=2] [ref=e653]:
+        - link "How to Submit" [ref=e654] [cursor=pointer]:
+          - /url: "#how-to-submit"
+      - code [ref=e658]: submit50 cs50/problems/2024/x/dna

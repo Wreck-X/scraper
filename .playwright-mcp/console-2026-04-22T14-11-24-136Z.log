@@ -1,0 +1,13 @@
+[     395ms] [ERROR] Get missing alts error:  TypeError: Failed to fetch
+    at https://cdn.userway.org/remediation/2026-04-14-10-40-20/paid/remediation-tool.js?ts=1776163220800:1:53394
+    at Generator.next (<anonymous>)
+    at https://cdn.userway.org/remediation/2026-04-14-10-40-20/paid/remediation-tool.js?ts=1776163220800:1:1082
+    at new Promise (<anonymous>)
+    at __async (https://cdn.userway.org/remediation/2026-04-14-10-40-20/paid/remediation-tool.js?ts=1776163220800:1:901)
+    at Ci (https://cdn.userway.org/remediation/2026-04-14-10-40-20/paid/remediation-tool.js?ts=1776163220800:1:53242)
+    at https://cdn.userway.org/remediation/2026-04-14-10-40-20/paid/remediation-tool.js?ts=1776163220800:1:59076
+    at Generator.next (<anonymous>)
+    at https://cdn.userway.org/remediation/2026-04-14-10-40-20/paid/remediation-tool.js?ts=1776163220800:1:1082
+    at new Promise (<anonymous>) @ https://cdn.userway.org/remediation/2026-04-14-10-40-20/paid/remediation-tool.js?ts=1776163220800:0
+[     430ms] [LOG] JQMIGRATE: Migrate is installed, version 3.4.1 @ https://illustrativemathematics.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1:1
+[     509ms] [WARNING] Hotjar not launching due to suspicious userAgent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36 @ https://static.hotjar.com/c/hotjar-3860653.js?sv=5:2

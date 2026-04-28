@@ -1,0 +1,367 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=e3]:
+    - link "NCTE Books Essential Reading" [ref=e10] [cursor=pointer]:
+      - /url: https://servedbyadbutler.com/redirect.spark?MID=184280&plid=1860879&setID=578797&channelID=0&CID=0&banID=520744261&PID=0&textadID=0&tc=1&rnd=7998002&scheduleID=1792127&placementScheduleId=1792127&adItemScheduleId=0&adSize=728x90&metadata=%5B%5D&mt=1776868578508827&sw=1280&sh=720&spr=1&referrer=https%3A%2F%2Fwww.readwritethink.org%2Fclassroom-resources%2Fprintouts&request_uuid=356f8951-f45a-4379-9f5a-fcf83e882d9d&hc=95b2e5da975aafd605635837310c69705c2fc211&location=
+      - img "NCTE Books Essential Reading" [ref=e11]
+    - banner [ref=e12]:
+      - generic [ref=e13]:
+        - link "ReadWriteThink - Powered by NCTE" [ref=e15] [cursor=pointer]:
+          - /url: https://www.readwritethink.org/
+          - generic [ref=e16]: ReadWriteThink - Powered by NCTE
+        - navigation [ref=e17]:
+          - list [ref=e18]:
+            - listitem [ref=e19]:
+              - link "About" [ref=e20] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e21]:
+              - link "Classroom Resources" [ref=e22] [cursor=pointer]:
+                - /url: /classroom-resources
+            - listitem [ref=e23]:
+              - link "Collections" [ref=e24] [cursor=pointer]:
+                - /url: /collections
+            - listitem [ref=e25]:
+              - link "Professional Development" [ref=e26] [cursor=pointer]:
+                - /url: /professional-development
+            - listitem [ref=e27]:
+              - link "Join NCTE(link is external)" [ref=e28] [cursor=pointer]:
+                - /url: https://ncte.org/membership/
+                - text: Join
+                - generic [ref=e29]:
+                  - text: NCTE
+                  - img "(link is external)" [ref=e30]
+            - listitem [ref=e33]:
+              - link "Contact Us" [ref=e34] [cursor=pointer]:
+                - /url: /contact
+      - text:     
+    - main [ref=e35]:
+      - generic [ref=e36]:
+        - navigation "Breadcrumb" [ref=e40]:
+          - heading "Breadcrumb" [level=2] [ref=e41]
+          - list [ref=e42]:
+            - listitem [ref=e43]:
+              - link "Home" [ref=e44] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e45]:
+              - link "Classroom Resources" [ref=e46] [cursor=pointer]:
+                - /url: /classroom-resources
+        - generic [ref=e49]:
+          - generic [ref=e50]:
+            - generic [ref=e51] [cursor=pointer]: Search
+            - textbox "Search" [ref=e52]:
+              - /placeholder: Start searching now
+          - button "" [ref=e54] [cursor=pointer]
+        - generic [ref=e55]:
+          - checkbox [ref=e56]
+          - generic [ref=e60]:
+            - heading "Printouts" [level=1] [ref=e62]
+            - article [ref=e64]:
+              - generic [ref=e66]:
+                - generic [ref=e74]:
+                  - heading "Printouts" [level=2] [ref=e75]
+                  - paragraph [ref=e76]: Go offline with this collection of our best printable sheets from assessments to organizers—all of them classroom-tested and easy to use.
+                  - paragraph [ref=e77]
+                - generic [ref=e79]:
+                  - heading "Featured Printouts ................................................................................................................................................" [level=2] [ref=e80]:
+                    - generic [ref=e81]: Featured Printouts ................................................................................................................................................
+                  - generic [ref=e82]:
+                    - 'link "K-W-L Chart Grades 3 - 8 Printout Type: Graphic Organizer K-W-L Chart Read More" [ref=e85] [cursor=pointer]':
+                      - /url: /classroom-resources/printouts/chart-0
+                      - img "K-W-L Chart" [ref=e88]
+                      - generic [ref=e89]:
+                        - paragraph [ref=e90]: Grades 3 - 8
+                        - paragraph [ref=e91]: "Printout Type: Graphic Organizer"
+                        - heading "K-W-L Chart" [level=3] [ref=e92]:
+                          - generic [ref=e93]: K-W-L Chart
+                        - paragraph [ref=e94]: Read More
+                    - 'link "Diamante Poem Grades 3 - 8 Printout Type: Writing Starter Diamante Poem Read More" [ref=e98] [cursor=pointer]':
+                      - /url: /classroom-resources/printouts/diamante-poem
+                      - img "Diamante Poem" [ref=e101]
+                      - generic [ref=e102]:
+                        - paragraph [ref=e103]: Grades 3 - 8
+                        - paragraph [ref=e104]: "Printout Type: Writing Starter"
+                        - heading "Diamante Poem" [level=3] [ref=e105]:
+                          - generic [ref=e106]: Diamante Poem
+                        - paragraph [ref=e107]: Read More
+                    - 'link "Editing Checklist for Self- and Peer Editing Grades 3 - 5 Printout Type: Assessment Tool Editing Checklist for Self- and Peer Editing Read More" [ref=e111] [cursor=pointer]':
+                      - /url: /classroom-resources/printouts/editing-checklist-self-peer
+                      - img "Editing Checklist for Self- and Peer Editing" [ref=e114]
+                      - generic [ref=e115]:
+                        - paragraph [ref=e116]: Grades 3 - 5
+                        - paragraph [ref=e117]: "Printout Type: Assessment Tool"
+                        - heading "Editing Checklist for Self- and Peer Editing" [level=3] [ref=e118]:
+                          - generic [ref=e119]: Editing Checklist for Self- and Peer Editing
+                        - paragraph [ref=e120]: Read More
+                - generic [ref=e124]:
+                  - heading "Most Popular ................................................................................................................................................" [level=2] [ref=e125]:
+                    - generic [ref=e126]: Most Popular ................................................................................................................................................
+                  - list [ref=e127]:
+                    - listitem [ref=e128] [cursor=pointer]: Most Emailed
+                    - text: "|"
+                    - listitem [ref=e129] [cursor=pointer]: Most Viewed
+                    - text: "|"
+                    - listitem [ref=e130] [cursor=pointer]: Most Shared
+                  - generic [ref=e131]:
+                    - generic [ref=e136]:
+                      - heading [level=2]
+                      - generic [ref=e137]:
+                        - link "Editing Checklist for Self- and Peer Editing Editing Checklist for Self- and Peer Editing Printout Read More" [ref=e140] [cursor=pointer]:
+                          - /url: /classroom-resources/printouts/editing-checklist-self-peer
+                          - img "Editing Checklist for Self- and Peer Editing" [ref=e143]
+                          - generic [ref=e144]:
+                            - heading "Editing Checklist for Self- and Peer Editing" [level=3] [ref=e145]
+                            - paragraph [ref=e146]: Printout
+                            - paragraph [ref=e147]: Read More
+                        - link "Oral Presentation Rubric Oral Presentation Rubric Printout Read More" [ref=e151] [cursor=pointer]:
+                          - /url: /classroom-resources/printouts/oral-presentation-rubric
+                          - img "Oral Presentation Rubric" [ref=e154]
+                          - generic [ref=e155]:
+                            - heading "Oral Presentation Rubric" [level=3] [ref=e156]
+                            - paragraph [ref=e157]: Printout
+                            - paragraph [ref=e158]: Read More
+                        - link "K-W-L Chart K-W-L Chart Printout Read More" [ref=e162] [cursor=pointer]:
+                          - /url: /classroom-resources/printouts/chart-0
+                          - img "K-W-L Chart" [ref=e165]
+                          - generic [ref=e166]:
+                            - heading "K-W-L Chart" [level=3] [ref=e167]
+                            - paragraph [ref=e168]: Printout
+                            - paragraph [ref=e169]: Read More
+                        - link "Book Review Template Book Review Template Printout Read More" [ref=e173] [cursor=pointer]:
+                          - /url: /classroom-resources/printouts/book-review-template
+                          - img "Book Review Template" [ref=e176]
+                          - generic [ref=e177]:
+                            - heading "Book Review Template" [level=3] [ref=e178]
+                            - paragraph [ref=e179]: Printout
+                            - paragraph [ref=e180]: Read More
+                        - link "Haiku Starter Haiku Starter Printout Read More" [ref=e184] [cursor=pointer]:
+                          - /url: /classroom-resources/printouts/haiku-starter
+                          - img "Haiku Starter" [ref=e187]
+                          - generic [ref=e188]:
+                            - heading "Haiku Starter" [level=3] [ref=e189]
+                            - paragraph [ref=e190]: Printout
+                            - paragraph [ref=e191]: Read More
+                    - generic [ref=e197]:
+                      - heading [level=2]
+                      - generic [ref=e198]:
+                        - link "Editing Checklist for Self- and Peer Editing Editing Checklist for Self- and Peer Editing Printout Read More" [ref=e201] [cursor=pointer]:
+                          - /url: /classroom-resources/printouts/editing-checklist-self-peer
+                          - img "Editing Checklist for Self- and Peer Editing" [ref=e204]
+                          - generic [ref=e205]:
+                            - heading "Editing Checklist for Self- and Peer Editing" [level=3] [ref=e206]
+                            - paragraph [ref=e207]: Printout
+                            - paragraph [ref=e208]: Read More
+                        - link "K-W-L Chart K-W-L Chart Printout Read More" [ref=e212] [cursor=pointer]:
+                          - /url: /classroom-resources/printouts/chart-0
+                          - img "K-W-L Chart" [ref=e215]
+                          - generic [ref=e216]:
+                            - heading "K-W-L Chart" [level=3] [ref=e217]
+                            - paragraph [ref=e218]: Printout
+                            - paragraph [ref=e219]: Read More
+                        - link "Oral Presentation Rubric Oral Presentation Rubric Printout Read More" [ref=e223] [cursor=pointer]:
+                          - /url: /classroom-resources/printouts/oral-presentation-rubric
+                          - img "Oral Presentation Rubric" [ref=e226]
+                          - generic [ref=e227]:
+                            - heading "Oral Presentation Rubric" [level=3] [ref=e228]
+                            - paragraph [ref=e229]: Printout
+                            - paragraph [ref=e230]: Read More
+                        - link "Book Review Template Book Review Template Printout Read More" [ref=e234] [cursor=pointer]:
+                          - /url: /classroom-resources/printouts/book-review-template
+                          - img "Book Review Template" [ref=e237]
+                          - generic [ref=e238]:
+                            - heading "Book Review Template" [level=3] [ref=e239]
+                            - paragraph [ref=e240]: Printout
+                            - paragraph [ref=e241]: Read More
+                        - link "Haiku Starter Haiku Starter Printout Read More" [ref=e245] [cursor=pointer]:
+                          - /url: /classroom-resources/printouts/haiku-starter
+                          - img "Haiku Starter" [ref=e248]
+                          - generic [ref=e249]:
+                            - heading "Haiku Starter" [level=3] [ref=e250]
+                            - paragraph [ref=e251]: Printout
+                            - paragraph [ref=e252]: Read More
+                    - generic [ref=e258]:
+                      - heading [level=2]
+                      - generic [ref=e259]:
+                        - link "Editing Checklist for Self- and Peer Editing Editing Checklist for Self- and Peer Editing Printout Read More" [ref=e262] [cursor=pointer]:
+                          - /url: /classroom-resources/printouts/editing-checklist-self-peer
+                          - img "Editing Checklist for Self- and Peer Editing" [ref=e265]
+                          - generic [ref=e266]:
+                            - heading "Editing Checklist for Self- and Peer Editing" [level=3] [ref=e267]
+                            - paragraph [ref=e268]: Printout
+                            - paragraph [ref=e269]: Read More
+                        - link "K-W-L Chart K-W-L Chart Printout Read More" [ref=e273] [cursor=pointer]:
+                          - /url: /classroom-resources/printouts/chart-0
+                          - img "K-W-L Chart" [ref=e276]
+                          - generic [ref=e277]:
+                            - heading "K-W-L Chart" [level=3] [ref=e278]
+                            - paragraph [ref=e279]: Printout
+                            - paragraph [ref=e280]: Read More
+                        - link "Venn Diagram, 2 Circles Venn Diagram, 2 Circles Printout Read More" [ref=e284] [cursor=pointer]:
+                          - /url: /classroom-resources/printouts/venn-diagram-circles-c
+                          - img "Venn Diagram, 2 Circles" [ref=e287]
+                          - generic [ref=e288]:
+                            - heading "Venn Diagram, 2 Circles" [level=3] [ref=e289]
+                            - paragraph [ref=e290]: Printout
+                            - paragraph [ref=e291]: Read More
+                        - link "T-Chart T-Chart Printout Read More" [ref=e295] [cursor=pointer]:
+                          - /url: /classroom-resources/printouts/chart
+                          - img "T-Chart" [ref=e298]
+                          - generic [ref=e299]:
+                            - heading "T-Chart" [level=3] [ref=e300]
+                            - paragraph [ref=e301]: Printout
+                            - paragraph [ref=e302]: Read More
+                        - link "Concept Map Concept Map Printout Read More" [ref=e306] [cursor=pointer]:
+                          - /url: /classroom-resources/printouts/concept
+                          - img "Concept Map" [ref=e309]
+                          - generic [ref=e310]:
+                            - heading "Concept Map" [level=3] [ref=e311]
+                            - paragraph [ref=e312]: Printout
+                            - paragraph [ref=e313]: Read More
+            - navigation "Classroom Resources Navigation" [ref=e315]:
+              - heading "Classroom Resources Navigation" [level=2] [ref=e316]
+              - list [ref=e317]:
+                - listitem [ref=e318]:
+                  - link "Lesson Plans" [ref=e319] [cursor=pointer]:
+                    - /url: /classroom-resources/lesson-plans
+                - listitem [ref=e320]:
+                  - link "Teaching Comics" [ref=e321] [cursor=pointer]:
+                    - /url: /teaching-comics
+                - listitem [ref=e322]:
+                  - link "Teaching With Primary Resources" [ref=e323] [cursor=pointer]:
+                    - /url: /primary-source-strategies
+                - listitem [ref=e324]:
+                  - link "Calendar" [ref=e325] [cursor=pointer]:
+                    - /url: /calendar
+                - listitem [ref=e326]:
+                  - link "Printouts" [ref=e327] [cursor=pointer]:
+                    - /url: /classroom-resources/printouts
+                - listitem [ref=e328]:
+                  - link "Student Interactives" [ref=e329] [cursor=pointer]:
+                    - /url: /classroom-resources/student-interactives
+    - generic [ref=e335]:
+      - heading "Explore Resources by Grade" [level=2] [ref=e336]
+      - list [ref=e337]:
+        - listitem [ref=e338]:
+          - link "K" [ref=e339] [cursor=pointer]:
+            - /url: /grades/k
+            - generic [ref=e340]: K
+        - listitem [ref=e341]:
+          - link "1-2" [ref=e342] [cursor=pointer]:
+            - /url: /grades/1-2
+        - listitem [ref=e343]:
+          - link "3-4" [ref=e344] [cursor=pointer]:
+            - /url: /grades/3-4
+        - listitem [ref=e345]:
+          - link "5-6" [ref=e346] [cursor=pointer]:
+            - /url: /grades/5-6
+        - listitem [ref=e347]:
+          - link "7-8" [ref=e348] [cursor=pointer]:
+            - /url: /grades/7-8
+        - listitem [ref=e349]:
+          - link "9-10" [ref=e350] [cursor=pointer]:
+            - /url: /grades/9-10
+        - listitem [ref=e351]:
+          - link "11-12" [ref=e352] [cursor=pointer]:
+            - /url: /grades/11-12
+    - contentinfo [ref=e353]:
+      - generic [ref=e354]:
+        - generic [ref=e356]:
+          - generic [ref=e358]:
+            - paragraph [ref=e359]:
+              - img "RWT-logo" [ref=e360]
+            - paragraph [ref=e361]:
+              - img "Powered By NCTE" [ref=e362]
+          - navigation "Footer 1 Menu" [ref=e363]:
+            - heading "Footer 1 Menu" [level=2] [ref=e364]
+            - list [ref=e365]:
+              - listitem [ref=e366]:
+                - link "About" [ref=e367] [cursor=pointer]:
+                  - /url: /about
+              - listitem [ref=e368]:
+                - link "Classroom Resources" [ref=e369] [cursor=pointer]:
+                  - /url: /classroom-resources
+              - listitem [ref=e370]:
+                - link "Professional Development" [ref=e371] [cursor=pointer]:
+                  - /url: /professional-development
+              - listitem [ref=e372]:
+                - link "Collections" [ref=e373] [cursor=pointer]:
+                  - /url: /collections
+              - listitem [ref=e374]:
+                - link "Contact Us" [ref=e375] [cursor=pointer]:
+                  - /url: /contact
+          - navigation "Footer 2 Menu" [ref=e376]:
+            - heading "Footer 2 Menu" [level=2] [ref=e377]
+            - list [ref=e378]:
+              - listitem [ref=e379]:
+                - link "National Council of Teachers of English(link is external)" [ref=e380] [cursor=pointer]:
+                  - /url: https://ncte.org
+                  - text: National Council of Teachers of
+                  - generic [ref=e381]:
+                    - text: English
+                    - img "(link is external)" [ref=e382]
+              - listitem [ref=e385]:
+                - link "Contribute to RWT" [ref=e386] [cursor=pointer]:
+                  - /url: /contribute-to-readwritethink
+              - listitem [ref=e387]:
+                - link "FAQs" [ref=e388] [cursor=pointer]:
+                  - /url: /faq
+              - listitem [ref=e389]:
+                - link "Join NCTE(link is external)" [ref=e390] [cursor=pointer]:
+                  - /url: https://checkout.ncte.org/join
+                  - text: Join
+                  - generic [ref=e391]:
+                    - text: NCTE
+                    - img "(link is external)" [ref=e392]
+          - navigation "Footer 3 Menu" [ref=e395]:
+            - heading "Footer 3 Menu" [level=2] [ref=e396]
+            - list [ref=e397]:
+              - listitem [ref=e398]:
+                - link "Legal Notices" [ref=e399] [cursor=pointer]:
+                  - /url: /legal-notices
+              - listitem [ref=e400]:
+                - link "Privacy Policy" [ref=e401] [cursor=pointer]:
+                  - /url: /legal-notices#privacy
+              - listitem [ref=e402]:
+                - link "Promotional Materials" [ref=e403] [cursor=pointer]:
+                  - /url: /promotional-materials
+              - listitem [ref=e404]:
+                - link "Site Demonstrations" [ref=e405] [cursor=pointer]:
+                  - /url: /site-demonstrations
+        - generic [ref=e406]:
+          - list [ref=e408]:
+            - listitem [ref=e409]:
+              - link " Facebook(link is external)" [ref=e410] [cursor=pointer]:
+                - /url: http://www.facebook.com/ReadWriteThink.org
+                - text: 
+                - generic [ref=e412]:
+                  - text: Facebook
+                  - img "(link is external)" [ref=e413]
+            - listitem [ref=e416]:
+              - link " Twitter(link is external)" [ref=e417] [cursor=pointer]:
+                - /url: https://twitter.com/RWTnow
+                - text: 
+                - generic [ref=e419]:
+                  - text: Twitter
+                  - img "(link is external)" [ref=e420]
+            - listitem [ref=e423]:
+              - link " Instagram(link is external)" [ref=e424] [cursor=pointer]:
+                - /url: https://www.instagram.com/rwt_ncte/
+                - text: 
+                - generic [ref=e426]:
+                  - text: Instagram
+                  - img "(link is external)" [ref=e427]
+            - listitem [ref=e430]:
+              - link " Pinterest(link is external)" [ref=e431] [cursor=pointer]:
+                - /url: https://www.pinterest.com/rwtnow/
+                - text: 
+                - generic [ref=e433]:
+                  - text: Pinterest
+                  - img "(link is external)" [ref=e434]
+            - listitem [ref=e437]:
+              - link " YouTube(link is external)" [ref=e438] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UCGn872Q9PiqLAAYpEdG7xHw
+                - text: 
+                - generic [ref=e440]:
+                  - text: YouTube
+                  - img "(link is external)" [ref=e441]
+          - paragraph [ref=e444]: © NCTE 2026. All rights reserved

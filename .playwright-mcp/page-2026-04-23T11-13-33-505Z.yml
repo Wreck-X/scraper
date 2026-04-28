@@ -1,0 +1,180 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: keyboard_arrow_down expand_more expand_more
+    - generic [ref=e5]:
+      - link "MIT OpenCourseWare" [ref=e8] [cursor=pointer]:
+        - /url: /
+        - img "MIT OpenCourseWare" [ref=e9]
+      - generic [ref=e10]:
+        - link "search" [ref=e11] [cursor=pointer]:
+          - /url: /search/
+          - generic [ref=e12]: search
+        - link "Give Now - Donate to MIT OpenCourseWare" [ref=e13] [cursor=pointer]:
+          - /url: https://giving.mit.edu/give/to/ocw/?utm_source=ocw&utm_medium=homepage_banner&utm_campaign=nextgen_home
+          - generic [ref=e14]: GIVE NOW
+        - link "about ocw" [ref=e15] [cursor=pointer]:
+          - /url: /about
+        - link "help & faqs" [ref=e16] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us
+        - link "contact us" [ref=e17] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us/requests/new
+    - generic [ref=e21]:
+      - text: 6.0001 | Fall 2016 | Undergraduate
+      - heading "Introduction to Computer Science and Programming in Python" [level=1] [ref=e22]:
+        - link "Introduction to Computer Science and Programming in Python" [ref=e23] [cursor=pointer]:
+          - /url: /courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/
+  - generic [ref=e25]:
+    - navigation "Course materials" [ref=e29]:
+      - list [ref=e30]:
+        - listitem [ref=e31]:
+          - link "Syllabus" [ref=e34] [cursor=pointer]:
+            - /url: /courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/pages/syllabus/
+        - listitem [ref=e35]:
+          - link "Instructor Insights" [ref=e38] [cursor=pointer]:
+            - /url: /courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/pages/instructor-insights/
+        - listitem [ref=e39]:
+          - link "Readings" [ref=e42] [cursor=pointer]:
+            - /url: /courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/pages/readings/
+        - listitem [ref=e43]:
+          - link "Lecture Videos" [ref=e46] [cursor=pointer]:
+            - /url: /courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/video_galleries/lecture-videos/
+        - listitem [ref=e47]:
+          - link "Lecture Slides and Code" [ref=e50] [cursor=pointer]:
+            - /url: /courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/pages/lecture-slides-code/
+        - listitem [ref=e51]:
+          - generic [ref=e52]:
+            - link "In-Class Questions and Video Solutions" [ref=e54] [cursor=pointer]:
+              - /url: /courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/pages/in-class-questions-and-video-solutions/
+            - button "Subsections for In-Class Questions and Video Solutions" [ref=e55] [cursor=pointer]:
+              - generic [ref=e56]: keyboard_arrow_down
+        - listitem [ref=e57]:
+          - link "Assignments" [ref=e60] [cursor=pointer]:
+            - /url: /courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/pages/assignments/
+    - generic [ref=e63]:
+      - generic [ref=e65]:
+        - heading "Course Description" [level=4] [ref=e66]
+        - generic [ref=e67]:
+          - emphasis [ref=e68]: 6.0001 Introduction to Computer Science and Programming in Python
+          - text: is intended for students with little or no programming experience. It aims to provide students with an understanding of the role computation can play in solving problems and to help students, regardless of their major, feel justifiably confident of their …
+          - button "Show more" [ref=e69] [cursor=pointer]
+      - generic [ref=e71]:
+        - heading "Course Info" [level=2] [ref=e73]
+        - generic [ref=e75]:
+          - generic [ref=e76]:
+            - generic [ref=e77]:
+              - heading "Instructors" [level=5] [ref=e78]
+              - list [ref=e80]:
+                - listitem [ref=e81]:
+                  - link "Dr. Ana Bell" [ref=e82] [cursor=pointer]:
+                    - /url: /search/?q=Dr.+Ana+Bell
+                - listitem [ref=e83]:
+                  - link "Prof. Eric Grimson" [ref=e84] [cursor=pointer]:
+                    - /url: /search/?q=Prof.+Eric+Grimson
+                - listitem [ref=e85]:
+                  - link "Prof. John Guttag" [ref=e86] [cursor=pointer]:
+                    - /url: /search/?q=Prof.+John+Guttag
+            - generic [ref=e87]:
+              - heading "Departments" [level=5] [ref=e88]
+              - list [ref=e90]:
+                - listitem [ref=e91]:
+                  - link "Electrical Engineering and Computer Science" [ref=e92] [cursor=pointer]:
+                    - /url: /search/?d=Electrical+Engineering+and+Computer+Science
+          - generic [ref=e95]:
+            - heading "Topics" [level=5] [ref=e96]
+            - list [ref=e97]:
+              - listitem [ref=e98]:
+                - generic [ref=e99]:
+                  - button "Engineering subtopics" [expanded] [ref=e100] [cursor=pointer]:
+                    - generic [ref=e101]: expand_more
+                  - link "Engineering" [ref=e103] [cursor=pointer]:
+                    - /url: /search/?t=Engineering
+                - list "Subtopics" [ref=e104]:
+                  - listitem [ref=e105]:
+                    - generic [ref=e106]:
+                      - button "Computer Science specialties" [expanded] [ref=e107] [cursor=pointer]:
+                        - generic [ref=e108]: expand_more
+                      - link "Computer Science" [ref=e110] [cursor=pointer]:
+                        - /url: /search/?t=Computer+Science
+                    - list "Specialties" [ref=e111]:
+                      - listitem [ref=e112]:
+                        - link "Algorithms and Data Structures" [ref=e114] [cursor=pointer]:
+                          - /url: /search/?t=Algorithms+and+Data+Structures
+                      - listitem [ref=e115]:
+                        - link "Programming Languages" [ref=e117] [cursor=pointer]:
+                          - /url: /search/?t=Programming+Languages
+      - generic [ref=e119]:
+        - heading "Learning Resource Types" [level=5] [ref=e120]
+        - generic [ref=e122]:
+          - generic [ref=e125]:
+            - generic [ref=e126]: notes
+            - generic [ref=e127]: Lecture Notes
+          - generic [ref=e130]:
+            - generic [ref=e131]: theaters
+            - generic [ref=e132]: Lecture Videos
+          - generic [ref=e135]:
+            - generic [ref=e136]: assignment
+            - generic [ref=e137]: Problem Sets
+          - generic [ref=e140]:
+            - generic [ref=e141]: assignment_turned_in
+            - generic [ref=e142]: Programming Assignments with Examples
+    - generic [ref=e146]:
+      - generic [ref=e147]:
+        - img "A black backlit keyboard." [ref=e149]
+        - generic [ref=e151]:
+          - text: 6.0001 is intended to teach basic programming concepts to students with no prior coding experience. (
+          - link "Dboybaker (opens in a new tab)" [ref=e152] [cursor=pointer]:
+            - /url: https://www.flickr.com/photos/demietrich/8509763458/in/photolist-dXYLcC-86Daog-84ATAp-c1EJaQ-djjT1k-ayEub-amXs3H-2wegK-4cvdtW-4cvcWh-4cvdgJ-4EsFG2-5myRok-4creiD-4BcTXk-gGnScp-bpUyED-4WQp72-8ZsF7H-5dCfHE-vhBLQ9-pXC3MM-Dj9dZ-iyQwg-pXBZBt-67zzve-piiJPF-5YKZV-5Vpmh-qcMXUo-gSPV9z-6Wk31u-4eHKmi-8xYDRa-8xYC3K-b59pV-4mgGmN-8xYAVe-8y2D1j-bn7edW-9waQ2W-82iQc-9CmY3Z-c1EJAf-4Y65Zt-dhLziB-51QVc-8y2EC1-pijuye-hjqkN
+            - text: Dboybaker
+          - text: ", licensed CC-BY-NC-SA)"
+      - generic [ref=e153]:
+        - separator [ref=e154]
+        - button "Download Course" [ref=e156] [cursor=pointer]:
+          - generic [ref=e157]: Download Course
+  - generic [ref=e159]:
+    - generic [ref=e161]:
+      - generic [ref=e163]:
+        - link "MIT Open Learning" [ref=e164] [cursor=pointer]:
+          - /url: https://openlearning.mit.edu/
+          - img "MIT Open Learning" [ref=e165]
+        - generic [ref=e166]:
+          - generic [ref=e167]: Over 2,500 courses & materials
+          - generic [ref=e168]:
+            - text: Freely sharing knowledge with learners and educators around the world.
+            - link "Learn more" [ref=e169] [cursor=pointer]:
+              - /url: /about
+      - generic [ref=e171]:
+        - link "facebook" [ref=e173] [cursor=pointer]:
+          - /url: https://www.facebook.com/MITOCW
+          - img "facebook" [ref=e174]
+        - link "instagram" [ref=e176] [cursor=pointer]:
+          - /url: https://www.instagram.com/mitocw
+          - img "instagram" [ref=e177]
+        - link "x (formerly twitter)" [ref=e179] [cursor=pointer]:
+          - /url: https://twitter.com/MITOCW
+          - img "x (formerly twitter)" [ref=e180]
+        - link "youtube" [ref=e182] [cursor=pointer]:
+          - /url: https://www.youtube.com/mitocw
+          - img "youtube" [ref=e183]
+        - link "linkedin" [ref=e185] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/mit-opencourseware/
+          - img "linkedin" [ref=e186]
+        - link "bluesky" [ref=e188] [cursor=pointer]:
+          - /url: https://bsky.app/profile/mitocw.bsky.social
+          - img "bluesky" [ref=e189]
+        - link "mastodon" [ref=e191] [cursor=pointer]:
+          - /url: https://mastodon.social/@mitocw
+          - img "mastodon" [ref=e192]
+    - generic [ref=e194]:
+      - generic [ref=e196]:
+        - generic [ref=e197]: © 2001–2026 Massachusetts Institute of Technology
+        - link "Accessibility" [ref=e199] [cursor=pointer]:
+          - /url: https://accessibility.mit.edu
+        - link "Creative Commons License" [ref=e201] [cursor=pointer]:
+          - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+        - link "Terms and Conditions" [ref=e203] [cursor=pointer]:
+          - /url: /pages/privacy-and-terms-of-use/
+      - generic [ref=e206]:
+        - text: "Proud member of:"
+        - link "Open Education Global" [ref=e207] [cursor=pointer]:
+          - /url: https://www.oeglobal.org/
+          - img "Open Education Global" [ref=e208]

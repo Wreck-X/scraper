@@ -1,0 +1,212 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: expand_more expand_more
+    - generic [ref=e5]:
+      - link "MIT OpenCourseWare" [ref=e8] [cursor=pointer]:
+        - /url: /
+        - img "MIT OpenCourseWare" [ref=e9]
+      - generic [ref=e10]:
+        - link "search" [ref=e11] [cursor=pointer]:
+          - /url: /search/
+          - generic [ref=e12]: search
+        - link "Give Now - Donate to MIT OpenCourseWare" [ref=e13] [cursor=pointer]:
+          - /url: https://giving.mit.edu/give/to/ocw/?utm_source=ocw&utm_medium=homepage_banner&utm_campaign=nextgen_home
+          - generic [ref=e14]: GIVE NOW
+        - link "about ocw" [ref=e15] [cursor=pointer]:
+          - /url: /about
+        - link "help & faqs" [ref=e16] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us
+        - link "contact us" [ref=e17] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us/requests/new
+  - generic [ref=e21]:
+    - text: 6.047 | Fall 2015 | Undergraduate
+    - heading "Computational Biology" [level=1] [ref=e22]:
+      - link "Computational Biology" [ref=e23] [cursor=pointer]:
+        - /url: /courses/6-047-computational-biology-fall-2015/
+  - generic [ref=e25]:
+    - navigation "Course materials" [ref=e29]:
+      - list [ref=e30]:
+        - listitem [ref=e31]:
+          - link "Syllabus" [ref=e34] [cursor=pointer]:
+            - /url: /courses/6-047-computational-biology-fall-2015/pages/syllabus/
+        - listitem [ref=e35]:
+          - link "Calendar" [ref=e38] [cursor=pointer]:
+            - /url: /courses/6-047-computational-biology-fall-2015/pages/calendar/
+        - listitem [ref=e39]:
+          - link "Open Textbook" [ref=e42] [cursor=pointer]:
+            - /url: /courses/6-047-computational-biology-fall-2015/pages/open-textbook/
+        - listitem [ref=e43]:
+          - link "Lecture Slides" [ref=e46] [cursor=pointer]:
+            - /url: /courses/6-047-computational-biology-fall-2015/pages/lectures_slides/
+        - listitem [ref=e47]:
+          - link "Assignments" [ref=e50] [cursor=pointer]:
+            - /url: /courses/6-047-computational-biology-fall-2015/pages/assignments/
+        - listitem [ref=e51]:
+          - link "Projects" [ref=e54] [cursor=pointer]:
+            - /url: /courses/6-047-computational-biology-fall-2015/pages/projects/
+    - generic [ref=e58]:
+      - generic [ref=e61]:
+        - banner [ref=e62]:
+          - heading "Assignments" [level=2] [ref=e65]
+        - article [ref=e66]:
+          - main [ref=e67]:
+            - paragraph
+            - table [ref=e68]:
+              - rowgroup [ref=e69]:
+                - row "PROBLEM SETS SUPPORTING FILES" [ref=e70]:
+                  - columnheader "PROBLEM SETS" [ref=e71]
+                  - columnheader "SUPPORTING FILES" [ref=e72]
+              - rowgroup [ref=e73]:
+                - 'row "Problem Set 1: Aligning and Modeling Genomes (PDF) Files for Problem Set 1 (ZIP - 2.5MB) (This zip file contains: 6 .txt files, 7 .fa files, 5 .py files, 2 .pyc files and 1 .gp file.)" [ref=e74]':
+                  - 'cell "Problem Set 1: Aligning and Modeling Genomes (PDF)" [ref=e75]':
+                    - 'link "Problem Set 1: Aligning and Modeling Genomes (PDF)" [ref=e76] [cursor=pointer]':
+                      - /url: /courses/6-047-computational-biology-fall-2015/resources/mit6_047f15_pset1/
+                  - 'cell "Files for Problem Set 1 (ZIP - 2.5MB) (This zip file contains: 6 .txt files, 7 .fa files, 5 .py files, 2 .pyc files and 1 .gp file.)" [ref=e77]':
+                    - text: Files for
+                    - link "Problem Set 1 (ZIP - 2.5MB)" [ref=e78] [cursor=pointer]:
+                      - /url: /courses/6-047-computational-biology-fall-2015/resources/ps1docs/
+                    - text: "(This zip file contains: 6 .txt files, 7 .fa files, 5 .py files, 2 .pyc files and 1 .gp file.)"
+                - 'row "Problem Set 2: Clustering and Classification (PDF) Files for Problem Set 2 (ZIP - 1.5MB) (This zip file contains: 4 .txt files, 2 .py files, 10 .png files, 1 .RData file, 1 .R file and 1 .Rout file.)" [ref=e79]':
+                  - 'cell "Problem Set 2: Clustering and Classification (PDF)" [ref=e80]':
+                    - 'link "Problem Set 2: Clustering and Classification (PDF)" [ref=e81] [cursor=pointer]':
+                      - /url: /courses/6-047-computational-biology-fall-2015/resources/mit6_047f15_pset2/
+                  - 'cell "Files for Problem Set 2 (ZIP - 1.5MB) (This zip file contains: 4 .txt files, 2 .py files, 10 .png files, 1 .RData file, 1 .R file and 1 .Rout file.)" [ref=e82]':
+                    - text: Files for
+                    - link "Problem Set 2 (ZIP - 1.5MB)" [ref=e83] [cursor=pointer]:
+                      - /url: /courses/6-047-computational-biology-fall-2015/resources/ps2_docs/
+                    - text: "(This zip file contains: 4 .txt files, 2 .py files, 10 .png files, 1 .RData file, 1 .R file and 1 .Rout file.)"
+                - 'row "Problem Set 3: Motifs and RNA Structures (PDF) Files for Problem Set 3 (ZIP - 1.5 MB) (This zip file contains: 9 .txt files, 1 .py files, 1 .fa files and 1 .jpg file.)" [ref=e84]':
+                  - 'cell "Problem Set 3: Motifs and RNA Structures (PDF)" [ref=e85]':
+                    - 'link "Problem Set 3: Motifs and RNA Structures (PDF)" [ref=e86] [cursor=pointer]':
+                      - /url: /courses/6-047-computational-biology-fall-2015/resources/mit6_047f15_pset3/
+                  - 'cell "Files for Problem Set 3 (ZIP - 1.5 MB) (This zip file contains: 9 .txt files, 1 .py files, 1 .fa files and 1 .jpg file.)" [ref=e87]':
+                    - text: Files for
+                    - link "Problem Set 3 (ZIP - 1.5 MB)" [ref=e88] [cursor=pointer]:
+                      - /url: /courses/6-047-computational-biology-fall-2015/resources/ps3docs/
+                    - text: "(This zip file contains: 9 .txt files, 1 .py files, 1 .fa files and 1 .jpg file.)"
+                - 'row "Problem Set 4: Alleles and Arrays (PDF) Files for Problem Set 4 (ZIP - 40.3 MB) (This zip file contains: 2 .txt files.)" [ref=e89]':
+                  - 'cell "Problem Set 4: Alleles and Arrays (PDF)" [ref=e90]':
+                    - 'link "Problem Set 4: Alleles and Arrays (PDF)" [ref=e91] [cursor=pointer]':
+                      - /url: /courses/6-047-computational-biology-fall-2015/resources/mit6_047f15_pset4/
+                  - 'cell "Files for Problem Set 4 (ZIP - 40.3 MB) (This zip file contains: 2 .txt files.)" [ref=e92]':
+                    - text: Files for
+                    - link "Problem Set 4 (ZIP - 40.3 MB)" [ref=e93] [cursor=pointer]:
+                      - /url: /courses/6-047-computational-biology-fall-2015/resources/ps4docs_zip/
+                    - text: "(This zip file contains: 2 .txt files.)"
+                - 'row "Problem Set 5: Clustering Phylogenetic Trees (PDF) There are no additional files for this problem set." [ref=e94]':
+                  - 'cell "Problem Set 5: Clustering Phylogenetic Trees (PDF)" [ref=e95]':
+                    - 'link "Problem Set 5: Clustering Phylogenetic Trees (PDF)" [ref=e96] [cursor=pointer]':
+                      - /url: /courses/6-047-computational-biology-fall-2015/resources/mit6_047f15_pset5/
+                  - cell "There are no additional files for this problem set." [ref=e97]
+            - paragraph
+      - button "Course Info" [expanded] [ref=e98] [cursor=pointer]
+      - generic [ref=e99]:
+        - generic [ref=e100]:
+          - heading "Course Info" [level=2] [ref=e102]
+          - generic [ref=e105]:
+            - generic [ref=e106]:
+              - heading "Instructor" [level=5] [ref=e107]
+              - list [ref=e109]:
+                - listitem [ref=e110]:
+                  - link "Prof. Manolis Kellis" [ref=e111] [cursor=pointer]:
+                    - /url: /search/?q=Prof.+Manolis+Kellis
+            - generic [ref=e112]:
+              - heading "Departments" [level=5] [ref=e113]
+              - list [ref=e115]:
+                - listitem [ref=e116]:
+                  - link "Electrical Engineering and Computer Science" [ref=e117] [cursor=pointer]:
+                    - /url: /search/?d=Electrical+Engineering+and+Computer+Science
+                - listitem [ref=e118]:
+                  - link "Health Sciences and Technology" [ref=e119] [cursor=pointer]:
+                    - /url: /search/?d=Health+Sciences+and+Technology
+            - generic [ref=e120]:
+              - heading "As Taught In" [level=5] [ref=e121]
+              - generic [ref=e122]: Fall 2015
+            - generic [ref=e123]:
+              - heading "Level" [level=5] [ref=e124]
+              - link "Undergraduate" [ref=e126] [cursor=pointer]:
+                - /url: /search/?l=Undergraduate
+        - generic [ref=e127]:
+          - generic [ref=e128]:
+            - heading "Topics" [level=5] [ref=e129]
+            - list [ref=e130]:
+              - listitem [ref=e131]:
+                - generic [ref=e132]:
+                  - button "Engineering subtopics" [expanded] [ref=e133] [cursor=pointer]:
+                    - generic [ref=e134]: expand_more
+                  - link "Engineering" [ref=e136] [cursor=pointer]:
+                    - /url: /search/?t=Engineering
+                - list "Subtopics" [ref=e137]:
+                  - listitem [ref=e138]:
+                    - generic [ref=e139]:
+                      - button "Biological Engineering specialties" [expanded] [ref=e140] [cursor=pointer]:
+                        - generic [ref=e141]: expand_more
+                      - link "Biological Engineering" [ref=e143] [cursor=pointer]:
+                        - /url: /search/?t=Biological+Engineering
+                    - list "Specialties" [ref=e144]:
+                      - listitem [ref=e145]:
+                        - link "Computational Biology" [ref=e147] [cursor=pointer]:
+                          - /url: /search/?t=Computational+Biology
+          - generic [ref=e148]:
+            - heading "Learning Resource Types" [level=5] [ref=e149]
+            - generic [ref=e151]:
+              - generic [ref=e154]:
+                - generic [ref=e155]: menu_book
+                - generic [ref=e156]: Open Textbooks
+              - generic [ref=e159]:
+                - generic [ref=e160]: assignment
+                - generic [ref=e161]: Problem Sets
+              - generic [ref=e164]:
+                - generic [ref=e165]: group_work
+                - generic [ref=e166]: Projects
+          - separator [ref=e167]
+          - button "Download Course" [ref=e169] [cursor=pointer]:
+            - generic [ref=e170]: Download Course
+  - generic [ref=e172]:
+    - generic [ref=e174]:
+      - generic [ref=e176]:
+        - link "MIT Open Learning" [ref=e177] [cursor=pointer]:
+          - /url: https://openlearning.mit.edu/
+          - img "MIT Open Learning" [ref=e178]
+        - generic [ref=e179]:
+          - generic [ref=e180]: Over 2,500 courses & materials
+          - generic [ref=e181]:
+            - text: Freely sharing knowledge with learners and educators around the world.
+            - link "Learn more" [ref=e182] [cursor=pointer]:
+              - /url: /about
+      - generic [ref=e184]:
+        - link "facebook" [ref=e186] [cursor=pointer]:
+          - /url: https://www.facebook.com/MITOCW
+          - img "facebook" [ref=e187]
+        - link "instagram" [ref=e189] [cursor=pointer]:
+          - /url: https://www.instagram.com/mitocw
+          - img "instagram" [ref=e190]
+        - link "x (formerly twitter)" [ref=e192] [cursor=pointer]:
+          - /url: https://twitter.com/MITOCW
+          - img "x (formerly twitter)" [ref=e193]
+        - link "youtube" [ref=e195] [cursor=pointer]:
+          - /url: https://www.youtube.com/mitocw
+          - img "youtube" [ref=e196]
+        - link "linkedin" [ref=e198] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/mit-opencourseware/
+          - img "linkedin" [ref=e199]
+        - link "bluesky" [ref=e201] [cursor=pointer]:
+          - /url: https://bsky.app/profile/mitocw.bsky.social
+          - img "bluesky" [ref=e202]
+        - link "mastodon" [ref=e204] [cursor=pointer]:
+          - /url: https://mastodon.social/@mitocw
+          - img "mastodon" [ref=e205]
+    - generic [ref=e207]:
+      - generic [ref=e209]:
+        - generic [ref=e210]: © 2001–2026 Massachusetts Institute of Technology
+        - link "Accessibility" [ref=e212] [cursor=pointer]:
+          - /url: https://accessibility.mit.edu
+        - link "Creative Commons License" [ref=e214] [cursor=pointer]:
+          - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+        - link "Terms and Conditions" [ref=e216] [cursor=pointer]:
+          - /url: /pages/privacy-and-terms-of-use/
+      - generic [ref=e219]:
+        - text: "Proud member of:"
+        - link "Open Education Global" [ref=e220] [cursor=pointer]:
+          - /url: https://www.oeglobal.org/
+          - img "Open Education Global" [ref=e221]

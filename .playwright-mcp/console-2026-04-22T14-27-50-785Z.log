@@ -1,0 +1,8 @@
+[    1828ms] [WARNING] Hotjar not launching due to suspicious userAgent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36 @ https://openstax.org/dist/npm.sentry-3e5e9a92dc9aee68a9da.min.js:0
+[    2038ms] [ERROR] Access to fetch at 'https://cdn-cookieyes.com/client_data/7c03144a7ef8b7f646f1ce01/config/XzSGqmAi.json' from origin 'https://openstax.org' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://openstax.org/subjects/science:0
+[    2039ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://cdn-cookieyes.com/client_data/7c03144a7ef8b7f646f1ce01/config/XzSGqmAi.json:0
+[    2039ms] [ERROR] TypeError: Failed to fetch (cdn-cookieyes.com)
+    at https://openstax.org/dist/npm.sentry-3e5e9a92dc9aee68a9da.min.js:1:30777
+    at c (https://cdn-cookieyes.com/client_data/7c03144a7ef8b7f646f1ce01/banner.js:1:1221)
+    at re (https://cdn-cookieyes.com/client_data/7c03144a7ef8b7f646f1ce01/banner.js:1:22440)
+    at ae (https://cdn-cookieyes.com/client_data/7c03144a7ef8b7f646f1ce01/banner.js:1:23977) @ https://openstax.org/dist/npm.sentry-3e5e9a92dc9aee68a9da.min.js:0

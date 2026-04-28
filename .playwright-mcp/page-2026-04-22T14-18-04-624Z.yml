@@ -1,0 +1,798 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e3]:
+    - link [ref=e4] [cursor=pointer]:
+      - /url: https://www.illustrativemathematics.org/
+      - img [ref=e5]
+    - heading "Engage your students with effective distance learning resources. ACCESS RESOURCES>>" [level=5] [ref=e7]:
+      - text: Engage your students with effective distance learning resources.
+      - link "ACCESS RESOURCES>>" [ref=e9] [cursor=pointer]:
+        - /url: https://www.​illustrativemathematics.​org/distance-learning/
+    - navigation:
+      - generic:
+        - list:
+          - listitem
+  - generic [ref=e12]:
+    - link "Grade 8" [ref=e16] [cursor=pointer]:
+      - /url: content-standards/8.html
+      - generic [ref=e17]:
+        - generic [ref=e18]: Grade
+        - generic [ref=e19]: "8"
+    - generic [ref=e26]:
+      - heading "Grade 8" [level=4] [ref=e27]
+      - list
+      - list [ref=e28]:
+        - heading "8.NS. Grade 8 - The Number System" [level=4] [ref=e29]
+        - list
+        - list [ref=e30]:
+          - heading "8.NS.A. Know that there are numbers that are not rational, and approximate them by rational numbers." [level=4] [ref=e31]
+          - list [ref=e32]:
+            - listitem [ref=e33]:
+              - link "Approximating pi" [ref=e34] [cursor=pointer]:
+                - /url: content-standards/8/NS/A/tasks/2066.html
+            - listitem [ref=e35]:
+              - link "Calculating and Rounding Numbers" [ref=e36] [cursor=pointer]:
+                - /url: content-standards/8/NS/A/tasks/766.html
+            - listitem [ref=e37]:
+              - link "Calculating the square root of 2" [ref=e38] [cursor=pointer]:
+                - /url: content-standards/8/NS/A/tasks/764.html
+            - listitem [ref=e39]:
+              - link "Estimating Square Roots" [ref=e40] [cursor=pointer]:
+                - /url: content-standards/8/NS/A/tasks/338.html
+          - list [ref=e41]:
+            - heading "8.NS.A.1. Know that numbers that are not rational are called irrational. Understand informally that every number has a decimal expansion; for rational numbers show that the decimal expansion repeats eventually, and convert a decimal expansion which repeats eventually into a rational number." [level=4] [ref=e42]
+            - list [ref=e43]:
+              - listitem [ref=e44]:
+                - link "Converting Decimal Representations of Rational Numbers to Fraction Representations" [ref=e45] [cursor=pointer]:
+                  - /url: content-standards/8/NS/A/1/tasks/335.html
+              - listitem [ref=e46]:
+                - link "Converting Repeating Decimals to Fractions" [ref=e47] [cursor=pointer]:
+                  - /url: content-standards/8/NS/A/1/tasks/1538.html
+              - listitem [ref=e48]:
+                - link "Identifying Rational Numbers" [ref=e49] [cursor=pointer]:
+                  - /url: content-standards/8/NS/A/1/tasks/334.html
+              - listitem [ref=e50]:
+                - link "Repeating or Terminating?" [ref=e51] [cursor=pointer]:
+                  - /url: content-standards/8/NS/A/1/tasks/1541.html
+          - list [ref=e52]:
+            - heading "8.NS.A.2. Use rational approximations of irrational numbers to compare the size of irrational numbers, locate them approximately on a number line diagram, and estimate the value of expressions (e.g., ). For example, by truncating the decimal expansion of , show that is between and , then between and , and explain how to continue on to get better approximations." [level=4] [ref=e465]:
+              - text: 8.NS.A.2. Use rational approximations of irrational numbers to compare the size of irrational numbers, locate them approximately on a number line diagram, and estimate the value of expressions (e.g.,
+              - math [ref=e468]:
+                - generic [ref=e471]:
+                  - generic:
+                    - generic [ref=e473]: π
+                    - generic [ref=e475]: "2"
+              - text: ).
+              - generic [ref=e54]:
+                - text: For example, by truncating the decimal expansion of
+                - math [ref=e478]:
+                  - generic [ref=e481]:
+                    - generic:
+                      - generic [ref=e483]: "2"
+                      - generic [ref=e486]: √
+                - text: ", show that"
+                - math [ref=e489]:
+                  - generic [ref=e492]:
+                    - generic:
+                      - generic [ref=e494]: "2"
+                      - generic [ref=e497]: √
+                - text: is between
+                - math [ref=e500]:
+                  - generic [ref=e502]: "1"
+                - text: and
+                - math [ref=e505]:
+                  - generic [ref=e507]: "2"
+                - text: ", then between"
+                - math [ref=e510]:
+                  - generic [ref=e512]: "1.4"
+                - text: and
+                - math [ref=e515]:
+                  - generic [ref=e517]: "1.5"
+                - text: ", and explain how to continue on to get better approximations."
+            - list [ref=e55]:
+              - listitem [ref=e56]:
+                - link "Comparing Rational and Irrational Numbers" [ref=e57] [cursor=pointer]:
+                  - /url: content-standards/8/NS/A/2/tasks/336.html
+              - listitem [ref=e58]:
+                - link "Irrational Numbers on the Number Line" [ref=e59] [cursor=pointer]:
+                  - /url: content-standards/8/NS/A/2/tasks/337.html
+              - listitem [ref=e60]:
+                - link "Placing a square root on the number line" [ref=e61] [cursor=pointer]:
+                  - /url: content-standards/8/NS/A/2/tasks/1221.html
+      - list [ref=e62]:
+        - heading "8.EE. Grade 8 - Expressions and Equations" [level=4] [ref=e63]
+        - list
+        - list [ref=e64]:
+          - heading "8.EE.A. Work with radicals and integer exponents." [level=4] [ref=e65]
+          - list
+          - list [ref=e66]:
+            - heading "8.EE.A.1. Know and apply the properties of integer exponents to generate equivalent numerical expressions. For example, ." [level=4] [ref=e518]:
+              - text: 8.EE.A.1. Know and apply the properties of integer exponents to generate equivalent numerical expressions.
+              - generic [ref=e68]:
+                - text: For example,
+                - math [ref=e521]:
+                  - generic [ref=e523]:
+                    - generic [ref=e524]:
+                      - generic:
+                        - generic [ref=e525]: "3"
+                        - generic [ref=e526]: "2"
+                    - text: ×
+                    - generic [ref=e527]:
+                      - generic:
+                        - generic [ref=e528]: "3"
+                        - generic [ref=e531]: −5
+                    - text: =
+                    - generic [ref=e532]:
+                      - generic:
+                        - generic [ref=e533]: "3"
+                        - generic [ref=e536]: −3
+                    - text: =1
+                    - generic [ref=e538]: /
+                    - generic [ref=e539]:
+                      - generic:
+                        - generic [ref=e540]: "3"
+                        - generic [ref=e541]: "3"
+                    - text: =1
+                    - generic [ref=e543]: /
+                    - text: "27"
+                - text: .
+            - list [ref=e69]:
+              - listitem [ref=e70]:
+                - link "Ants versus humans" [ref=e71] [cursor=pointer]:
+                  - /url: content-standards/8/EE/A/1/tasks/823.html
+              - listitem [ref=e72]:
+                - link "Extending the Definitions of Exponents, Variation 1" [ref=e73] [cursor=pointer]:
+                  - /url: content-standards/8/EE/A/1/tasks/395.html
+              - listitem [ref=e74]:
+                - link "Raising to the zero and negative powers" [ref=e75] [cursor=pointer]:
+                  - /url: content-standards/8/EE/A/1/tasks/1438.html
+          - list [ref=e76]:
+            - heading "8.EE.A.2. Use square root and cube root symbols to represent solutions to equations of the form and , where is a positive rational number. Evaluate square roots of small perfect squares and cube roots of small perfect cubes. Know that is irrational." [level=4] [ref=e544]:
+              - text: 8.EE.A.2. Use square root and cube root symbols to represent solutions to equations of the form
+              - math [ref=e547]:
+                - generic [ref=e549]:
+                  - generic [ref=e550]:
+                    - generic:
+                      - generic [ref=e551]: x
+                      - generic [ref=e552]: "2"
+                  - text: =p
+              - text: and
+              - math [ref=e555]:
+                - generic [ref=e557]:
+                  - generic [ref=e558]:
+                    - generic:
+                      - generic [ref=e559]: x
+                      - generic [ref=e560]: "3"
+                  - text: =p
+              - text: ", where"
+              - math [ref=e563]:
+                - generic [ref=e565]: p
+              - text: is a positive rational number. Evaluate square roots of small perfect squares and cube roots of small perfect cubes. Know that
+              - math [ref=e568]:
+                - generic [ref=e571]:
+                  - generic:
+                    - generic [ref=e573]: "2"
+                    - generic [ref=e576]: √
+              - text: is irrational.
+            - list [ref=e78]:
+              - listitem [ref=e79]:
+                - emphasis [ref=e80]: No tasks yet illustrate this standard.
+          - list [ref=e81]:
+            - heading "8.EE.A.3. Use numbers expressed in the form of a single digit times an integer power of 10 to estimate very large or very small quantities, and to express how many times as much one is than the other. For example, estimate the population of the United States as and the population of the world as , and determine that the world population is more than times larger." [level=4] [ref=e577]:
+              - text: 8.EE.A.3. Use numbers expressed in the form of a single digit times an integer power of 10 to estimate very large or very small quantities, and to express how many times as much one is than the other.
+              - generic [ref=e83]:
+                - text: For example, estimate the population of the United States as
+                - math [ref=e580]:
+                  - generic [ref=e582]:
+                    - text: 3×
+                    - generic [ref=e583]:
+                      - generic:
+                        - generic [ref=e584]: "10"
+                        - generic [ref=e585]: "8"
+                - text: and the population of the world as
+                - math [ref=e588]:
+                  - generic [ref=e590]:
+                    - text: 7×
+                    - generic [ref=e591]:
+                      - generic:
+                        - generic [ref=e592]: "10"
+                        - generic [ref=e593]: "9"
+                - text: ", and determine that the world population is more than"
+                - math [ref=e596]:
+                  - generic [ref=e598]: "20"
+                - text: times larger.
+            - list [ref=e84]:
+              - listitem [ref=e85]:
+                - link "Ant and Elephant" [ref=e86] [cursor=pointer]:
+                  - /url: content-standards/8/EE/A/3/tasks/476.html
+              - listitem [ref=e87]:
+                - link "Orders of Magnitude" [ref=e88] [cursor=pointer]:
+                  - /url: content-standards/8/EE/A/3/tasks/1593.html
+              - listitem [ref=e89]:
+                - link "Pennies to heaven" [ref=e90] [cursor=pointer]:
+                  - /url: content-standards/8/EE/A/3/tasks/1291.html
+          - list [ref=e91]:
+            - heading "8.EE.A.4. Perform operations with numbers expressed in scientific notation, including problems where both decimal and scientific notation are used. Use scientific notation and choose units of appropriate size for measurements of very large or very small quantities (e.g., use millimeters per year for seafloor spreading). Interpret scientific notation that has been generated by technology." [level=4] [ref=e92]
+            - list [ref=e93]:
+              - listitem [ref=e94]:
+                - link "Ants versus humans" [ref=e95] [cursor=pointer]:
+                  - /url: content-standards/8/EE/A/4/tasks/823.html
+              - listitem [ref=e96]:
+                - link "Choosing appropriate units" [ref=e97] [cursor=pointer]:
+                  - /url: content-standards/8/EE/A/4/tasks/1981.html
+              - listitem [ref=e98]:
+                - link "Giantburgers" [ref=e99] [cursor=pointer]:
+                  - /url: content-standards/8/EE/A/4/tasks/113.html
+              - listitem [ref=e100]:
+                - link "Pennies to heaven" [ref=e101] [cursor=pointer]:
+                  - /url: content-standards/8/EE/A/4/tasks/1291.html
+        - list [ref=e102]:
+          - heading "8.EE.B. Understand the connections between proportional relationships, lines, and linear equations." [level=4] [ref=e103]
+          - list [ref=e104]:
+            - listitem [ref=e105]:
+              - link "Different Areas?" [ref=e106] [cursor=pointer]:
+                - /url: content-standards/8/EE/B/tasks/1962.html
+            - listitem [ref=e107]:
+              - link "DVD Profits, Variation 1" [ref=e108] [cursor=pointer]:
+                - /url: content-standards/8/EE/B/tasks/136.html
+            - listitem [ref=e109]:
+              - link "Equations of Lines" [ref=e110] [cursor=pointer]:
+                - /url: content-standards/8/EE/B/tasks/352.html
+            - listitem [ref=e111]:
+              - link "Find the Change" [ref=e112] [cursor=pointer]:
+                - /url: content-standards/8/EE/B/tasks/471.html
+            - listitem [ref=e113]:
+              - link "Folding a Square into Thirds" [ref=e114] [cursor=pointer]:
+                - /url: content-standards/8/EE/B/tasks/1571.html
+            - listitem [ref=e115]:
+              - link "Proportional relationships, lines, and linear equations" [ref=e116] [cursor=pointer]:
+                - /url: content-standards/8/EE/B/tasks/1479.html
+            - listitem [ref=e117]:
+              - link "Stuffing Envelopes" [ref=e118] [cursor=pointer]:
+                - /url: content-standards/8/EE/B/tasks/1552.html
+          - list [ref=e119]:
+            - heading "8.EE.B.5. Graph proportional relationships, interpreting the unit rate as the slope of the graph. Compare two different proportional relationships represented in different ways. For example, compare a distance-time graph to a distance-time equation to determine which of two moving objects has greater speed." [level=4] [ref=e120]
+            - list [ref=e121]:
+              - listitem [ref=e122]:
+                - link "Coffee by the Pound" [ref=e123] [cursor=pointer]:
+                  - /url: content-standards/8/EE/B/5/tasks/129.html
+              - listitem [ref=e124]:
+                - link "Comparing Speeds in Graphs and Equations" [ref=e125] [cursor=pointer]:
+                  - /url: content-standards/8/EE/B/5/tasks/57.html
+              - listitem [ref=e126]:
+                - link "Peaches and Plums" [ref=e127] [cursor=pointer]:
+                  - /url: content-standards/8/EE/B/5/tasks/55.html
+              - listitem [ref=e128]:
+                - link "Sore Throats, Variation 2" [ref=e129] [cursor=pointer]:
+                  - /url: content-standards/8/EE/B/5/tasks/86.html
+              - listitem [ref=e130]:
+                - link "Stuffing Envelopes" [ref=e131] [cursor=pointer]:
+                  - /url: content-standards/8/EE/B/5/tasks/1552.html
+              - listitem [ref=e132]:
+                - link "Who Has the Best Job?" [ref=e133] [cursor=pointer]:
+                  - /url: content-standards/8/EE/B/5/tasks/184.html
+          - list [ref=e134]:
+            - heading "8.EE.B.6. Use similar triangles to explain why the slope is the same between any two distinct points on a non-vertical line in the coordinate plane; derive the equation for a line through the origin and the equation for a line intercepting the vertical axis at ." [level=4] [ref=e599]:
+              - text: 8.EE.B.6. Use similar triangles to explain why the slope
+              - math [ref=e602]:
+                - generic [ref=e604]: m
+              - text: is the same between any two distinct points on a non-vertical line in the coordinate plane; derive the equation
+              - math [ref=e607]:
+                - generic [ref=e609]:
+                  - generic [ref=e610]: "y"
+                  - text: =mx
+              - text: for a line through the origin and the equation
+              - math [ref=e614]:
+                - generic [ref=e616]:
+                  - generic [ref=e617]: "y"
+                  - text: =mx+b
+              - text: for a line intercepting the vertical axis at
+              - math [ref=e621]:
+                - generic [ref=e623]: b
+              - text: .
+            - list [ref=e136]:
+              - listitem [ref=e137]:
+                - link "Slopes Between Points on a Line" [ref=e138] [cursor=pointer]:
+                  - /url: content-standards/8/EE/B/6/tasks/1537.html
+        - list [ref=e139]:
+          - heading "8.EE.C. Analyze and solve linear equations and pairs of simultaneous linear equations." [level=4] [ref=e140]
+          - list [ref=e141]:
+            - listitem [ref=e142]:
+              - link "Two Lines" [ref=e143] [cursor=pointer]:
+                - /url: content-standards/8/EE/C/tasks/553.html
+          - list [ref=e144]:
+            - heading "8.EE.C.7. Solve linear equations in one variable." [level=4] [ref=e145]
+            - list [ref=e146]:
+              - listitem [ref=e147]:
+                - link "Coupon versus discount" [ref=e148] [cursor=pointer]:
+                  - /url: content-standards/8/EE/C/7/tasks/583.html
+              - listitem [ref=e149]:
+                - link "Sammy's Chipmunk and Squirrel Observations" [ref=e150] [cursor=pointer]:
+                  - /url: content-standards/8/EE/C/7/tasks/999.html
+              - listitem [ref=e151]:
+                - link "Solving Equations" [ref=e152] [cursor=pointer]:
+                  - /url: content-standards/8/EE/C/7/tasks/392.html
+              - listitem [ref=e153]:
+                - link "The Sign of Solutions" [ref=e154] [cursor=pointer]:
+                  - /url: content-standards/8/EE/C/7/tasks/550.html
+            - list [ref=e155]:
+              - heading "8.EE.C.7.a. Give examples of linear equations in one variable with one solution, infinitely many solutions, or no solutions. Show which of these possibilities is the case by successively transforming the given equation into simpler forms, until an equivalent equation of the form , , or results (where and are different numbers)." [level=4] [ref=e624]:
+                - text: 8.EE.C.7.a. Give examples of linear equations in one variable with one solution, infinitely many solutions, or no solutions. Show which of these possibilities is the case by successively transforming the given equation into simpler forms, until an equivalent equation of the form
+                - math [ref=e627]:
+                  - generic [ref=e629]: x=a
+                - text: ","
+                - math [ref=e632]:
+                  - generic [ref=e634]: a=a
+                - text: ", or"
+                - math [ref=e637]:
+                  - generic [ref=e639]: a=b
+                - text: results (where
+                - math [ref=e642]:
+                  - generic [ref=e644]: a
+                - text: and
+                - math [ref=e647]:
+                  - generic [ref=e649]: b
+                - text: are different numbers).
+              - list [ref=e157]:
+                - listitem [ref=e158]:
+                  - emphasis [ref=e159]: No tasks yet illustrate this standard.
+            - list [ref=e160]:
+              - heading "8.EE.C.7.b. Solve linear equations with rational number coefficients, including equations whose solutions require expanding expressions using the distributive property and collecting like terms." [level=4] [ref=e161]
+              - list [ref=e162]:
+                - listitem [ref=e163]:
+                  - emphasis [ref=e164]: No tasks yet illustrate this standard.
+          - list [ref=e165]:
+            - heading "8.EE.C.8. Analyze and solve pairs of simultaneous linear equations." [level=4] [ref=e166]
+            - list [ref=e167]:
+              - listitem [ref=e168]:
+                - link "Cell Phone Plans" [ref=e169] [cursor=pointer]:
+                  - /url: content-standards/8/EE/C/8/tasks/469.html
+              - listitem [ref=e170]:
+                - link "Fixing the Furnace" [ref=e171] [cursor=pointer]:
+                  - /url: content-standards/8/EE/C/8/tasks/472.html
+              - listitem [ref=e172]:
+                - link "Folding a Square into Thirds" [ref=e173] [cursor=pointer]:
+                  - /url: content-standards/8/EE/C/8/tasks/1571.html
+              - listitem [ref=e174]:
+                - link "How Many Solutions?" [ref=e175] [cursor=pointer]:
+                  - /url: content-standards/8/EE/C/8/tasks/554.html
+              - listitem [ref=e176]:
+                - link "Kimi and Jordan" [ref=e177] [cursor=pointer]:
+                  - /url: content-standards/8/EE/C/8/tasks/73.html
+            - list [ref=e178]:
+              - heading "8.EE.C.8.a. Understand that solutions to a system of two linear equations in two variables correspond to points of intersection of their graphs, because points of intersection satisfy both equations simultaneously." [level=4] [ref=e179]
+              - list [ref=e180]:
+                - listitem [ref=e181]:
+                  - link "The Intersection of Two Lines" [ref=e182] [cursor=pointer]:
+                    - /url: content-standards/8/EE/C/8/tasks/1364.html
+            - list [ref=e183]:
+              - heading "8.EE.C.8.b. Solve systems of two linear equations in two variables algebraically, and estimate solutions by graphing the equations. Solve simple cases by inspection. For example, and have no solution because cannot simultaneously be and ." [level=4] [ref=e650]:
+                - text: 8.EE.C.8.b. Solve systems of two linear equations in two variables algebraically, and estimate solutions by graphing the equations. Solve simple cases by inspection.
+                - generic [ref=e185]:
+                  - text: For example,
+                  - math [ref=e653]:
+                    - generic [ref=e655]:
+                      - text: 3x+2
+                      - generic [ref=e656]: "y"
+                      - text: =5
+                  - text: and
+                  - math [ref=e660]:
+                    - generic [ref=e662]:
+                      - text: 3x+2
+                      - generic [ref=e663]: "y"
+                      - text: =6
+                  - text: have no solution because
+                  - math [ref=e667]:
+                    - generic [ref=e669]:
+                      - text: 3x+2
+                      - generic [ref=e670]: "y"
+                  - text: cannot simultaneously be
+                  - math [ref=e674]:
+                    - generic [ref=e676]: "5"
+                  - text: and
+                  - math [ref=e679]:
+                    - generic [ref=e681]: "6"
+                  - text: .
+              - list [ref=e186]:
+                - listitem [ref=e187]:
+                  - emphasis [ref=e188]: No tasks yet illustrate this standard.
+            - list [ref=e189]:
+              - heading "8.EE.C.8.c. Solve real-world and mathematical problems leading to two linear equations in two variables. For example, given coordinates for two pairs of points, determine whether the line through the first pair of points intersects the line through the second pair." [level=4] [ref=e190]
+              - list [ref=e191]:
+                - listitem [ref=e192]:
+                  - link "Quinoa Pasta 1" [ref=e193] [cursor=pointer]:
+                    - /url: content-standards/8/EE/C/8/tasks/934.html
+                - listitem [ref=e194]:
+                  - link "Summer Swimming" [ref=e195] [cursor=pointer]:
+                    - /url: content-standards/8/EE/C/8/tasks/1362.html
+      - list [ref=e196]:
+        - heading "8.F. Grade 8 - Functions" [level=4] [ref=e197]
+        - list
+        - list [ref=e198]:
+          - heading "8.F.A. Define, evaluate, and compare functions." [level=4] [ref=e199]
+          - list [ref=e200]:
+            - listitem [ref=e201]:
+              - link "Introducing Functions" [ref=e202] [cursor=pointer]:
+                - /url: content-standards/8/F/A/tasks/1928.html
+          - list [ref=e203]:
+            - heading "8.F.A.1. Understand that a function is a rule that assigns to each input exactly one output. The graph of a function is the set of ordered pairs consisting of an input and the corresponding output." [level=4] [ref=e682]
+            - list [ref=e206]:
+              - listitem [ref=e207]:
+                - link "Foxes and Rabbits" [ref=e208] [cursor=pointer]:
+                  - /url: content-standards/8/F/A/1/tasks/713.html
+              - listitem [ref=e209]:
+                - link "Function Rules" [ref=e210] [cursor=pointer]:
+                  - /url: content-standards/8/F/A/1/tasks/715.html
+              - listitem [ref=e211]:
+                - link "Introducing Functions" [ref=e212] [cursor=pointer]:
+                  - /url: content-standards/8/F/A/1/tasks/1928.html
+              - listitem [ref=e213]:
+                - link "Pennies to heaven" [ref=e214] [cursor=pointer]:
+                  - /url: content-standards/8/F/A/1/tasks/1291.html
+              - listitem [ref=e215]:
+                - link "The Customers" [ref=e216] [cursor=pointer]:
+                  - /url: content-standards/8/F/A/1/tasks/624.html
+              - listitem [ref=e217]:
+                - link "US Garbage, Version 1" [ref=e218] [cursor=pointer]:
+                  - /url: content-standards/8/F/A/1/tasks/1165.html
+          - list [ref=e219]:
+            - heading "8.F.A.2. Compare properties of two functions each represented in a different way (algebraically, graphically, numerically in tables, or by verbal descriptions). For example, given a linear function represented by a table of values and a linear function represented by an algebraic expression, determine which function has the greater rate of change." [level=4] [ref=e220]
+            - list [ref=e221]:
+              - listitem [ref=e222]:
+                - link "Battery Charging" [ref=e223] [cursor=pointer]:
+                  - /url: content-standards/8/F/A/2/tasks/641.html
+          - list [ref=e224]:
+            - heading "8.F.A.3. Interpret the equation as defining a linear function, whose graph is a straight line; give examples of functions that are not linear. For example, the function giving the area of a square as a function of its side length is not linear because its graph contains the points , and , which are not on a straight line." [level=4] [ref=e683]:
+              - text: 8.F.A.3. Interpret the equation
+              - math [ref=e686]:
+                - generic [ref=e688]:
+                  - generic [ref=e689]: "y"
+                  - text: =mx+b
+              - text: as defining a linear function, whose graph is a straight line; give examples of functions that are not linear.
+              - generic [ref=e226]:
+                - text: For example, the function
+                - math [ref=e693]:
+                  - generic [ref=e695]:
+                    - text: A=
+                    - generic [ref=e696]:
+                      - generic:
+                        - generic [ref=e697]: s
+                        - generic [ref=e698]: "2"
+                - text: giving the area of a square as a function of its side length is not linear because its graph contains the points
+                - math [ref=e701]:
+                  - generic [ref=e703]: (1,1)
+                - text: ","
+                - math [ref=e706]:
+                  - generic [ref=e708]: (2,4)
+                - text: and
+                - math [ref=e711]:
+                  - generic [ref=e713]: (3,9)
+                - text: ", which are not on a straight line."
+            - list [ref=e227]:
+              - listitem [ref=e228]:
+                - link "Introduction to Linear Functions" [ref=e229] [cursor=pointer]:
+                  - /url: content-standards/8/F/A/3/tasks/813.html
+        - list [ref=e230]:
+          - heading "8.F.B. Use functions to model relationships between quantities." [level=4] [ref=e231]
+          - list [ref=e232]:
+            - listitem [ref=e233]:
+              - link "Heart Rate Monitoring" [ref=e234] [cursor=pointer]:
+                - /url: content-standards/8/F/B/tasks/1365.html
+            - listitem [ref=e235]:
+              - link "Modeling with a Linear Function" [ref=e236] [cursor=pointer]:
+                - /url: content-standards/8/F/B/tasks/417.html
+          - list [ref=e237]:
+            - heading "8.F.B.4. Construct a function to model a linear relationship between two quantities. Determine the rate of change and initial value of the function from a description of a relationship or from two values, including reading these from a table or from a graph. Interpret the rate of change and initial value of a linear function in terms of the situation it models, and in terms of its graph or a table of values." [level=4] [ref=e714]:
+              - text: 8.F.B.4. Construct a function to model a linear relationship between two quantities. Determine the rate of change and initial value of the function from a description of a relationship or from two
+              - math [ref=e717]:
+                - generic [ref=e719]:
+                  - text: (x,
+                  - generic [ref=e720]: "y"
+                  - text: )
+              - text: values, including reading these from a table or from a graph. Interpret the rate of change and initial value of a linear function in terms of the situation it models, and in terms of its graph or a table of values.
+            - list [ref=e239]:
+              - listitem [ref=e240]:
+                - link "Baseball Cards" [ref=e241] [cursor=pointer]:
+                  - /url: content-standards/8/F/B/4/tasks/552.html
+              - listitem [ref=e242]:
+                - link "Chicken and Steak, Variation 1" [ref=e243] [cursor=pointer]:
+                  - /url: content-standards/8/F/B/4/tasks/477.html
+              - listitem [ref=e244]:
+                - link "Chicken and Steak, Variation 2" [ref=e245] [cursor=pointer]:
+                  - /url: content-standards/8/F/B/4/tasks/584.html
+              - listitem [ref=e246]:
+                - link "Delivering the Mail, Assessment Variation" [ref=e247] [cursor=pointer]:
+                  - /url: content-standards/8/F/B/4/tasks/1369.html
+              - listitem [ref=e248]:
+                - link "Distance across the channel" [ref=e249] [cursor=pointer]:
+                  - /url: content-standards/8/F/B/4/tasks/1206.html
+              - listitem [ref=e250]:
+                - link "Downhill" [ref=e251] [cursor=pointer]:
+                  - /url: content-standards/8/F/B/4/tasks/120.html
+              - listitem [ref=e252]:
+                - link "High School Graduation" [ref=e253] [cursor=pointer]:
+                  - /url: content-standards/8/F/B/4/tasks/383.html
+              - listitem [ref=e254]:
+                - link "Video Streaming" [ref=e255] [cursor=pointer]:
+                  - /url: content-standards/8/F/B/4/tasks/247.html
+          - list [ref=e256]:
+            - heading "8.F.B.5. Describe qualitatively the functional relationship between two quantities by analyzing a graph (e.g., where the function is increasing or decreasing, linear or nonlinear). Sketch a graph that exhibits the qualitative features of a function that has been described verbally." [level=4] [ref=e257]
+            - list [ref=e258]:
+              - listitem [ref=e259]:
+                - link "Bike Race" [ref=e260] [cursor=pointer]:
+                  - /url: content-standards/8/F/B/5/tasks/633.html
+              - listitem [ref=e261]:
+                - link "Distance" [ref=e262] [cursor=pointer]:
+                  - /url: content-standards/8/F/B/5/tasks/632.html
+              - listitem [ref=e263]:
+                - link "Riding by the Library" [ref=e264] [cursor=pointer]:
+                  - /url: content-standards/8/F/B/5/tasks/674.html
+              - listitem [ref=e265]:
+                - link "Tides" [ref=e266] [cursor=pointer]:
+                  - /url: content-standards/8/F/B/5/tasks/628.html
+      - list [ref=e267]:
+        - heading "8.G. Grade 8 - Geometry" [level=4] [ref=e268]
+        - list
+        - list [ref=e269]:
+          - heading "8.G.A. Understand congruence and similarity using physical models, transparencies, or geometry software." [level=4] [ref=e270]
+          - list [ref=e271]:
+            - listitem [ref=e272]:
+              - link "A scaled curve" [ref=e273] [cursor=pointer]:
+                - /url: content-standards/8/G/A/tasks/1818.html
+            - listitem [ref=e274]:
+              - link "Is this a rectangle?" [ref=e275] [cursor=pointer]:
+                - /url: content-standards/8/G/A/tasks/1302.html
+            - listitem [ref=e276]:
+              - link "Partitioning a hexagon" [ref=e277] [cursor=pointer]:
+                - /url: content-standards/8/G/A/tasks/1200.html
+            - listitem [ref=e278]:
+              - link "Reflecting a rectangle over a diagonal" [ref=e279] [cursor=pointer]:
+                - /url: content-standards/8/G/A/tasks/1229.html
+            - listitem [ref=e280]:
+              - link "Same Size, Same Shape?" [ref=e281] [cursor=pointer]:
+                - /url: content-standards/8/G/A/tasks/1935.html
+            - listitem [ref=e282]:
+              - link "Scaling angles and polygons" [ref=e283] [cursor=pointer]:
+                - /url: content-standards/8/G/A/tasks/1201.html
+          - list [ref=e284]:
+            - heading "8.G.A.1. Verify experimentally the properties of rotations, reflections, and translations:" [level=4] [ref=e285]
+            - list [ref=e286]:
+              - listitem [ref=e287]:
+                - link "Origami Silver Rectangle" [ref=e288] [cursor=pointer]:
+                  - /url: content-standards/8/G/A/1/tasks/1488.html
+              - listitem [ref=e289]:
+                - link "Reflections, Rotations, and Translations" [ref=e290] [cursor=pointer]:
+                  - /url: content-standards/8/G/A/1/tasks/1673.html
+            - list [ref=e291]:
+              - heading "8.G.A.1.a. Lines are taken to lines, and line segments to line segments of the same length." [level=4] [ref=e292]
+              - list [ref=e293]:
+                - listitem [ref=e294]:
+                  - emphasis [ref=e295]: No tasks yet illustrate this standard.
+            - list [ref=e296]:
+              - heading "8.G.A.1.b. Angles are taken to angles of the same measure." [level=4] [ref=e297]
+              - list [ref=e298]:
+                - listitem [ref=e299]:
+                  - emphasis [ref=e300]: No tasks yet illustrate this standard.
+            - list [ref=e301]:
+              - heading "8.G.A.1.c. Parallel lines are taken to parallel lines." [level=4] [ref=e302]
+              - list [ref=e303]:
+                - listitem [ref=e304]:
+                  - emphasis [ref=e305]: No tasks yet illustrate this standard.
+          - list [ref=e306]:
+            - heading "8.G.A.2. Understand that a two-dimensional figure is congruent to another if the second can be obtained from the first by a sequence of rotations, reflections, and translations; given two congruent figures, describe a sequence that exhibits the congruence between them." [level=4] [ref=e307]
+            - list [ref=e308]:
+              - listitem [ref=e309]:
+                - link "Circle Sandwich" [ref=e310] [cursor=pointer]:
+                  - /url: content-standards/8/G/A/2/tasks/903.html
+              - listitem [ref=e311]:
+                - link "Congruent Rectangles" [ref=e312] [cursor=pointer]:
+                  - /url: content-standards/8/G/A/2/tasks/1228.html
+              - listitem [ref=e313]:
+                - link "Congruent Segments" [ref=e314] [cursor=pointer]:
+                  - /url: content-standards/8/G/A/2/tasks/646.html
+              - listitem [ref=e315]:
+                - link "Congruent Triangles" [ref=e316] [cursor=pointer]:
+                  - /url: content-standards/8/G/A/2/tasks/1231.html
+              - listitem [ref=e317]:
+                - link "Cutting a rectangle into two congruent triangles" [ref=e318] [cursor=pointer]:
+                  - /url: content-standards/8/G/A/2/tasks/1230.html
+              - listitem [ref=e319]:
+                - link "Triangle congruence with coordinates" [ref=e320] [cursor=pointer]:
+                  - /url: content-standards/8/G/A/2/tasks/1232.html
+          - list [ref=e321]:
+            - heading "8.G.A.3. Describe the effect of dilations, translations, rotations, and reflections on two-dimensional figures using coordinates." [level=4] [ref=e322]
+            - list [ref=e323]:
+              - listitem [ref=e324]:
+                - link "Effects of Dilations on Length, Area, and Angles" [ref=e325] [cursor=pointer]:
+                  - /url: content-standards/8/G/A/3/tasks/1682.html
+              - listitem [ref=e326]:
+                - link "Point Reflection" [ref=e327] [cursor=pointer]:
+                  - /url: content-standards/8/G/A/3/tasks/995.html
+              - listitem [ref=e328]:
+                - link "Reflecting reflections" [ref=e329] [cursor=pointer]:
+                  - /url: content-standards/8/G/A/3/tasks/1243.html
+              - listitem [ref=e330]:
+                - link "Triangle congruence with coordinates" [ref=e331] [cursor=pointer]:
+                  - /url: content-standards/8/G/A/3/tasks/1232.html
+          - list [ref=e332]:
+            - heading "8.G.A.4. Understand that a two-dimensional figure is similar to another if the second can be obtained from the first by a sequence of rotations, reflections, translations, and dilations; given two similar two-dimensional figures, describe a sequence that exhibits the similarity between them." [level=4] [ref=e333]
+            - list [ref=e334]:
+              - listitem [ref=e335]:
+                - link "Are They Similar?" [ref=e336] [cursor=pointer]:
+                  - /url: content-standards/8/G/A/4/tasks/1946.html
+              - listitem [ref=e337]:
+                - link "Creating Similar Triangles" [ref=e338] [cursor=pointer]:
+                  - /url: content-standards/8/G/A/4/tasks/1857.html
+              - listitem [ref=e339]:
+                - link "Different Areas?" [ref=e340] [cursor=pointer]:
+                  - /url: content-standards/8/G/A/4/tasks/1962.html
+          - list [ref=e341]:
+            - heading "8.G.A.5. Use informal arguments to establish facts about the angle sum and exterior angle of triangles, about the angles created when parallel lines are cut by a transversal, and the angle-angle criterion for similarity of triangles. For example, arrange three copies of the same triangle so that the sum of the three angles appears to form a line, and give an argument in terms of transversals why this is so." [level=4] [ref=e342]
+            - list [ref=e343]:
+              - listitem [ref=e344]:
+                - link "A Triangle's Interior Angles" [ref=e345] [cursor=pointer]:
+                  - /url: content-standards/8/G/A/5/tasks/1501.html
+              - listitem [ref=e346]:
+                - link "Congruence of Alternate Interior Angles via Rotations" [ref=e347] [cursor=pointer]:
+                  - /url: content-standards/8/G/A/5/tasks/1503.html
+              - listitem [ref=e348]:
+                - link "Find the Angle" [ref=e349] [cursor=pointer]:
+                  - /url: content-standards/8/G/A/5/tasks/59.html
+              - listitem [ref=e350]:
+                - link "Find the Missing Angle" [ref=e351] [cursor=pointer]:
+                  - /url: content-standards/8/G/A/5/tasks/56.html
+              - listitem [ref=e352]:
+                - link "Rigid motions and congruent angles" [ref=e353] [cursor=pointer]:
+                  - /url: content-standards/8/G/A/5/tasks/1378.html
+              - listitem [ref=e354]:
+                - link "Similar Triangles I" [ref=e355] [cursor=pointer]:
+                  - /url: content-standards/8/G/A/5/tasks/2105.html
+              - listitem [ref=e356]:
+                - link "Similar Triangles II" [ref=e357] [cursor=pointer]:
+                  - /url: content-standards/8/G/A/5/tasks/2042.html
+              - listitem [ref=e358]:
+                - link "Street Intersections" [ref=e359] [cursor=pointer]:
+                  - /url: content-standards/8/G/A/5/tasks/1936.html
+              - listitem [ref=e360]:
+                - 'link "Tile Patterns II: hexagons" [ref=e361] [cursor=pointer]':
+                  - /url: content-standards/8/G/A/5/tasks/1123.html
+              - listitem [ref=e362]:
+                - 'link "Tile Patterns I: octagons and squares" [ref=e363] [cursor=pointer]':
+                  - /url: content-standards/8/G/A/5/tasks/1122.html
+        - list [ref=e364]:
+          - heading "8.G.B. Understand and apply the Pythagorean Theorem." [level=4] [ref=e365]
+          - list [ref=e366]:
+            - listitem [ref=e367]:
+              - link "Applying the Pythagorean Theorem in a mathematical context" [ref=e368] [cursor=pointer]:
+                - /url: content-standards/8/G/B/tasks/60.html
+            - listitem [ref=e369]:
+              - link "A rectangle in the coordinate plane" [ref=e370] [cursor=pointer]:
+                - /url: content-standards/8/G/B/tasks/1245.html
+            - listitem [ref=e371]:
+              - link "Bird and Dog Race" [ref=e372] [cursor=pointer]:
+                - /url: content-standards/8/G/B/tasks/1417.html
+            - listitem [ref=e373]:
+              - link "Is this a rectangle?" [ref=e374] [cursor=pointer]:
+                - /url: content-standards/8/G/B/tasks/1302.html
+            - listitem [ref=e375]:
+              - link "Sizing up Squares" [ref=e376] [cursor=pointer]:
+                - /url: content-standards/8/G/B/tasks/1960.html
+          - list [ref=e377]:
+            - heading "8.G.B.6. Explain a proof of the Pythagorean Theorem and its converse." [level=4] [ref=e378]
+            - list [ref=e379]:
+              - listitem [ref=e380]:
+                - link "Converse of the Pythagorean Theorem" [ref=e381] [cursor=pointer]:
+                  - /url: content-standards/8/G/B/6/tasks/724.html
+          - list [ref=e382]:
+            - heading "8.G.B.7. Apply the Pythagorean Theorem to determine unknown side lengths in right triangles in real-world and mathematical problems in two and three dimensions." [level=4] [ref=e383]
+            - list [ref=e384]:
+              - listitem [ref=e385]:
+                - link "Area of a Trapezoid" [ref=e386] [cursor=pointer]:
+                  - /url: content-standards/8/G/B/7/tasks/902.html
+              - listitem [ref=e387]:
+                - link "Areas of Geometric Shapes with the Same Perimeter" [ref=e388] [cursor=pointer]:
+                  - /url: content-standards/8/G/B/7/tasks/1130.html
+              - listitem [ref=e389]:
+                - link "Circle Sandwich" [ref=e390] [cursor=pointer]:
+                  - /url: content-standards/8/G/B/7/tasks/903.html
+              - listitem [ref=e391]:
+                - link "Glasses" [ref=e392] [cursor=pointer]:
+                  - /url: content-standards/8/G/B/7/tasks/112.html
+              - listitem [ref=e393]:
+                - link "Points from Directions" [ref=e394] [cursor=pointer]:
+                  - /url: content-standards/8/G/B/7/tasks/1002.html
+              - listitem [ref=e395]:
+                - link "Running on the Football Field" [ref=e396] [cursor=pointer]:
+                  - /url: content-standards/8/G/B/7/tasks/655.html
+              - listitem [ref=e397]:
+                - link "Spiderbox" [ref=e398] [cursor=pointer]:
+                  - /url: content-standards/8/G/B/7/tasks/1699.html
+              - listitem [ref=e399]:
+                - link "Two Triangles' Area" [ref=e400] [cursor=pointer]:
+                  - /url: content-standards/8/G/B/7/tasks/900.html
+          - list [ref=e401]:
+            - heading "8.G.B.8. Apply the Pythagorean Theorem to find the distance between two points in a coordinate system." [level=4] [ref=e402]
+            - list [ref=e403]:
+              - listitem [ref=e404]:
+                - link "Finding isosceles triangles" [ref=e405] [cursor=pointer]:
+                  - /url: content-standards/8/G/B/8/tasks/1556.html
+              - listitem [ref=e406]:
+                - link "Finding the distance between points" [ref=e407] [cursor=pointer]:
+                  - /url: content-standards/8/G/B/8/tasks/1919.html
+        - list [ref=e408]:
+          - heading "8.G.C. Solve real-world and mathematical problems involving volume of cylinders, cones, and spheres." [level=4] [ref=e409]
+          - list
+          - list [ref=e410]:
+            - heading "8.G.C.9. Know the formulas for the volumes of cones, cylinders, and spheres and use them to solve real-world and mathematical problems." [level=4] [ref=e411]
+            - list [ref=e412]:
+              - listitem [ref=e413]:
+                - link "Comparing Snow Cones" [ref=e414] [cursor=pointer]:
+                  - /url: content-standards/8/G/C/9/tasks/520.html
+              - listitem [ref=e415]:
+                - link "Flower Vases" [ref=e416] [cursor=pointer]:
+                  - /url: content-standards/8/G/C/9/tasks/517.html
+              - listitem [ref=e417]:
+                - link "Glasses" [ref=e418] [cursor=pointer]:
+                  - /url: content-standards/8/G/C/9/tasks/112.html
+              - listitem [ref=e419]:
+                - link "Shipping Rolled Oats" [ref=e420] [cursor=pointer]:
+                  - /url: content-standards/8/G/C/9/tasks/521.html
+      - list [ref=e421]:
+        - heading "8.SP. Grade 8 - Statistics and Probability" [level=4] [ref=e422]
+        - list
+        - list [ref=e423]:
+          - heading "8.SP.A. Investigate patterns of association in bivariate data." [level=4] [ref=e424]
+          - list
+          - list [ref=e425]:
+            - heading "8.SP.A.1. Construct and interpret scatter plots for bivariate measurement data to investigate patterns of association between two quantities. Describe patterns such as clustering, outliers, positive or negative association, linear association, and nonlinear association." [level=4] [ref=e426]
+            - list [ref=e427]:
+              - listitem [ref=e428]:
+                - link "Animal Brains" [ref=e429] [cursor=pointer]:
+                  - /url: content-standards/8/SP/A/1/tasks/1520.html
+              - listitem [ref=e430]:
+                - link "Birds' Eggs" [ref=e431] [cursor=pointer]:
+                  - /url: content-standards/8/SP/A/1/tasks/41.html
+              - listitem [ref=e432]:
+                - link "Hand span and height" [ref=e433] [cursor=pointer]:
+                  - /url: content-standards/8/SP/A/1/tasks/1097.html
+              - listitem [ref=e434]:
+                - link "Texting and Grades I" [ref=e435] [cursor=pointer]:
+                  - /url: content-standards/8/SP/A/1/tasks/975.html
+          - list [ref=e436]:
+            - heading "8.SP.A.2. Know that straight lines are widely used to model relationships between two quantitative variables. For scatter plots that suggest a linear association, informally fit a straight line, and informally assess the model fit by judging the closeness of the data points to the line." [level=4] [ref=e437]
+            - list [ref=e438]:
+              - listitem [ref=e439]:
+                - link "Animal Brains" [ref=e440] [cursor=pointer]:
+                  - /url: content-standards/8/SP/A/2/tasks/1520.html
+              - listitem [ref=e441]:
+                - link "Birds' Eggs" [ref=e442] [cursor=pointer]:
+                  - /url: content-standards/8/SP/A/2/tasks/41.html
+              - listitem [ref=e443]:
+                - link "Laptop Battery Charge" [ref=e444] [cursor=pointer]:
+                  - /url: content-standards/8/SP/A/2/tasks/1558.html
+          - list [ref=e445]:
+            - heading "8.SP.A.3. Use the equation of a linear model to solve problems in the context of bivariate measurement data, interpreting the slope and intercept. For example, in a linear model for a biology experiment, interpret a slope of 1.5 cm/hr as meaning that an additional hour of sunlight each day is associated with an additional 1.5 cm in mature plant height." [level=4] [ref=e446]
+            - list [ref=e447]:
+              - listitem [ref=e448]:
+                - link "US Airports, Assessment Variation" [ref=e449] [cursor=pointer]:
+                  - /url: content-standards/8/SP/A/3/tasks/1370.html
+          - list [ref=e450]:
+            - heading "8.SP.A.4. Understand that patterns of association can also be seen in bivariate categorical data by displaying frequencies and relative frequencies in a two-way table. Construct and interpret a two-way table summarizing data on two categorical variables collected from the same subjects. Use relative frequencies calculated for rows or columns to describe possible association between the two variables. For example, collect data from students in your class on whether or not they have a curfew on school nights and whether or not they have assigned chores at home. Is there evidence that those who have a curfew also tend to have chores?" [level=4] [ref=e451]
+            - list [ref=e452]:
+              - listitem [ref=e453]:
+                - link "Music and Sports" [ref=e454] [cursor=pointer]:
+                  - /url: content-standards/8/SP/A/4/tasks/1098.html
+              - listitem [ref=e455]:
+                - link "What's Your Favorite Subject?" [ref=e456] [cursor=pointer]:
+                  - /url: content-standards/8/SP/A/4/tasks/973.html
+  - contentinfo [ref=e457]:
+    - generic [ref=e460]:
+      - link:
+        - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+        - img [ref=e461] [cursor=pointer]
+      - paragraph [ref=e462]:
+        - text: Typeset May 4, 2016 at 18:58:52. Licensed by
+        - link "Illustrative Mathematics" [ref=e463] [cursor=pointer]:
+          - /url: https://www.illustrativemathematics.org
+        - text: under a
+        - link "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License." [ref=e464] [cursor=pointer]:
+          - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en_US

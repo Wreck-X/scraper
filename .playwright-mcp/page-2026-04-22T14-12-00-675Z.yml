@@ -1,0 +1,107 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - link "NYSED LOGO" [ref=e4] [cursor=pointer]:
+        - /url: http://www.nysed.gov/
+        - img "NYSED LOGO" [ref=e5]
+      - link "Skip To Content" [ref=e6] [cursor=pointer]:
+        - /url: "#content_column"
+    - generic [ref=e9]:
+      - textbox "Enter your Search." [ref=e10]
+      - button "Search Examinations" [ref=e11]
+    - heading "OSA" [level=1] [ref=e13]:
+      - link "OSA" [ref=e14] [cursor=pointer]:
+        - /url: http://www.nysed.gov/state-assessment
+    - heading "Office of State Assessment" [level=1] [ref=e16]
+  - generic [ref=e17]:
+    - list [ref=e19]:
+      - listitem [ref=e20]:
+        - link "English" [ref=e21] [cursor=pointer]:
+          - /url: https://www.nysedregents.org/regents_ela.html
+      - listitem [ref=e22]:
+        - link "Foreign Languages" [ref=e23] [cursor=pointer]:
+          - /url: https://www.nysedregents.org/regents_lang.html
+      - listitem [ref=e24]:
+        - link "Mathematics" [ref=e25] [cursor=pointer]:
+          - /url: https://www.nysedregents.org/regents_math.html
+      - listitem [ref=e26]:
+        - link "Science" [ref=e27] [cursor=pointer]:
+          - /url: https://www.nysedregents.org/regents_sci.html
+      - listitem [ref=e28]:
+        - link "Social Studies" [ref=e29] [cursor=pointer]:
+          - /url: https://www.nysedregents.org/regents_ss.html
+      - listitem [ref=e30]:
+        - link "Elementary and Intermediate" [ref=e31] [cursor=pointer]:
+          - /url: https://www.nysedregents.org/elementary-intermediate.html
+    - generic [ref=e33]:
+      - generic [ref=e34]:
+        - link "NYSED" [ref=e35] [cursor=pointer]:
+          - /url: http://www.nysed.gov/
+        - text: /
+        - link "P-12" [ref=e36] [cursor=pointer]:
+          - /url: http://www.nysed.gov/about/program-offices
+        - text: /
+        - link "OCAET" [ref=e37] [cursor=pointer]:
+          - /url: http://www.nysed.gov/curriculum-instruction
+        - text: /
+        - link "OSA" [ref=e38] [cursor=pointer]:
+          - /url: http://www.nysed.gov/state-assessment
+        - text: /
+        - link "Past Examinations" [ref=e39] [cursor=pointer]:
+          - /url: https://www.nysedregents.org/
+        - text: / Mathematics Regents Examinations
+        - separator [ref=e40]
+      - generic [ref=e41]:
+        - heading "Mathematics Regents Examinations" [level=2] [ref=e42]
+        - generic [ref=e43]:
+          - paragraph [ref=e44]:
+            - link "Algebra I" [ref=e45] [cursor=pointer]:
+              - /url: algebraone/
+          - paragraph [ref=e46]:
+            - link "Geometry" [ref=e47] [cursor=pointer]:
+              - /url: geometryre/
+          - paragraph [ref=e48]:
+            - link "Algebra II" [ref=e49] [cursor=pointer]:
+              - /url: algebratwo/
+        - heading "Archive" [level=3] [ref=e50]
+        - paragraph [ref=e51]:
+          - link "Integrated Algebra" [ref=e52] [cursor=pointer]:
+            - /url: IntegratedAlgebra/
+        - paragraph [ref=e53]:
+          - link "Geometry (2005 Standard)" [ref=e54] [cursor=pointer]:
+            - /url: Geometry/
+        - paragraph [ref=e55]:
+          - link "Algebra 2/Trigonometry" [ref=e56] [cursor=pointer]:
+            - /url: a2trig/home.html
+        - paragraph [ref=e57]:
+          - link "Mathematics A" [ref=e58] [cursor=pointer]:
+            - /url: MathematicsA/
+        - paragraph [ref=e59]:
+          - link "Mathematics B" [ref=e60] [cursor=pointer]:
+            - /url: MathematicsB/
+        - paragraph [ref=e61]:
+          - link "Sequential Mathematics I" [ref=e62] [cursor=pointer]:
+            - /url: SequentialMathematicsI/
+        - paragraph [ref=e63]:
+          - link "Sequential Mathematics II" [ref=e64] [cursor=pointer]:
+            - /url: SequentialMathematicsII/
+        - paragraph [ref=e65]:
+          - link "Sequential Mathematics III" [ref=e66] [cursor=pointer]:
+            - /url: SequentialMathematicsIII/
+      - generic [ref=e68]: "Last Updated: January 24, 2018"
+    - generic [ref=e69]:
+      - link "Contact" [ref=e70] [cursor=pointer]:
+        - /url: http://www.nysed.gov/state-assessment/contact-information
+      - heading "University of the State of New York - New York State Education Department" [level=3] [ref=e71]
+      - generic [ref=e72]:
+        - link "Contact NYSED" [ref=e73] [cursor=pointer]:
+          - /url: http://www.nysed.gov/contact-NYSED
+        - text: "|"
+        - link "Index A - Z" [ref=e74] [cursor=pointer]:
+          - /url: http://www.nysed.gov/about/index-a-z/
+        - text: "|"
+        - link "Accessibility" [ref=e75] [cursor=pointer]:
+          - /url: http://www.nysed.gov/terms-of-use#Accessibility
+        - text: "|"
+        - link "Terms of Use" [ref=e76] [cursor=pointer]:
+          - /url: http://www.nysed.gov/terms-of-use

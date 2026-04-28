@@ -1,0 +1,146 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: expand_more
+    - generic [ref=e5]:
+      - link "MIT OpenCourseWare" [ref=e8] [cursor=pointer]:
+        - /url: /
+        - img "MIT OpenCourseWare" [ref=e9]
+      - generic [ref=e10]:
+        - link "search" [ref=e11] [cursor=pointer]:
+          - /url: /search/
+          - generic [ref=e12]: search
+        - link "Give Now - Donate to MIT OpenCourseWare" [ref=e13] [cursor=pointer]:
+          - /url: https://giving.mit.edu/give/to/ocw/?utm_source=ocw&utm_medium=homepage_banner&utm_campaign=nextgen_home
+          - generic [ref=e14]: GIVE NOW
+        - link "about ocw" [ref=e15] [cursor=pointer]:
+          - /url: /about
+        - link "help & faqs" [ref=e16] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us
+        - link "contact us" [ref=e17] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us/requests/new
+    - generic [ref=e21]:
+      - text: 6.00SC | Spring 2011 | Undergraduate
+      - heading "Introduction to Computer Science and Programming" [level=1] [ref=e22]:
+        - link "Introduction to Computer Science and Programming" [ref=e23] [cursor=pointer]:
+          - /url: /courses/6-00sc-introduction-to-computer-science-and-programming-spring-2011/
+  - generic [ref=e25]:
+    - navigation "Course materials" [ref=e29]:
+      - list [ref=e30]:
+        - listitem [ref=e31]:
+          - link "Introductory Programming Courses" [ref=e34] [cursor=pointer]:
+            - /url: https://ocw.mit.edu/collections/introductory-programming/
+        - listitem [ref=e35]:
+          - link "Archived DSpace Course (opens in a new tab)" [ref=e38] [cursor=pointer]:
+            - /url: https://dspace.mit.edu/handle/1721.1/150601
+            - text: Archived DSpace Course
+    - generic [ref=e41]:
+      - generic [ref=e43]:
+        - heading "Course Description" [level=4] [ref=e44]
+        - generic [ref=e45]:
+          - text: 6.00SC Intro to CS and Programming has been retired from OCW. You can access the archived course on
+          - link "DSpace – MIT’s digital repository (opens in a new tab)" [ref=e46] [cursor=pointer]:
+            - /url: https://dspace.mit.edu/handle/1721.1/150601
+            - text: DSpace – MIT’s digital repository
+          - text: . Please see the list of
+          - link "introductory programming courses" [ref=e47] [cursor=pointer]:
+            - /url: https://ocw.mit.edu/collections/introductory-programming/
+          - text: and other programming courses from recent years.
+          - button "Show more" [ref=e48] [cursor=pointer]
+      - generic [ref=e50]:
+        - heading "Course Info" [level=2] [ref=e52]
+        - generic [ref=e54]:
+          - generic [ref=e55]:
+            - generic [ref=e56]:
+              - heading "Instructor" [level=5] [ref=e57]
+              - list [ref=e59]:
+                - listitem [ref=e60]:
+                  - link "Prof. John Guttag" [ref=e61] [cursor=pointer]:
+                    - /url: /search/?q=Prof.+John+Guttag
+            - generic [ref=e62]:
+              - heading "Departments" [level=5] [ref=e63]
+              - list [ref=e65]:
+                - listitem [ref=e66]:
+                  - link "Electrical Engineering and Computer Science" [ref=e67] [cursor=pointer]:
+                    - /url: /search/?d=Electrical+Engineering+and+Computer+Science
+          - generic [ref=e70]:
+            - heading "Topics" [level=5] [ref=e71]
+            - list [ref=e72]:
+              - listitem [ref=e73]:
+                - generic [ref=e74]:
+                  - button "Engineering subtopics" [expanded] [ref=e75] [cursor=pointer]:
+                    - generic [ref=e76]: expand_more
+                  - link "Engineering" [ref=e78] [cursor=pointer]:
+                    - /url: /search/?t=Engineering
+                - list "Subtopics" [ref=e79]:
+                  - listitem [ref=e80]:
+                    - link "Computer Science" [ref=e83] [cursor=pointer]:
+                      - /url: /search/?t=Computer+Science
+                    - list "Specialties"
+    - generic [ref=e88]:
+      - img "Photograph of a Roomba vacuum robot, virus model, MIT campus map, and Boggle game board." [ref=e90]
+      - generic [ref=e92]:
+        - text: Many of the problem sets focus on specific topics, such as virus population dynamics, word games, optimizing routes, or simulating the movement of a
+        - link "Roomba (opens in a new tab)" [ref=e93] [cursor=pointer]:
+          - /url: http://en.wikipedia.org/wiki/Roomba
+          - text: Roomba
+        - text: . (Roomba photograph courtesy of
+        - link "Stephanie Booth (opens in a new tab)" [ref=e94] [cursor=pointer]:
+          - /url: http://www.flickr.com/photos/bunny/802123646/
+          - text: Stephanie Booth
+        - text: on Flickr; virus image courtesy of the CDC; Boggle photograph courtesy of
+        - link "Angelina (opens in a new tab)" [ref=e95] [cursor=pointer]:
+          - /url: http://www.flickr.com/photos/angelinawb/258801158/
+          - text: Angelina
+        - text: on Flickr; MIT campus map image courtesy of
+        - link "RahulG (opens in a new tab)" [ref=e96] [cursor=pointer]:
+          - /url: http://www.flickr.com/photos/rahulg/701257372/
+          - text: RahulG
+        - text: on Flickr.)
+  - generic [ref=e98]:
+    - generic [ref=e100]:
+      - generic [ref=e102]:
+        - link "MIT Open Learning" [ref=e103] [cursor=pointer]:
+          - /url: https://openlearning.mit.edu/
+          - img "MIT Open Learning" [ref=e104]
+        - generic [ref=e105]:
+          - generic [ref=e106]: Over 2,500 courses & materials
+          - generic [ref=e107]:
+            - text: Freely sharing knowledge with learners and educators around the world.
+            - link "Learn more" [ref=e108] [cursor=pointer]:
+              - /url: /about
+      - generic [ref=e110]:
+        - link "facebook" [ref=e112] [cursor=pointer]:
+          - /url: https://www.facebook.com/MITOCW
+          - img "facebook" [ref=e113]
+        - link "instagram" [ref=e115] [cursor=pointer]:
+          - /url: https://www.instagram.com/mitocw
+          - img "instagram" [ref=e116]
+        - link "x (formerly twitter)" [ref=e118] [cursor=pointer]:
+          - /url: https://twitter.com/MITOCW
+          - img "x (formerly twitter)" [ref=e119]
+        - link "youtube" [ref=e121] [cursor=pointer]:
+          - /url: https://www.youtube.com/mitocw
+          - img "youtube" [ref=e122]
+        - link "linkedin" [ref=e124] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/mit-opencourseware/
+          - img "linkedin" [ref=e125]
+        - link "bluesky" [ref=e127] [cursor=pointer]:
+          - /url: https://bsky.app/profile/mitocw.bsky.social
+          - img "bluesky" [ref=e128]
+        - link "mastodon" [ref=e130] [cursor=pointer]:
+          - /url: https://mastodon.social/@mitocw
+          - img "mastodon" [ref=e131]
+    - generic [ref=e133]:
+      - generic [ref=e135]:
+        - generic [ref=e136]: © 2001–2026 Massachusetts Institute of Technology
+        - link "Accessibility" [ref=e138] [cursor=pointer]:
+          - /url: https://accessibility.mit.edu
+        - link "Creative Commons License" [ref=e140] [cursor=pointer]:
+          - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+        - link "Terms and Conditions" [ref=e142] [cursor=pointer]:
+          - /url: /pages/privacy-and-terms-of-use/
+      - generic [ref=e145]:
+        - text: "Proud member of:"
+        - link "Open Education Global" [ref=e146] [cursor=pointer]:
+          - /url: https://www.oeglobal.org/
+          - img "Open Education Global" [ref=e147]

@@ -1,0 +1,250 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: expand_more
+    - generic [ref=e5]:
+      - link "MIT OpenCourseWare" [ref=e8] [cursor=pointer]:
+        - /url: /
+        - img "MIT OpenCourseWare" [ref=e9]
+      - generic [ref=e10]:
+        - link "search" [ref=e11] [cursor=pointer]:
+          - /url: /search/
+          - generic [ref=e12]: search
+        - link "Give Now - Donate to MIT OpenCourseWare" [ref=e13] [cursor=pointer]:
+          - /url: https://giving.mit.edu/give/to/ocw/?utm_source=ocw&utm_medium=homepage_banner&utm_campaign=nextgen_home
+          - generic [ref=e14]: GIVE NOW
+        - link "about ocw" [ref=e15] [cursor=pointer]:
+          - /url: /about
+        - link "help & faqs" [ref=e16] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us
+        - link "contact us" [ref=e17] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us/requests/new
+  - generic [ref=e21]:
+    - text: 18.01 | Fall 2006 | Undergraduate
+    - heading "Single Variable Calculus" [level=1] [ref=e22]:
+      - link "Single Variable Calculus" [ref=e23] [cursor=pointer]:
+        - /url: /courses/18-01-single-variable-calculus-fall-2006/
+  - generic [ref=e25]:
+    - navigation "Course materials" [ref=e29]:
+      - list [ref=e30]:
+        - listitem [ref=e31]:
+          - link "Syllabus" [ref=e34] [cursor=pointer]:
+            - /url: /courses/18-01-single-variable-calculus-fall-2006/pages/syllabus/
+        - listitem [ref=e35]:
+          - link "Calendar" [ref=e38] [cursor=pointer]:
+            - /url: /courses/18-01-single-variable-calculus-fall-2006/pages/calendar/
+        - listitem [ref=e39]:
+          - link "Readings" [ref=e42] [cursor=pointer]:
+            - /url: /courses/18-01-single-variable-calculus-fall-2006/pages/readings/
+        - listitem [ref=e43]:
+          - link "Lecture Notes" [ref=e46] [cursor=pointer]:
+            - /url: /courses/18-01-single-variable-calculus-fall-2006/pages/lecture-notes/
+        - listitem [ref=e47]:
+          - link "Video Lectures" [ref=e50] [cursor=pointer]:
+            - /url: /courses/18-01-single-variable-calculus-fall-2006/video_galleries/video-lectures/
+        - listitem [ref=e51]:
+          - link "Assignments" [ref=e54] [cursor=pointer]:
+            - /url: /courses/18-01-single-variable-calculus-fall-2006/pages/assignments/
+        - listitem [ref=e55]:
+          - link "Exams" [ref=e58] [cursor=pointer]:
+            - /url: /courses/18-01-single-variable-calculus-fall-2006/pages/exams/
+        - listitem [ref=e59]:
+          - link "Related Resources" [ref=e62] [cursor=pointer]:
+            - /url: /courses/18-01-single-variable-calculus-fall-2006/pages/related-resources/
+    - generic [ref=e66]:
+      - generic [ref=e69]:
+        - banner [ref=e70]:
+          - heading "Assignments" [level=2] [ref=e73]
+        - article [ref=e74]:
+          - main [ref=e75]:
+            - heading "Format" [level=3] [ref=e76]
+            - paragraph [ref=e77]:
+              - text: Students will need both the course textbook ( Simmons, George F.
+              - emphasis [ref=e78]: Calculus with Analytic Geometry
+              - text: ". 2nd ed. New York, NY: McGraw-Hill, October 1, 1996, ISBN: 9780070576421) and the"
+              - link "course reader" [ref=e79] [cursor=pointer]:
+                - /url: /courses/18-01-single-variable-calculus-fall-2006/pages/readings/course-reader/
+              - text: (18.01/18.01A Supplementary Notes, Exercises and Solutions; Jerison, D., and A. Mattuck.
+              - emphasis [ref=e80]: Calculus 1)
+              - text: to complete the assigned problem sets. The course reader is where to find the exercises labeled 1A, 1B, etc.
+            - paragraph [ref=e81]: Problem sets have two parts, I and II
+            - paragraph [ref=e82]: Part I consists of exercises given in the course reader and solved in section S of the course reader. It will be graded quickly, checking that all is there and the solutions not copied.
+            - paragraph [ref=e83]: Part II consists of problems for which solutions are not given; it is worth more points. Some of these problems are longer multi-part exercises posed here because they do not fit conveniently into an exam or short-answer format. See the guidelines below for what collaboration is acceptable, and follow them.
+            - paragraph [ref=e84]: To encourage you to keep up with the lectures, both Part I and Part II tell you for each problem on which class session day you will have the needed background for it.
+            - heading "Homework Rules" [level=3] [ref=e85]
+            - paragraph [ref=e86]: Collaboration on problem sets is encouraged, but
+            - list [ref=e87]:
+              - listitem [ref=e88]: Attempt each part of each problem yourself. Read each portion of the problem before asking for help. If you don’t understand what is being asked, ask for help interpreting the problem and then make an honest attempt to solve it.
+              - listitem [ref=e89]: Write up each problem independently. On both Part A and B exercises you are expected to write the answer in your own words.
+              - listitem [ref=e90]: Write on your problem set whom you consulted and the sources you used. If you fail to do so, you may be charged with plagiarism and subject to serious penalties.
+              - listitem [ref=e91]: It is illegal to consult materials from previous semesters.
+            - heading "Key to Notation" [level=3] [ref=e92]
+            - paragraph [ref=e93]: 2.1 = Section 2.1 of the Simmons book
+            - paragraph [ref=e94]:
+              - text: Notes G = section G of the
+              - link "Notes (Course Reader)" [ref=e95] [cursor=pointer]:
+                - /url: /courses/18-01-single-variable-calculus-fall-2006/pages/readings/course-reader/
+            - paragraph [ref=e96]:
+              - text: 1A-3 = Exercise 1A-3 in Section E (Exercises) of the
+              - link "Notes" [ref=e97] [cursor=pointer]:
+                - /url: /courses/18-01-single-variable-calculus-fall-2006/pages/readings/course-reader/
+              - text: (solved in section S)
+            - paragraph [ref=e98]: 2.4/13; 81/4 = in Simmons, respectively, section 2.4 Problem 13; page 81 Problem 4
+            - heading "Homeworks" [level=3] [ref=e99]
+            - paragraph [ref=e100]:
+              - text: Problem Set 1 (
+              - link "PDF" [ref=e101] [cursor=pointer]:
+                - /url: /courses/18-01-single-variable-calculus-fall-2006/resources/ps1/
+              - text: )
+            - paragraph [ref=e102]:
+              - text: Problem Set 2 (
+              - link "PDF 1" [ref=e103] [cursor=pointer]:
+                - /url: /courses/18-01-single-variable-calculus-fall-2006/resources/ps2a/
+              - text: ) (
+              - link "PDF 2" [ref=e104] [cursor=pointer]:
+                - /url: /courses/18-01-single-variable-calculus-fall-2006/resources/ps2b/
+              - text: )
+            - paragraph [ref=e105]:
+              - text: Problem Set 3 (
+              - link "PDF" [ref=e106] [cursor=pointer]:
+                - /url: /courses/18-01-single-variable-calculus-fall-2006/resources/ps3/
+              - text: )
+            - paragraph [ref=e107]:
+              - text: Problem Set 4 (
+              - link "PDF" [ref=e108] [cursor=pointer]:
+                - /url: /courses/18-01-single-variable-calculus-fall-2006/resources/ps4/
+              - text: )
+            - paragraph [ref=e109]:
+              - text: Problem Set 5 (
+              - link "PDF" [ref=e110] [cursor=pointer]:
+                - /url: /courses/18-01-single-variable-calculus-fall-2006/resources/ps5/
+              - text: )
+            - paragraph [ref=e111]:
+              - text: Problem Set 6 (
+              - link "PDF" [ref=e112] [cursor=pointer]:
+                - /url: /courses/18-01-single-variable-calculus-fall-2006/resources/ps6/
+              - text: )
+            - paragraph [ref=e113]:
+              - text: Problem Set 7 (
+              - link "PDF" [ref=e114] [cursor=pointer]:
+                - /url: /courses/18-01-single-variable-calculus-fall-2006/resources/ps7/
+              - text: )
+            - paragraph [ref=e115]:
+              - text: Problem Set 8 (
+              - link "PDF 1" [ref=e116] [cursor=pointer]:
+                - /url: /courses/18-01-single-variable-calculus-fall-2006/resources/ps8a/
+              - text: ) (
+              - link "PDF 2" [ref=e117] [cursor=pointer]:
+                - /url: /courses/18-01-single-variable-calculus-fall-2006/resources/ps8b/
+              - text: )
+      - button "Course Info" [expanded] [ref=e118] [cursor=pointer]
+      - generic [ref=e119]:
+        - generic [ref=e120]:
+          - heading "Course Info" [level=2] [ref=e122]
+          - generic [ref=e125]:
+            - generic [ref=e126]:
+              - heading "Instructor" [level=5] [ref=e127]
+              - list [ref=e129]:
+                - listitem [ref=e130]:
+                  - link "Prof. David Jerison" [ref=e131] [cursor=pointer]:
+                    - /url: /search/?q=Prof.+David+Jerison
+            - generic [ref=e132]:
+              - heading "Departments" [level=5] [ref=e133]
+              - list [ref=e135]:
+                - listitem [ref=e136]:
+                  - link "Mathematics" [ref=e137] [cursor=pointer]:
+                    - /url: /search/?d=Mathematics
+            - generic [ref=e138]:
+              - heading "As Taught In" [level=5] [ref=e139]
+              - generic [ref=e140]: Fall 2006
+            - generic [ref=e141]:
+              - heading "Level" [level=5] [ref=e142]
+              - link "Undergraduate" [ref=e144] [cursor=pointer]:
+                - /url: /search/?l=Undergraduate
+        - generic [ref=e145]:
+          - generic [ref=e146]:
+            - heading "Topics" [level=5] [ref=e147]
+            - list [ref=e148]:
+              - listitem [ref=e149]:
+                - generic [ref=e150]:
+                  - button "Mathematics subtopics" [expanded] [ref=e151] [cursor=pointer]:
+                    - generic [ref=e152]: expand_more
+                  - link "Mathematics" [ref=e154] [cursor=pointer]:
+                    - /url: /search/?t=Mathematics
+                - list "Subtopics" [ref=e155]:
+                  - listitem [ref=e156]:
+                    - link "Calculus" [ref=e159] [cursor=pointer]:
+                      - /url: /search/?t=Calculus
+                    - list "Specialties"
+                  - listitem [ref=e160]:
+                    - link "Differential Equations" [ref=e163] [cursor=pointer]:
+                      - /url: /search/?t=Differential+Equations
+                    - list "Specialties"
+          - generic [ref=e164]:
+            - heading "Learning Resource Types" [level=5] [ref=e165]
+            - generic [ref=e167]:
+              - generic [ref=e170]:
+                - generic [ref=e171]: grading
+                - generic [ref=e172]: Exam Solutions
+              - generic [ref=e175]:
+                - generic [ref=e176]: grading
+                - generic [ref=e177]: Exams
+              - generic [ref=e180]:
+                - generic [ref=e181]: notes
+                - generic [ref=e182]: Lecture Notes
+              - generic [ref=e185]:
+                - generic [ref=e186]: theaters
+                - generic [ref=e187]: Lecture Videos
+              - generic [ref=e190]:
+                - generic [ref=e191]: assignment
+                - generic [ref=e192]: Problem Sets
+          - separator [ref=e193]
+          - button "Download Course" [ref=e195] [cursor=pointer]:
+            - generic [ref=e196]: Download Course
+  - generic [ref=e198]:
+    - generic [ref=e200]:
+      - generic [ref=e202]:
+        - link "MIT Open Learning" [ref=e203] [cursor=pointer]:
+          - /url: https://openlearning.mit.edu/
+          - img "MIT Open Learning" [ref=e204]
+        - generic [ref=e205]:
+          - generic [ref=e206]: Over 2,500 courses & materials
+          - generic [ref=e207]:
+            - text: Freely sharing knowledge with learners and educators around the world.
+            - link "Learn more" [ref=e208] [cursor=pointer]:
+              - /url: /about
+      - generic [ref=e210]:
+        - link "facebook" [ref=e212] [cursor=pointer]:
+          - /url: https://www.facebook.com/MITOCW
+          - img "facebook" [ref=e213]
+        - link "instagram" [ref=e215] [cursor=pointer]:
+          - /url: https://www.instagram.com/mitocw
+          - img "instagram" [ref=e216]
+        - link "x (formerly twitter)" [ref=e218] [cursor=pointer]:
+          - /url: https://twitter.com/MITOCW
+          - img "x (formerly twitter)" [ref=e219]
+        - link "youtube" [ref=e221] [cursor=pointer]:
+          - /url: https://www.youtube.com/mitocw
+          - img "youtube" [ref=e222]
+        - link "linkedin" [ref=e224] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/mit-opencourseware/
+          - img "linkedin" [ref=e225]
+        - link "bluesky" [ref=e227] [cursor=pointer]:
+          - /url: https://bsky.app/profile/mitocw.bsky.social
+          - img "bluesky" [ref=e228]
+        - link "mastodon" [ref=e230] [cursor=pointer]:
+          - /url: https://mastodon.social/@mitocw
+          - img "mastodon" [ref=e231]
+    - generic [ref=e233]:
+      - generic [ref=e235]:
+        - generic [ref=e236]: © 2001–2026 Massachusetts Institute of Technology
+        - link "Accessibility" [ref=e238] [cursor=pointer]:
+          - /url: https://accessibility.mit.edu
+        - link "Creative Commons License" [ref=e240] [cursor=pointer]:
+          - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+        - link "Terms and Conditions" [ref=e242] [cursor=pointer]:
+          - /url: /pages/privacy-and-terms-of-use/
+      - generic [ref=e245]:
+        - text: "Proud member of:"
+        - link "Open Education Global" [ref=e246] [cursor=pointer]:
+          - /url: https://www.oeglobal.org/
+          - img "Open Education Global" [ref=e247]

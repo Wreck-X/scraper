@@ -1,0 +1,201 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - 'heading "Investigation: Why Are Cells So Small?" [level=1] [ref=e4]'
+      - paragraph [ref=e5]:
+        - img "cubes" [ref=e6]
+      - paragraph [ref=e7]:
+        - link "download pdf" [ref=e8] [cursor=pointer]:
+          - /url: https://drive.google.com/drive/u/0/folders/0Bx72aSXCBO09fnVYOUNTZVk2dUxHMko4Y2FockotUzRJYXFwNWlocVFWTm03aU9zTjlUbHM
+          - img "download pdf" [ref=e9]
+        - link "google doc" [ref=e10] [cursor=pointer]:
+          - /url: https://docs.google.com/document/d/15w4FrvkCTVDQ2KxI0Qh-YWOq00rht5Rf_RgI-XQ_ueI/edit?usp=sharing
+          - img "google doc" [ref=e11]
+      - paragraph [ref=e12]:
+        - emphasis [ref=e13]:
+          - strong [ref=e14]: "Essential Question: How does the size and shape of a cell influence the speed at which materials can move into and out of the the cell?"
+      - paragraph [ref=e15]: "Process: Create cell models using agar molds to compare rates of diffusion."
+      - paragraph [ref=e16]: "Materials:"
+      - blockquote [ref=e17]:
+        - paragraph [ref=e18]:
+          - link "Agar Mold" [ref=e19] [cursor=pointer]:
+            - /url: https://amzn.to/3RMD4Eh
+          - text: with
+          - link "Bromothymol Blue" [ref=e20] [cursor=pointer]:
+            - /url: https://amzn.to/3tFgSUL
+          - text: (made in advance)
+          - text: Tweezers, Scalpel (or plastic knife)
+          - text: Ruler, Beaker with white vinegar
+      - heading "Procedure" [level=2] [ref=e21]
+      - generic:
+        - insertion:
+          - generic:
+            - iframe
+      - paragraph [ref=e22]:
+        - text: 1. You will receive a small tray filled with an agar mold.
+        - emphasis [ref=e23]: "*See below for directions*"
+        - text: Avoid handling the agar with your bare hands and use a scalpel and tweezers to cut three agar cubes with the following approximate dimensions. Save your agar, you will need it later!
+      - blockquote [ref=e24]:
+        - paragraph [ref=e25]:
+          - text: 1 cm x 1 cm x 1 cm (small)
+          - text: 2 cm x 2 cm x 2 cm (medium)
+          - text: 1 cm x 1 cm x 6 cm (large)
+      - paragraph [ref=e26]: 2. Measure your cubes (the actual dimensions may not be perfect, depending on how you cut it) and determine the surface area, the volume, and the SA:V ratio. Record on data table.
+      - paragraph [ref=e27]: 3. Drop each block into a separate beaker (or container) of vinegar. The agar has been infused with a chemical called bromothymol blue, the blue will turn to a yellow in the presence of acid. You will be able to observe this change with your cubes. Record the time it takes for the blue to completely disappear.
+      - table [ref=e28]:
+        - rowgroup [ref=e29]:
+          - row "Actual Dimensions Surface Area Volume SA / V Time (Blue to Orange)" [ref=e30]:
+            - cell [ref=e31]
+            - cell "Actual Dimensions" [ref=e32]
+            - cell "Surface Area" [ref=e33]
+            - cell "Volume" [ref=e34]
+            - cell "SA / V" [ref=e35]
+            - cell "Time (Blue to Orange)" [ref=e36]
+          - row "Small Cube" [ref=e37]:
+            - cell "Small Cube" [ref=e38]
+            - cell [ref=e39]
+            - cell [ref=e40]
+            - cell [ref=e41]
+            - cell [ref=e42]
+            - cell [ref=e43]
+          - row "Medium Cube" [ref=e44]:
+            - cell "Medium Cube" [ref=e45]
+            - cell [ref=e46]
+            - cell [ref=e47]
+            - cell [ref=e48]
+            - cell [ref=e49]
+            - cell [ref=e50]
+          - row "Large Cube" [ref=e51]:
+            - cell "Large Cube" [ref=e52]
+            - cell [ref=e53]
+            - cell [ref=e54]
+            - cell [ref=e55]
+            - cell [ref=e56]
+            - cell [ref=e57]
+      - 'heading "Part 2: How Does Shape Influence Rates of Diffusion?" [level=2] [ref=e58]'
+      - paragraph [ref=e59]:
+        - text: With what remains of your agar,
+        - strong [ref=e60]: design a cell that maximizes volume and mass, but minimizes diffusion time
+        - text: .
+      - generic:
+        - insertion:
+          - generic:
+            - iframe
+      - paragraph [ref=e61]: Your "cell" will compete with other cells in the class to see which one has the fastest diffusion time.
+      - paragraph [ref=e62]:
+        - strong [ref=e63]: "Rules:"
+      - list [ref=e64]:
+        - listitem [ref=e65]: No donut-like holes through the agar cell - cell membranes cannot sustain this shape
+        - listitem [ref=e66]: No poking or agitating the beaker when the cell is submerged
+        - listitem [ref=e67]: Instructor determines when 100% diffusion has occurred
+        - listitem [ref=e68]: Agar cell will be massed at the end of the race
+        - listitem [ref=e69]: Winner = highest ratio of mass divided by time
+      - paragraph [ref=e70]: Sketch your design below.
+      - paragraph [ref=e71]
+      - separator [ref=e72]
+      - heading "Analysis" [level=2] [ref=e73]
+      - paragraph [ref=e74]: 1. Which of the initial cubes had the fastest diffusion time? Which had the slowest?
+      - paragraph [ref=e75]: 2. Which of the three variables you tested seemed to have the biggest impact on the rate of diffusion? Explain how you know this.
+      - paragraph [ref=e76]: 3. How does the agar cube model the cell and the cell membrane?
+      - paragraph [ref=e77]: 4. What designs (Part 2) seemed to have the fastest diffusion rate?
+      - paragraph [ref=e78]: 5. How do these experiments model the cell and the cell membrane?
+      - paragraph [ref=e79]
+      - separator [ref=e80]
+      - paragraph [ref=e81]:
+        - strong [ref=e82]: "Agar Recipe:"
+      - generic:
+        - insertion:
+          - generic:
+            - iframe
+      - paragraph [ref=e83]: 15 g of agar in 1 liter water (or follow directions on packaging). You do want the agar to be thick so that it can be handled, so reduce water amounts. Agar is boiled in DI water and then allowed to cool. Knox gelatin can also be subsituted, but you may need to play around with the measurements.
+      - paragraph [ref=e86]: While it is cooling, add .1 g of bromothymol blue (or about 10 ml aqueous solution, you just need to ensure that the agar turns a dark blue.) If the mixture is green/yellow, then add NaOH until it turns blue.
+      - paragraph [ref=e87]: Pour agar into trays for students. You can be creative with the trays (ziploc tupperware containers should work, or even metal dissecting trays.) The molds must be at least 2 cm deep. Molds can be covered and refrigerated.
+      - paragraph [ref=e88]: These are the molds I created using specimen containers and the lids from a box of micropipettes. You can be creative!
+      - paragraph [ref=e89]
+      - paragraph [ref=e90]: Alternatively, you can add phenolphthalein to the agar and then submerge cubes in sodium hydroxide. <-- this tends to be more expensive than white vinegar, and NaOH is dangerous to handle.
+      - paragraph [ref=e91]: Image below shows saturation of agar by vinegar. The yellow area started as blue. A ruler placed under the flask can be used as another way to measure the rate of diffusion.
+      - paragraph [ref=e92]:
+        - img "color change" [ref=e93]
+      - paragraph [ref=e94]:
+        - link "download pdf" [ref=e95] [cursor=pointer]:
+          - /url: https://drive.google.com/drive/u/0/folders/0Bx72aSXCBO09fnVYOUNTZVk2dUxHMko4Y2FockotUzRJYXFwNWlocVFWTm03aU9zTjlUbHM
+          - img "download pdf" [ref=e96]
+        - link "google doc" [ref=e97] [cursor=pointer]:
+          - /url: https://docs.google.com/document/d/15w4FrvkCTVDQ2KxI0Qh-YWOq00rht5Rf_RgI-XQ_ueI/edit?usp=sharing
+          - img "google doc" [ref=e98]
+      - heading "Other Activities on Cell Transport" [level=2] [ref=e99]
+      - insertion [ref=e101]
+      - paragraph [ref=e103]:
+        - link "Observe Diffusion in a Bag" [ref=e104] [cursor=pointer]:
+          - /url: https://www.biologycorner.com/worksheets/diffusionlab.html
+        - text: – model diffusion using a plastic baggie, iodine and a beaker. This
+        - link "article" [ref=e105] [cursor=pointer]:
+          - /url: https://www.biologycorner.com/2009/09/16/diffusion-lab/
+        - text: explains what happens.
+      - paragraph [ref=e106]:
+        - link "Transport Across the Cell Membrane" [ref=e107] [cursor=pointer]:
+          - /url: https://www.biologycorner.com/worksheets/cell_membrane_transport.html
+        - text: – simple diagram shows how molecules enter the cell through diffusion, facilitated diffusion, and osmosis
+      - paragraph [ref=e108]:
+        - link "Cell Membrane Images" [ref=e109] [cursor=pointer]:
+          - /url: https://www.biologycorner.com/worksheets/cell_membrane_images.html
+        - text: – work in groups to create captions and titles for images depicting the cell membrane and transport across it.
+      - paragraph [ref=e110]:
+        - 'link "Case Study: Cystic Fibrosis" [ref=e111] [cursor=pointer]':
+          - /url: https://www.biologycorner.com/worksheets/case_study_cystic_fibrosis.html
+        - text: – for AP Biology, examines the role of cell membrane proteins in clearing mucus from the lungs.
+        - link "AP Biology materials" [ref=e112] [cursor=pointer]:
+          - img [ref=e114]
+          - text: AP Biology materials
+      - paragraph [ref=e116]:
+        - link "Observing Osmosis" [ref=e117] [cursor=pointer]:
+          - /url: https://www.biologycorner.com/worksheets/observing_osmosis.html
+        - text: – use an egg, vinegar, corn syrup, will take a few days
+        - link "Salt and Elodea" [ref=e118] [cursor=pointer]:
+          - /url: https://www.biologycorner.com/worksheets/plants_and_salt.html
+        - text: – quick lab to observe the effects of salt water on elodea cells
+    - generic [ref=e119]:
+      - iframe [ref=e123]:
+        
+      - paragraph
+      - insertion [ref=e124]:
+        - iframe [ref=e126]:
+          
+  - contentinfo [ref=e130]:
+    - paragraph [ref=e131]:
+      - text: ©
+      - link "Biologycorner.com" [ref=e132] [cursor=pointer]:
+        - /url: https://www.biologycorner.com/
+    - paragraph [ref=e133]:
+      - link "Creative Commons License" [ref=e134] [cursor=pointer]:
+        - /url: http://creativecommons.org/licenses/by-nc-sa/4.0/
+        - img "Creative Commons License" [ref=e135]
+      - text: This work is licensed under a
+      - link "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License" [ref=e136] [cursor=pointer]:
+        - /url: http://creativecommons.org/licenses/by-nc-sa/4.0/
+      - text: .
+    - insertion:
+      - generic:
+        - iframe
+  - generic [ref=e137]:
+    - generic [ref=e138]:
+      - generic [ref=e139]: "21"
+      - generic [ref=e140]: Shares
+    - generic [ref=e141] [cursor=pointer]:
+      - img "whatsapp sharing button" [ref=e142]
+      - generic [ref=e143]: Share
+    - generic [ref=e144] [cursor=pointer]:
+      - img "facebook sharing button" [ref=e145]
+      - generic [ref=e146]: Share
+    - generic [ref=e147] [cursor=pointer]:
+      - img "twitter sharing button" [ref=e148]
+      - generic [ref=e149]: Post
+    - generic [ref=e150] [cursor=pointer]:
+      - img "odnoklassniki sharing button" [ref=e151]
+      - generic [ref=e152]: Share
+    - generic [ref=e153] [cursor=pointer]:
+      - img "messenger sharing button" [ref=e154]
+      - generic [ref=e155]: Share
+    - img "arrow_left sharing button" [ref=e158] [cursor=pointer]
+  - iframe [ref=e159]:
+    - img [ref=f265e2]

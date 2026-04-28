@@ -1,0 +1,553 @@
+- table [ref=e2]:
+  - rowgroup [ref=e3]:
+    - row [ref=e4]:
+      - cell [ref=e5]:
+        - table [ref=e6]:
+          - rowgroup [ref=e7]:
+            - row [ref=e8]:
+              - cell [ref=e9]
+            - row [ref=e12]:
+              - cell [ref=e13]:
+                - img [ref=e14]
+        - generic [ref=e16]: Wednesday April 22. 2026
+        - table [ref=e17]:
+          - rowgroup [ref=e18]:
+            - row "Image" [ref=e19]:
+              - cell "Image" [ref=e20]:
+                - img "Image" [ref=e21]
+            - row "image" [ref=e22]:
+              - cell "image" [ref=e23]:
+                - img "image" [ref=e24]
+        - table [ref=e25]:
+          - rowgroup [ref=e26]:
+            - row "Home Chemistry Introduction to Chemistry Matter and Energy Atomic Structure Periodicity Nomenclature & Bonding Math of Chemical Formula Chemical Equations Stoichiometry Gas Laws Solutions Acids and Bases AP Materials AP Chemistry AP Materials ChemMatters Organic Chemistry Nuclear Chemistry AP Physics Physics Administrivia Useful Links Videotapes Copyright Warnings Textbooks Contributors Testimonials Privacy Policy NCHS Science Homework Calendar Topics Review AP Physics Physics AP Physics Staff Photograph Learning Goals Site Map Glossary MSDS (external link) Help & Support Site Map F.A.Q. Materials in Spanish Contact Us" [ref=e27]:
+              - cell "Home Chemistry Introduction to Chemistry Matter and Energy Atomic Structure Periodicity Nomenclature & Bonding Math of Chemical Formula Chemical Equations Stoichiometry Gas Laws Solutions Acids and Bases AP Materials AP Chemistry AP Materials ChemMatters Organic Chemistry Nuclear Chemistry AP Physics Physics Administrivia Useful Links Videotapes Copyright Warnings Textbooks Contributors Testimonials Privacy Policy NCHS Science Homework Calendar Topics Review AP Physics Physics AP Physics Staff Photograph Learning Goals Site Map Glossary MSDS (external link) Help & Support Site Map F.A.Q. Materials in Spanish Contact Us" [ref=e28]:
+                - table [ref=e29]:
+                  - rowgroup [ref=e30]:
+                    - row "Home Chemistry Introduction to Chemistry Matter and Energy Atomic Structure Periodicity Nomenclature & Bonding Math of Chemical Formula Chemical Equations Stoichiometry Gas Laws Solutions Acids and Bases AP Materials AP Chemistry AP Materials ChemMatters Organic Chemistry Nuclear Chemistry AP Physics Physics Administrivia Useful Links Videotapes Copyright Warnings Textbooks Contributors Testimonials Privacy Policy NCHS Science Homework Calendar Topics Review AP Physics Physics AP Physics Staff Photograph Learning Goals Site Map Glossary MSDS (external link) Help & Support Site Map F.A.Q. Materials in Spanish Contact Us" [ref=e31]:
+                      - cell "Home Chemistry Introduction to Chemistry Matter and Energy Atomic Structure Periodicity Nomenclature & Bonding Math of Chemical Formula Chemical Equations Stoichiometry Gas Laws Solutions Acids and Bases AP Materials AP Chemistry AP Materials ChemMatters Organic Chemistry Nuclear Chemistry AP Physics Physics Administrivia Useful Links Videotapes Copyright Warnings Textbooks Contributors Testimonials Privacy Policy NCHS Science Homework Calendar Topics Review AP Physics Physics AP Physics Staff Photograph Learning Goals Site Map Glossary MSDS (external link) Help & Support Site Map F.A.Q. Materials in Spanish Contact Us" [ref=e32]:
+                        - list [ref=e33]:
+                          - listitem [ref=e34]:
+                            - link "Home" [ref=e35] [cursor=pointer]:
+                              - /url: index.htm
+                          - listitem [ref=e36]:
+                            - link "Chemistry" [ref=e37] [cursor=pointer]:
+                              - /url: chemistry.htm
+                            - list [ref=e38]:
+                              - listitem [ref=e39]:
+                                - link "Introduction to Chemistry" [ref=e40] [cursor=pointer]:
+                                  - /url: Introduction.htm
+                              - listitem [ref=e41]:
+                                - link "Matter and Energy" [ref=e42] [cursor=pointer]:
+                                  - /url: Matter.htm
+                              - listitem [ref=e43]:
+                                - link "Atomic Structure" [ref=e44] [cursor=pointer]:
+                                  - /url: Atom.htm
+                              - listitem [ref=e45]:
+                                - link "Periodicity" [ref=e46] [cursor=pointer]:
+                                  - /url: Periodicity.htm
+                              - listitem [ref=e47]:
+                                - link "Nomenclature & Bonding" [ref=e48] [cursor=pointer]:
+                                  - /url: Nomenclature.htm
+                              - listitem [ref=e49]:
+                                - link "Math of Chemical Formula" [ref=e50] [cursor=pointer]:
+                                  - /url: Formula.htm
+                              - listitem [ref=e51]:
+                                - link "Chemical Equations" [ref=e52] [cursor=pointer]:
+                                  - /url: Equations.htm
+                              - listitem [ref=e53]:
+                                - link "Stoichiometry" [ref=e54] [cursor=pointer]:
+                                  - /url: Stoichiometry.htm
+                              - listitem [ref=e55]:
+                                - link "Gas Laws" [ref=e56] [cursor=pointer]:
+                                  - /url: Gas.htm
+                              - listitem [ref=e57]:
+                                - link "Solutions" [ref=e58] [cursor=pointer]:
+                                  - /url: Solutions.htm
+                              - listitem [ref=e59]:
+                                - link "Acids and Bases" [ref=e60] [cursor=pointer]:
+                                  - /url: Acids.htm
+                              - listitem [ref=e61]:
+                                - link "AP Materials" [ref=e62] [cursor=pointer]:
+                                  - /url: AP Chem.htm
+                          - listitem [ref=e63]:
+                            - link "AP Chemistry" [ref=e64] [cursor=pointer]:
+                              - /url: AP Chem.htm
+                            - list [ref=e65]:
+                              - listitem [ref=e66]:
+                                - link "AP Materials" [ref=e67] [cursor=pointer]:
+                                  - /url: AP Chem.htm
+                              - listitem [ref=e68]:
+                                - link "ChemMatters" [ref=e69] [cursor=pointer]:
+                                  - /url: ChemMatters.htm
+                              - listitem [ref=e70]:
+                                - link "Organic Chemistry" [ref=e71] [cursor=pointer]:
+                                  - /url: Organic.htm
+                              - listitem [ref=e72]:
+                                - link "Nuclear Chemistry" [ref=e73] [cursor=pointer]:
+                                  - /url: Nuclear Chemistry.htm
+                              - listitem [ref=e74]:
+                                - link "AP Physics" [ref=e75] [cursor=pointer]:
+                                  - /url: AP_Physics.htm
+                              - listitem [ref=e76]:
+                                - link "Physics" [ref=e77] [cursor=pointer]:
+                                  - /url: Physics.htm
+                          - listitem [ref=e78]:
+                            - link "Administrivia" [ref=e79] [cursor=pointer]:
+                              - /url: Administrivia.htm
+                            - list [ref=e80]:
+                              - listitem [ref=e81]:
+                                - link "Useful Links" [ref=e82] [cursor=pointer]:
+                                  - /url: links.htm
+                              - listitem [ref=e83]:
+                                - link "Videotapes" [ref=e84] [cursor=pointer]:
+                                  - /url: Video Tapes.htm
+                              - listitem [ref=e85]:
+                                - link "Copyright" [ref=e86] [cursor=pointer]:
+                                  - /url: Copyright Information.htm
+                              - listitem [ref=e87]:
+                                - link "Warnings" [ref=e88] [cursor=pointer]:
+                                  - /url: Disclaimer.htm
+                              - listitem [ref=e89]:
+                                - link "Textbooks" [ref=e90] [cursor=pointer]:
+                                  - /url: Textbooks Chemistry.htm
+                              - listitem [ref=e91]:
+                                - link "Contributors" [ref=e92] [cursor=pointer]:
+                                  - /url: Contributors.htm
+                              - listitem [ref=e93]:
+                                - link "Testimonials" [ref=e94] [cursor=pointer]:
+                                  - /url: testimonials.htm
+                              - listitem [ref=e95]:
+                                - link "Privacy Policy" [ref=e96] [cursor=pointer]:
+                                  - /url: privacy.htm
+                          - listitem [ref=e97]:
+                            - link "NCHS Science" [ref=e98] [cursor=pointer]:
+                              - /url: Science Staff.htm
+                            - list [ref=e99]:
+                              - listitem [ref=e100]:
+                                - link "Homework Calendar" [ref=e101] [cursor=pointer]:
+                                  - /url: http://www.teachnlearnchem.com/cgi-bin/christjscalendar/calendar.pl
+                              - listitem [ref=e102]:
+                                - link "Topics Review" [ref=e103] [cursor=pointer]:
+                                  - /url: Rules Definitions Examples.htm
+                              - listitem [ref=e104]:
+                                - link "AP Physics" [ref=e105] [cursor=pointer]:
+                                  - /url: AP Physics.htm
+                              - listitem [ref=e106]:
+                                - link "Physics" [ref=e107] [cursor=pointer]:
+                                  - /url: Physics.htm
+                              - listitem [ref=e108]:
+                                - link "AP Physics" [ref=e109] [cursor=pointer]:
+                                  - /url: AP Physics.htm
+                              - listitem [ref=e110]:
+                                - link "Staff Photograph" [ref=e111] [cursor=pointer]:
+                                  - /url: Science Staff.htm
+                              - listitem [ref=e112]:
+                                - link "Learning Goals" [ref=e113] [cursor=pointer]:
+                                  - /url: Learning Goals.htm
+                              - listitem [ref=e114]:
+                                - link "Site Map" [ref=e115] [cursor=pointer]:
+                                  - /url: site_map.htm
+                              - listitem [ref=e116]:
+                                - link "Glossary" [ref=e117] [cursor=pointer]:
+                                  - /url: Glossary.htm
+                              - listitem [ref=e118]:
+                                - link "MSDS (external link)" [ref=e119] [cursor=pointer]:
+                                  - /url: http://www.flinnsci.com/search_MSDS.asp
+                          - listitem [ref=e120]:
+                            - link "Help & Support" [ref=e121] [cursor=pointer]:
+                              - /url: site_map.htm
+                            - list [ref=e122]:
+                              - listitem [ref=e123]:
+                                - link "Site Map" [ref=e124] [cursor=pointer]:
+                                  - /url: site_map.htm
+                              - listitem [ref=e125]:
+                                - link "F.A.Q." [ref=e126] [cursor=pointer]:
+                                  - /url: faq-home.htm
+                              - listitem [ref=e127]:
+                                - link "Materials in Spanish" [ref=e128] [cursor=pointer]:
+                                  - /url: Spanish Conversion.htm
+                              - listitem [ref=e129]:
+                                - link "Contact Us" [ref=e130] [cursor=pointer]:
+                                  - /url: contact.htm
+        - table [ref=e131]:
+          - rowgroup [ref=e132]:
+            - row [ref=e133]:
+              - cell [ref=e134]:
+                - iframe [ref=e135]:
+                  - table [ref=f2e2]:
+                    - rowgroup [ref=f2e3]:
+                      - row "Search Our Site Search NEWLY UPDATED Updated website with files now available in PDF, Word 2007 and PowerPoint 2007. Contact Us...... Home Instructional CD FREE Instructional Support CD NO LONGER available to teachers that include keys typed using equation editor. The university that paid for this is unable to support this cause anymore due to budget cuts in our state Complete Request Form......" [ref=f2e4]:
+                        - cell "Search Our Site Search NEWLY UPDATED Updated website with files now available in PDF, Word 2007 and PowerPoint 2007. Contact Us...... Home Instructional CD FREE Instructional Support CD NO LONGER available to teachers that include keys typed using equation editor. The university that paid for this is unable to support this cause anymore due to budget cuts in our state Complete Request Form......" [ref=f2e5]:
+                          - table [ref=f2e6]:
+                            - rowgroup [ref=f2e7]:
+                              - row "Search Our Site Search" [ref=f2e8]:
+                                - cell "Search Our Site Search" [ref=f2e9]:
+                                  - text: Search Our Site
+                                  - table [ref=f2e11]:
+                                    - rowgroup [ref=f2e12]:
+                                      - row "Search" [ref=f2e13]:
+                                        - cell [ref=f2e14]:
+                                          - textbox [ref=f2e15]
+                                        - cell "Search" [ref=f2e16]:
+                                          - button "Search" [ref=f2e17] [cursor=pointer]
+                          - table [ref=f2e18]:
+                            - rowgroup [ref=f2e19]:
+                              - row "NEWLY UPDATED" [ref=f2e20]:
+                                - cell "NEWLY UPDATED" [ref=f2e21]: NEWLY UPDATED
+                              - row "Updated website with files now available in PDF, Word 2007 and PowerPoint 2007. Contact Us......" [ref=f2e22]:
+                                - cell "Updated website with files now available in PDF, Word 2007 and PowerPoint 2007. Contact Us......" [ref=f2e23]:
+                                  - text: Updated website with files now available in PDF, Word 2007 and PowerPoint 2007.
+                                  - link "Contact Us......" [ref=f2e24] [cursor=pointer]:
+                                    - /url: contact.htm
+                          - img [ref=f2e26]
+                          - link "Home" [ref=f2e27] [cursor=pointer]:
+                            - /url: index.html
+                            - img "Home" [ref=f2e28]
+                          - table [ref=f2e29]:
+                            - rowgroup [ref=f2e30]:
+                              - row "Instructional CD" [ref=f2e31]:
+                                - cell "Instructional CD" [ref=f2e32]: Instructional CD
+                              - row "FREE Instructional Support CD NO LONGER available to teachers that include keys typed using equation editor. The university that paid for this is unable to support this cause anymore due to budget cuts in our state Complete Request Form......" [ref=f2e33]:
+                                - cell "FREE Instructional Support CD NO LONGER available to teachers that include keys typed using equation editor. The university that paid for this is unable to support this cause anymore due to budget cuts in our state Complete Request Form......" [ref=f2e34]:
+                                  - text: FREE Instructional Support CD NO LONGER available to teachers that include keys typed using equation editor. The university that paid for this is unable to support this cause anymore due to budget cuts in our state
+                                  - link "Complete Request Form......" [ref=f2e35] [cursor=pointer]:
+                                    - /url: contact.htm
+              - cell "image image" [ref=e136]:
+                - img "image" [ref=e138]
+                - img "image" [ref=e139]
+              - cell [ref=e140]:
+                - table [ref=e141]:
+                  - rowgroup [ref=e142]:
+                    - row [ref=e143]:
+                      - cell [ref=e144]:
+                        - text: "Gas Laws:"
+                        - generic [ref=e145]: Lesson Plans & Lecture Outlines
+                        - text: "*"
+                        - link "Unit 10 Notes - Gas Laws" [ref=e146] [cursor=pointer]:
+                          - /url: Outlines/u9ohnotes18f2005.docx
+                        - link "pdf" [ref=e147] [cursor=pointer]:
+                          - /url: Outlines/u9ohnotes18f2005.pdf
+                        - text: (25 pages) (
+                        - link "students" [ref=e148] [cursor=pointer]:
+                          - /url: Outlines/Student%20Notes/u9lectout.docx
+                        - text: )
+                        - link "pdf" [ref=e149] [cursor=pointer]:
+                          - /url: Outlines/Student%20Notes/u9lectout.pdf
+                        - text: "*"
+                        - link "Overhead - Transparencies" [ref=e150] [cursor=pointer]:
+                          - /url: Gas/Word/7overhead1.docx
+                        - link "pdf" [ref=e151] [cursor=pointer]:
+                          - /url: Gas/PDF/7overhead1.pdf
+                        - text: "*"
+                        - link "Gas Law Lessons" [ref=e152] [cursor=pointer]:
+                          - /url: Gas/Word/7Gas%20Laws%20Lessons.docx
+                        - link "pdf" [ref=e153] [cursor=pointer]:
+                          - /url: Gas/PDF/7Gas%20Laws%20Lessons.pdf
+                        - text: "*"
+                        - 'link "Gas: Main Points" [ref=e154] [cursor=pointer]':
+                          - /url: Gas/Word/7Gas%20-%20MAIN%20%20POINTS.docx
+                        - link "pdf" [ref=e155] [cursor=pointer]:
+                          - /url: Gas/PDF/7Gas%20-%20MAIN%20%20POINTS.pdf
+                        - text: "*"
+                        - link "Lesson Plans" [ref=e156] [cursor=pointer]:
+                          - /url: Gas/Word/Topics%20-%20Gas.docx
+                        - link "pdf" [ref=e157] [cursor=pointer]:
+                          - /url: Gas/PDF/Topics%20-%20Gas.pdf
+                        - text: "*"
+                        - link "V I D E O L E S S O N S" [ref=e158] [cursor=pointer]:
+                          - /url: https://www.youtube.com/watch?v=uOv4p3RJcqM&list=PLSjK6b-C6O5HeltVgUReh6GUAmCmDNrkQ
+                        - separator [ref=e159]
+                        - text: PowerPoint
+                        - generic [ref=e160]:
+                          - text: "*"
+                          - link "Full PowerPoint - Gas Laws" [ref=e161] [cursor=pointer]:
+                            - /url: Gas/PowerPoint/B2%20The%20Gas%20Laws.pptx
+                        - link "Part B" [ref=e162] [cursor=pointer]:
+                          - /url: Gas/PowerPoint/B2%20The%20Gas%20Laws%20II.pptx
+                        - text: (188 + 180 slides)
+                        - link "htm" [ref=e163] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Gas/Gas%20PP/B2%20The%20Gas%20Laws.htm
+                        - link "II" [ref=e164] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Gas/Gas%20PP/B2%20The%20Gas%20Laws%20II.htm
+                        - link "1997-2003 PP" [ref=e165] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Gas/Gas%20PP/B2%20The%20Gas%20Laws.ppt
+                        - link "II" [ref=e166] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Gas/Gas%20PP/B2%20The%20Gas%20Laws%20II.ppt
+                        - text: "*"
+                        - link "Greenhouse Effect" [ref=e167] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Gas/Gas%20PP/Greenhouse%20Effect.ppt
+                        - text: (18 slides)
+                        - text: "*"
+                        - link "Ozone" [ref=e168] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Gas/Gas%20PP/Ozone.ppt
+                        - text: (10 slides)
+                        - text: "*"
+                        - link "Kinetic Molecular Theory" [ref=e169] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Gas/Gas%20PP/Kinetic%20Molecular%20Theory.ppt
+                        - text: (25 slides)
+                        - text: "*"
+                        - link "Boyles Law" [ref=e170] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Gas/Gas%20PP/Boyle’s%20Law.ppt
+                        - text: (21 slides)
+                        - text: "*"
+                        - link "Graham's Law of Diffusion" [ref=e171] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Gas/Gas%20PP/Graham’s%20Law%20of%20Diffusion.ppt
+                        - text: (25 slides)
+                        - text: "*"
+                        - link "Charles' Law" [ref=e172] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Gas/Gas%20PP/Charles’%20Law.ppt
+                        - text: (22 slides)
+                        - text: "*"
+                        - link "Ideal Gas Law" [ref=e173] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Gas/Gas%20PP/Ideal%20Gas%20Law.ppt
+                        - text: (8 slides)
+                        - text: "*"
+                        - link "Combined Gas Law" [ref=e174] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Gas/Gas%20PP/Combined%20Gas%20Law.ppt
+                        - text: (8 slides)
+                        - text: "*"
+                        - link "Bernoulli's Principle" [ref=e175] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Gas/Gas%20PP/Bernoulli’s%20Principle.ppt
+                        - text: (7 slides)
+                        - text: "*"
+                        - link "Space Shuttle" [ref=e176] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Gas/Gas%20PP/Space%20Shuttle.ppt
+                        - text: (4 slides)
+                        - text: "*"
+                        - link "Dalton's Law of Partial Pressures" [ref=e177] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Gas/Gas%20PP/Dalton’s%20Law%20of.ppt
+                        - text: (25 slides)
+                        - text: "*"
+                        - link "Ideal vs Real" [ref=e178] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Gas/Gas%20PP/Ideal%20vs.ppt
+                        - text: (6 slides)
+                        - text: "*"
+                        - link "The Gas Laws" [ref=e179] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Gas/Gas%20PP/The%20Gas%20Laws.ppt
+                        - text: (6 slides)
+                        - text: "*"
+                        - link "Gas Stoichiometry" [ref=e180] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Gas/Gas%20PP/Gas%20Stoichiometry.ppt
+                        - text: (11 slides)
+                        - text: "*"
+                        - link "Practice Problems for the Gas Laws" [ref=e181] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Gas/Gas%20PP/Practice%20Problems%20for%20the%20Gas%20Laws.ppt
+                        - text: (35 slides)
+                        - link "*Volume and Pressure" [ref=e182] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Gas/Gas%20PP/Molar%20Volume.ppt
+                        - text: (26 slides)
+                        - text: "*"
+                        - link "Barometer" [ref=e183] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Gas/Gas%20PP/Barometer.ppt
+                        - text: (11 slides)
+                        - text: "*"
+                        - link "Manometer" [ref=e184] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Gas/Gas%20PP/Manometer.ppt
+                        - text: (30 slides)
+                        - text: "*"
+                        - link "Vapor Pressure" [ref=e185] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Gas/Gas%20PP/Vapor%20Pressure.ppt
+                        - text: (35 slides)
+                        - text: "*"
+                        - link "Liquid Nitrogen Tank" [ref=e186] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Gas/Gas%20PP/Liquid%20Nitrogen%20Tank.ppt
+                        - text: (7 slides)
+                        - text: "*"
+                        - link "General" [ref=e187] [cursor=pointer]:
+                          - /url: jdbchemppts/u9.pptx
+                        - text: (54 slides)
+                        - text: "*"
+                        - link "PRINT" [ref=e188] [cursor=pointer]:
+                          - /url: Gas/PowerPoint/Gas%20Laws.pptx
+                        - text: (206 slides)
+                        - separator [ref=e189]
+                        - generic [ref=e190]: Worksheets
+                        - text: "*"
+                        - link "Unit Conversions for the Gas Laws" [ref=e191] [cursor=pointer]:
+                          - /url: Gas/Word/7gasconv.docx
+                        - link "pdf" [ref=e192] [cursor=pointer]:
+                          - /url: Gas/PDF/7gasconv.pdf
+                        - text: "*"
+                        - link "The Combined Gas Law" [ref=e193] [cursor=pointer]:
+                          - /url: Gas/Word/7combined.docx
+                        - link "pdf" [ref=e194] [cursor=pointer]:
+                          - /url: Gas/PDF/7combined.pdf
+                        - text: "*"
+                        - link "Manometers" [ref=e195] [cursor=pointer]:
+                          - /url: Gas/Word/Manometers.docx
+                        - link "pdf" [ref=e196] [cursor=pointer]:
+                          - /url: Gas/PDF/Manometers.pdf
+                        - text: "*"
+                        - link "Density of Gases" [ref=e197] [cursor=pointer]:
+                          - /url: Gas/Word/7gasdenshw.docx
+                        - link "Table" [ref=e198] [cursor=pointer]:
+                          - /url: Gas/Word/7gasdenstab.docx
+                        - link "pdf" [ref=e199] [cursor=pointer]:
+                          - /url: Gas/PDF/7gasdenshw.pdf
+                        - link "pdf" [ref=e200] [cursor=pointer]:
+                          - /url: Gas/PDF/7gasdenstab.pdf
+                        - text: "*"
+                        - link "Graham's Law" [ref=e201] [cursor=pointer]:
+                          - /url: Gas/Word/7grahamshw.docx
+                        - link "pdf" [ref=e202] [cursor=pointer]:
+                          - /url: Gas/PDF/7grahamshw.pdf
+                        - text: "*"
+                        - link "Ideal Gas Law" [ref=e203] [cursor=pointer]:
+                          - /url: Gas/Word/7idealgaslaw.docx
+                        - link "pdf" [ref=e204] [cursor=pointer]:
+                          - /url: Gas/PDF/7idealgaslaw.pdf
+                        - text: "*"
+                        - link "Practice Problems for the Gas Laws" [ref=e205] [cursor=pointer]:
+                          - /url: Gas/Word/7mixprobs.docx
+                        - link "pdf" [ref=e206] [cursor=pointer]:
+                          - /url: Gas/PDF/7mixprobs.pdf
+                        - text: "*"
+                        - link "Gas Laws with One Term Constant" [ref=e207] [cursor=pointer]:
+                          - /url: Gas/Word/7gasoneconst.docx
+                        - link "pdf" [ref=e208] [cursor=pointer]:
+                          - /url: Gas/PDF/7gasoneconst.pdf
+                        - text: "*"
+                        - link "Dalton's Law of Partial Pressures" [ref=e209] [cursor=pointer]:
+                          - /url: Gas/Word/7daltonslaw.docx
+                        - link "pdf" [ref=e210] [cursor=pointer]:
+                          - /url: Gas/PDF/7daltonslaw.pdf
+                        - text: "*"
+                        - link "Vapor Pressure and Boiling" [ref=e211] [cursor=pointer]:
+                          - /url: Gas/Word/7VaporPressureBoiling.docx
+                        - link "pdf" [ref=e212] [cursor=pointer]:
+                          - /url: Gas/PDF/7VaporPressureBoiling.pdf
+                        - text: "*"
+                        - link "Behavior of Gases" [ref=e213] [cursor=pointer]:
+                          - /url: Gas/Word/7gasbehav.doc.docx
+                        - link "pdf" [ref=e214] [cursor=pointer]:
+                          - /url: Gas/PDF/7gasbehav.doc.pdf
+                        - text: "*"
+                        - link "Gas Laws Review/Mole" [ref=e215] [cursor=pointer]:
+                          - /url: Gas/Word/7Gas%20Laws%20ReviewName.docx
+                        - link "pdf" [ref=e216] [cursor=pointer]:
+                          - /url: Gas/PDF/7Gas%20Laws%20ReviewName.pdf
+                        - text: "*"
+                        - link "Review Problems for the Gas Laws" [ref=e217] [cursor=pointer]:
+                          - /url: Gas/Word/7revprobs.docx
+                        - link "pdf" [ref=e218] [cursor=pointer]:
+                          - /url: Gas/PDF/7revprobs.pdf
+                        - text: "*"
+                        - link "Vocabulary - The Gas Laws" [ref=e219] [cursor=pointer]:
+                          - /url: Gas/Word/7Vocab%20Gas.docx
+                        - link "pdf" [ref=e220] [cursor=pointer]:
+                          - /url: Gas/PDF/7Vocab%20Gas.pdf
+                        - text: "*"
+                        - link "Textbook Questions" [ref=e221] [cursor=pointer]:
+                          - /url: NEW%20Text%20Questions/u9tqs_0910.docx
+                        - link "pdf" [ref=e222] [cursor=pointer]:
+                          - /url: NEW%20Text%20Questions/u9tqs_0910.pdf
+                        - text: Video - Greenhouse CFC's pdf
+                        - link "Video - Crisis in the Atmosphere" [ref=e223] [cursor=pointer]:
+                          - /url: Gas/Word/Crisis%20in%20the%20Atmosphere.htm
+                        - text: pdf
+                        - separator [ref=e224]
+                        - text: Demonstrations
+                        - text: "*"
+                        - link "Gas Demonstrations" [ref=e225] [cursor=pointer]:
+                          - /url: Gas/Word/7Gas%20%20Demos.docx
+                        - link "pdf" [ref=e226] [cursor=pointer]:
+                          - /url: Gas/PDF/7Gas%20%20Demos.pdf
+                        - text: Esters Identification pdf
+                        - text: "*"
+                        - link "Ammonia Fountain" [ref=e227] [cursor=pointer]:
+                          - /url: Ammonia%20Fountain.htm
+                        - separator [ref=e228]
+                        - generic [ref=e229]: Labs
+                        - text: Labs should be done under teacher supervision and all safety
+                        - text: issues should be addressed before beginning the lab.
+                        - text: "*"
+                        - link "Reaction of Magnesium with Hydrochloric Acid" [ref=e230] [cursor=pointer]:
+                          - /url: Gas/Word/7mghcllab.docx
+                        - link "pdf" [ref=e231] [cursor=pointer]:
+                          - /url: Gas/PDF/7mghcllab.pdf
+                        - text: "*"
+                        - link "Molar Volume of Magnesium Lab Simulation" [ref=e232] [cursor=pointer]:
+                          - /url: http://www.chemfiles.com/flash/hydrogen_lab.html
+                        - text: (external link)
+                        - separator [ref=e233]
+                        - text: Topics Review
+                        - text: Get a refresher on topics we use throughout the semester.
+                        - text: "*"
+                        - link "Review Problems" [ref=e234] [cursor=pointer]:
+                          - /url: Gas%20Review%20Problems.htm
+                        - text: "*"
+                        - link "Ozone Depletion by CFC's Video" [ref=e235] [cursor=pointer]:
+                          - /url: https://youtu.be/uOv4p3RJcqM?t=46s
+                        - text: "*"
+                        - link "Ideal Gas Law Video" [ref=e236] [cursor=pointer]:
+                          - /url: https://youtu.be/tvFq9yTPvgY?t=9s
+                        - text: "*"
+                        - link "Boyle's Law Video" [ref=e237] [cursor=pointer]:
+                          - /url: https://youtu.be/9y1LYZJerVY?t=5s
+                        - text: "*"
+                        - link "BarometersVideo" [ref=e238] [cursor=pointer]:
+                          - /url: https://youtu.be/ZpbSBaIfqic?t=7s
+                        - text: "*"
+                        - link "Manometers Video" [ref=e239] [cursor=pointer]:
+                          - /url: https://youtu.be/3-DScsx-4gc?t=6s
+                        - text: "*"
+                        - link "Vapor Pressure Video" [ref=e240] [cursor=pointer]:
+                          - /url: https://youtu.be/bxJG3ehJXVs?t=9s
+                        - text: "*"
+                        - link "Gas Soichiometry Problems (non STP) Video" [ref=e241] [cursor=pointer]:
+                          - /url: https://youtu.be/O_5gsPWRO8Q?t=14s
+                        - text: "*"
+                        - link "Gas Laws Calculations" [ref=e242] [cursor=pointer]:
+                          - /url: Gas%20Law%20Calculations.htm
+                        - text: "*"
+                        - 'link "VIDEO: NOVA \"Absolute Zero\"" [ref=e243] [cursor=pointer]':
+                          - /url: http://www.pbs.org/wgbh/nova/zero/program.html
+                        - paragraph [ref=e244]:
+                          - generic [ref=e245]: Last modified 01/24/2021 23:35:06
+                        - link "Contact us for more info" [ref=e246] [cursor=pointer]:
+                          - /url: contact.htm
+                        - img "image" [ref=e247]
+                      - cell "image" [ref=e248]:
+                        - img "image" [ref=e249]
+                      - cell "Welcome Back Drop us a line" [ref=e250]:
+                        - img [ref=e251]
+                        - table [ref=e252]:
+                          - rowgroup [ref=e253]:
+                            - row "Welcome Back Drop us a line" [ref=e254]:
+                              - cell "Welcome Back Drop us a line" [ref=e255]:
+                                - group "Welcome Back" [ref=e256]:
+                                  - generic [ref=e257]: Welcome Back
+                                  - text: Welcome back to school. Chemistry will be both exciting and pHun!
+                                  - link "A Guide for Success..." [ref=e258] [cursor=pointer]:
+                                    - /url: Intro/PDF/2understand.pdf
+                                - link [ref=e260] [cursor=pointer]:
+                                  - /url: index.html
+                                  - img [ref=e261]
+                                - group "Drop us a line" [ref=e262]:
+                                  - generic [ref=e263]: Drop us a line
+                                  - text: Please e-mail me with your comments about my new site.
+                                  - link "Contact Us..." [ref=e264] [cursor=pointer]:
+                                    - /url: contact.htm
+    - row "image" [ref=e265]:
+      - cell "image" [ref=e266]:
+        - table [ref=e267]:
+          - rowgroup [ref=e268]:
+            - row "image" [ref=e269]:
+              - cell "image" [ref=e270]:
+                - img "image" [ref=e271]
+    - row "©Copyright 2009 NCHS Science All Rights Reserved For more information feel free to Contact Us" [ref=e272]:
+      - cell "©Copyright 2009 NCHS Science All Rights Reserved For more information feel free to Contact Us" [ref=e273]:
+        - table [ref=e274]:
+          - rowgroup [ref=e275]:
+            - row "©Copyright 2009 NCHS Science All Rights Reserved For more information feel free to Contact Us" [ref=e276]:
+              - cell "©Copyright 2009 NCHS Science All Rights Reserved For more information feel free to Contact Us" [ref=e277]:
+                - generic [ref=e278]:
+                  - text: ©Copyright 2009
+                  - link "NCHS Science" [ref=e279] [cursor=pointer]:
+                    - /url: index.html
+                  - text: All Rights Reserved
+                  - text: For more information feel free to
+                  - link "Contact Us" [ref=e280] [cursor=pointer]:
+                    - /url: contact.htm
+              - cell [ref=e281]

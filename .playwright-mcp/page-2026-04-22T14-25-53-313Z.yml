@@ -1,0 +1,372 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5]:
+      - heading "CS50 AP" [level=1] [ref=e6]:
+        - link "CS50 AP" [ref=e7] [cursor=pointer]:
+          - /url: .
+      - paragraph [ref=e8]:
+        - text: OpenCourseWare
+        - text: 2023-2024
+      - paragraph [ref=e9]:
+        - link "AP CSP Endorsed" [ref=e10] [cursor=pointer]:
+          - /url: https://apcentral.collegeboard.org/courses/ap-computer-science-principles/classroom-resources/curricula-pedagogical-support
+          - img "AP CSP Endorsed" [ref=e11]
+      - paragraph [ref=e12]:
+        - link "Donate" [ref=e13] [cursor=pointer]:
+          - /url: https://cs50.harvard.edu/donate
+          - text: Donate
+      - paragraph [ref=e15]:
+        - link "David J. Malan" [ref=e16] [cursor=pointer]:
+          - /url: https://cs.harvard.edu/malan/
+        - link "malan@harvard.edu" [ref=e17] [cursor=pointer]:
+          - /url: mailto:malan@harvard.edu
+        - link "Facebook" [ref=e18] [cursor=pointer]:
+          - /url: https://www.facebook.com/dmalan
+          - text: Facebook
+        - link "GitHub" [ref=e20] [cursor=pointer]:
+          - /url: https://github.com/dmalan
+          - text: GitHub
+        - link "Instagram" [ref=e22] [cursor=pointer]:
+          - /url: https://www.instagram.com/davidjmalan/
+          - text: Instagram
+        - link "LinkedIn" [ref=e24] [cursor=pointer]:
+          - /url: https://www.linkedin.com/in/malan/
+          - text: LinkedIn
+        - link "Reddit" [ref=e26] [cursor=pointer]:
+          - /url: https://www.reddit.com/user/davidjmalan
+          - text: Reddit
+        - link "Threads" [ref=e28] [cursor=pointer]:
+          - /url: https://www.threads.net/@davidjmalan
+          - text: Threads
+        - link "Twitter" [ref=e30] [cursor=pointer]:
+          - /url: https://twitter.com/davidjmalan
+          - text: Twitter
+    - navigation [ref=e32]:
+      - separator [ref=e33]
+      - list [ref=e34]:
+        - listitem [ref=e35]:
+          - link "Curriculum" [ref=e38] [cursor=pointer]:
+            - /url: curriculum/
+            - strong [ref=e39]: Curriculum
+        - listitem [ref=e40]:
+          - link "Syllabus" [ref=e43] [cursor=pointer]:
+            - /url: syllabus/
+        - listitem [ref=e44]:
+          - link "Workshop" [ref=e47] [cursor=pointer]:
+            - /url: https://cs50.harvard.edu/workshop/
+      - separator [ref=e48]
+      - list [ref=e49]:
+        - listitem [ref=e50]:
+          - link "Manual Pages" [ref=e53] [cursor=pointer]:
+            - /url: https://man.cs50.io/
+        - listitem [ref=e54]:
+          - link "Python Documentation" [ref=e57] [cursor=pointer]:
+            - /url: https://docs.python.org/3.7/search.html
+        - listitem [ref=e58]:
+          - link "Style Guide" [ref=e61] [cursor=pointer]:
+            - /url: https://cs50.readthedocs.io/style/c/
+        - listitem [ref=e62]:
+          - link "Visual Studio Code" [ref=e65] [cursor=pointer]:
+            - /url: https://cs50.dev/
+        - listitem [ref=e66]:
+          - link "What’s new in 2023?" [ref=e69] [cursor=pointer]:
+            - /url: new/
+      - separator [ref=e70]
+      - list [ref=e71]:
+        - listitem
+        - listitem
+        - listitem
+        - listitem
+        - listitem [ref=e80]:
+          - link "Staff" [ref=e83] [cursor=pointer]:
+            - /url: staff
+        - listitem
+      - separator [ref=e86]
+      - list [ref=e87]:
+        - listitem [ref=e88]:
+          - link "Apple TV" [ref=e91] [cursor=pointer]:
+            - /url: https://apps.apple.com/us/app/cs50/id1631064453
+        - listitem
+        - listitem
+        - listitem [ref=e96]:
+          - link "Google TV" [ref=e99] [cursor=pointer]:
+            - /url: https://play.google.com/store/apps/details?id=edu.harvard.cs50.googletv
+        - listitem
+        - listitem
+        - listitem
+        - listitem [ref=e106]:
+          - link "Roku new" [ref=e109] [cursor=pointer]:
+            - /url: https://channelstore.roku.com/details/e338f60adfb133abc19eac2da9e5c505:40cee2a1909355bc4496086c8fa4a86f/cs50
+            - text: Roku
+            - generic [ref=e110]: new
+        - listitem
+      - separator [ref=e113]
+      - list [ref=e114]:
+        - listitem [ref=e115]:
+          - link "Status Page" [ref=e118] [cursor=pointer]:
+            - /url: https://cs50.statuspage.io/
+      - separator [ref=e119]
+      - list [ref=e120]:
+        - listitem [ref=e121]:
+          - link "Communities" [ref=e124] [cursor=pointer]:
+            - /url: communities
+            - strong [ref=e125]: Communities
+        - listitem [ref=e126]:
+          - link "Bluesky" [ref=e129] [cursor=pointer]:
+            - /url: https://bsky.app/profile/cs50.harvard.edu
+        - listitem [ref=e130]:
+          - link "Clubhouse" [ref=e133] [cursor=pointer]:
+            - /url: https://www.clubhouse.com/club/cs50
+        - listitem [ref=e134]:
+          - link "Discord" [ref=e137] [cursor=pointer]:
+            - /url: https://discord.gg/cs50
+          - generic [ref=e138]: Q&A
+        - listitem [ref=e139]:
+          - link "Ed" [ref=e142] [cursor=pointer]:
+            - /url: https://cs50.edx.org/ed
+          - generic [ref=e143]: Q&A
+        - listitem [ref=e144]:
+          - link "Facebook Group" [ref=e147] [cursor=pointer]:
+            - /url: https://www.facebook.com/groups/cs50/
+          - generic [ref=e148]: Q&A
+        - listitem [ref=e149]:
+          - link "Facebook Page" [ref=e152] [cursor=pointer]:
+            - /url: https://www.facebook.com/cs50/
+        - listitem [ref=e153]:
+          - link "GitHub" [ref=e156] [cursor=pointer]:
+            - /url: https://github.com/cs50
+        - listitem [ref=e157]:
+          - link "Gitter" [ref=e160] [cursor=pointer]:
+            - /url: https://gitter.im/cs50/x
+          - generic [ref=e161]: Q&A
+        - listitem [ref=e162]:
+          - link "Instagram" [ref=e165] [cursor=pointer]:
+            - /url: https://instagram.com/cs50
+        - listitem [ref=e166]:
+          - link "LinkedIn Group" [ref=e169] [cursor=pointer]:
+            - /url: https://www.linkedin.com/groups/7437240/
+        - listitem [ref=e170]:
+          - link "LinkedIn Page" [ref=e173] [cursor=pointer]:
+            - /url: https://www.linkedin.com/school/CS50/
+        - listitem [ref=e174]:
+          - link "Medium" [ref=e177] [cursor=pointer]:
+            - /url: https://cs50.medium.com/
+        - listitem [ref=e178]:
+          - link "Quora" [ref=e181] [cursor=pointer]:
+            - /url: https://www.quora.com/topic/CS50
+        - listitem [ref=e182]:
+          - link "Reddit" [ref=e185] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/cs50/
+          - generic [ref=e186]: Q&A
+        - listitem [ref=e187]:
+          - link "Slack" [ref=e190] [cursor=pointer]:
+            - /url: https://cs50.edx.org/slack
+          - generic [ref=e191]: Q&A
+        - listitem [ref=e192]:
+          - link "Snapchat" [ref=e195] [cursor=pointer]:
+            - /url: https://www.snapchat.com/add/cs50
+        - listitem [ref=e196]:
+          - link "SoundCloud" [ref=e199] [cursor=pointer]:
+            - /url: https://soundcloud.com/cs50
+        - listitem [ref=e200]:
+          - link "Stack Exchange" [ref=e203] [cursor=pointer]:
+            - /url: https://cs50.stackexchange.com/
+          - generic [ref=e204]: Q&A
+        - listitem [ref=e205]:
+          - link "Telegram" [ref=e208] [cursor=pointer]:
+            - /url: https://t.me/cs50x
+        - listitem [ref=e209]:
+          - link "TikTok" [ref=e212] [cursor=pointer]:
+            - /url: https://www.tiktok.com/@cs50
+        - listitem [ref=e213]:
+          - link "Threads" [ref=e216] [cursor=pointer]:
+            - /url: https://www.threads.net/@cs50
+        - listitem [ref=e217]:
+          - link "X Account" [ref=e220] [cursor=pointer]:
+            - /url: https://x.com/cs50
+        - listitem [ref=e221]:
+          - link "X Community" [ref=e224] [cursor=pointer]:
+            - /url: https://x.com/i/communities/1722308663522594923
+        - listitem [ref=e225]:
+          - link "YouTube" [ref=e228] [cursor=pointer]:
+            - /url: http://www.youtube.com/subscription_center?add_user=cs50tv
+      - separator [ref=e229]
+      - list [ref=e230]:
+        - listitem [ref=e231]:
+          - link "Courses" [ref=e234] [cursor=pointer]:
+            - /url: courses
+            - strong [ref=e235]: Courses
+        - listitem [ref=e236]:
+          - link "CS50x" [ref=e239] [cursor=pointer]:
+            - /url: https://cs50.harvard.edu/x
+        - listitem [ref=e240]:
+          - link "CS50 AI" [ref=e243] [cursor=pointer]:
+            - /url: https://cs50.harvard.edu/ai
+        - listitem [ref=e244]:
+          - link "CS50 Cybersecurity" [ref=e247] [cursor=pointer]:
+            - /url: https://cs50.harvard.edu/cybersecurity
+        - listitem [ref=e248]:
+          - link "CS50 for Lawyers" [ref=e251] [cursor=pointer]:
+            - /url: https://cs50.harvard.edu/law
+        - listitem [ref=e252]:
+          - link "CS50 Python" [ref=e255] [cursor=pointer]:
+            - /url: https://cs50.harvard.edu/python
+        - listitem [ref=e256]:
+          - link "CS50 R" [ref=e259] [cursor=pointer]:
+            - /url: https://cs50.harvard.edu/r
+        - listitem [ref=e260]:
+          - link "CS50 Scratch" [ref=e263] [cursor=pointer]:
+            - /url: https://cs50.harvard.edu/scratch
+        - listitem [ref=e264]:
+          - link "CS50 SQL" [ref=e267] [cursor=pointer]:
+            - /url: https://cs50.harvard.edu/sql
+        - listitem [ref=e268]:
+          - link "CS50 Web" [ref=e271] [cursor=pointer]:
+            - /url: https://cs50.harvard.edu/web
+      - separator [ref=e272]
+      - paragraph [ref=e273]:
+        - link "Harvard Shop" [ref=e274] [cursor=pointer]:
+          - /url: https://cs50.harvardshop.com/
+          - img "Harvard Shop" [ref=e275]
+      - separator [ref=e276]
+      - paragraph [ref=e277]:
+        - link "License" [ref=e278] [cursor=pointer]:
+          - /url: license/
+          - text: License
+  - main [ref=e280]:
+    - alert [ref=e281]:
+      - paragraph [ref=e282]:
+        - text: This is CS50 AP for 2023–2024. Looking for
+        - link "2022–2023" [ref=e283] [cursor=pointer]:
+          - /url: https://cs50.harvard.edu/ap/2023/
+        - text: "?"
+    - heading "Hello, world!" [level=1] [ref=e284]:
+      - link "Hello, world!" [ref=e285] [cursor=pointer]:
+        - /url: "#hello-world"
+    - paragraph [ref=e286]:
+      - text: CS50 AP is an amalgam of two courses, CS50’s Introduction to Computer Science, otherwise known as
+      - link "CS50x" [ref=e287] [cursor=pointer]:
+        - /url: https://cs50.harvard.edu/x/
+      - text: ", and CS50’s Understanding Technology, otherwise known as"
+      - link "CS50T" [ref=e288] [cursor=pointer]:
+        - /url: https://cs50.harvard.edu/technology/
+      - text: .
+      - strong [ref=e289]: CS50 AP is only for students in high school.
+      - text: Students not in high school should take
+      - link "CS50T" [ref=e290] [cursor=pointer]:
+        - /url: https://cs50.harvard.edu/technology/
+      - text: and
+      - link "CS50x" [ref=e291] [cursor=pointer]:
+        - /url: https://cs50.harvard.edu/x/
+      - text: instead.
+    - paragraph [ref=e292]:
+      - text: CS50 AP is also available via
+      - link "edX" [ref=e293] [cursor=pointer]:
+        - /url: https://cs50.edx.org/ap
+      - text: .
+    - heading "About this Course" [level=2] [ref=e294]:
+      - link "About this Course" [ref=e295] [cursor=pointer]:
+        - /url: "#about"
+    - paragraph [ref=e296]:
+      - text: This is CS50 AP,
+      - link "Harvard University" [ref=e297] [cursor=pointer]:
+        - /url: https://www.harvard.edu/
+      - text: ’s introduction to the intellectual enterprises of computer science and the art of programming for students in high school, which satisfies the
+      - link "College Board" [ref=e298] [cursor=pointer]:
+        - /url: https://www.collegeboard.org/
+      - text: ’s
+      - link "AP Computer Science Principles" [ref=e299] [cursor=pointer]:
+        - /url: https://apcentral.collegeboard.org/courses/ap-computer-science-principles/course
+      - text: (CSP) curriculum framework. Students in high school may receive AP credit for this course provided their school approves the credit, submits the student’s work on the College Board’s
+      - link "Create Performance Task" [ref=e300] [cursor=pointer]:
+        - /url: https://apcentral.collegeboard.org/courses/ap-computer-science-principles/exam
+      - text: by
+      - strong [ref=e301]: Tuesday, April 30, 2024, 11:59 PM Eastern Time
+      - text: ", and submits the student’s work on the"
+      - link "End-of-Course Multiple-Choice Exam" [ref=e302] [cursor=pointer]:
+        - /url: https://apcentral.collegeboard.org/courses/ap-computer-science-principles/exam
+      - text: by
+      - strong [ref=e303]: Wednesday, May 15, 2024, 12:00 PM local time
+      - text: . See further details at the College Board’s
+      - link "2023-2024 AP Exam Dates" [ref=e304] [cursor=pointer]:
+        - /url: https://apcentral.collegeboard.org/exam-administration-ordering-scores/exam-dates/2024-exam-dates
+      - text: page. Students should make all such arrangements in advance with their school directly. Students who earn a satisfactory score on all problem sets and a final project are also eligible to receive a verified certificate from
+      - link "HarvardX" [ref=e305] [cursor=pointer]:
+        - /url: https://www.edx.org/school/harvardx
+      - text: .
+    - paragraph [ref=e306]:
+      - text: An entry-level course for students with no prior background, taught by
+      - link "David J. Malan" [ref=e307] [cursor=pointer]:
+        - /url: https://cs.harvard.edu/malan/
+      - text: ", CS50 AP teaches students how to think algorithmically and solve problems efficiently. Topics include abstraction, algorithms, data structures, encapsulation, resource management, security, software engineering, and web programming. Languages include C, Python, and SQL plus HTML, CSS, and JavaScript. Problem sets inspired by the arts, humanities, social sciences, and sciences. Course culminates in a final project."
+    - heading "Getting Started" [level=2] [ref=e308]:
+      - link "Getting Started" [ref=e309] [cursor=pointer]:
+        - /url: "#getting-started"
+    - heading "Students" [level=3] [ref=e310]:
+      - link "Students" [ref=e311] [cursor=pointer]:
+        - /url: "#students"
+    - paragraph [ref=e312]:
+      - text: You’re welcome to “take” the course by following this website’s
+      - link "curriculum" [ref=e313] [cursor=pointer]:
+        - /url: curriculum/
+      - text: ", but, so that you receive announcements and more, best to"
+      - link "take the course via edX" [ref=e314] [cursor=pointer]:
+        - /url: https://cs50.edx.org/ap
+      - text: (for free) instead! To receive AP credit for this course, be sure to
+      - link "make arrangements" [ref=e315] [cursor=pointer]:
+        - /url: "#about"
+      - text: with your school in advance.
+    - group [ref=e316]:
+      - generic "What is CS50?" [ref=e317] [cursor=pointer]
+    - heading "Teachers" [level=3] [ref=e318]:
+      - link "Teachers" [ref=e319] [cursor=pointer]:
+        - /url: "#teachers"
+    - paragraph [ref=e320]: "If you’d like to teach CS50 AP at your school:"
+    - list [ref=e321]:
+      - listitem [ref=e322]:
+        - text: Here’s the
+        - link "teacher handbook" [ref=e325] [cursor=pointer]:
+          - /url: https://cs50.tf/ap/2024/
+        - text: .
+      - listitem [ref=e326]:
+        - text: Here’s the
+        - link "curriculum" [ref=e329] [cursor=pointer]:
+          - /url: curriculum/
+        - text: .
+      - listitem [ref=e330]:
+        - link "Sign up for a GitHub account" [ref=e333] [cursor=pointer]:
+          - /url: https://github.com/join
+        - text: (for free), if you don’t have one already.
+      - listitem [ref=e334]:
+        - text: For access to lesson plans (i.e., section materials) and sample solutions, submit the form at
+        - link "cs50.harvard.edu/teach" [ref=e337] [cursor=pointer]:
+          - /url: https://cs50.harvard.edu/teach
+        - text: .
+      - listitem [ref=e338]:
+        - text: Watch the
+        - link "CS50 Educator Workshop 2022" [ref=e341] [cursor=pointer]:
+          - /url: workshop/
+        - text: ", if you didn’t attend in person."
+      - listitem [ref=e342]:
+        - text: Subscribe to
+        - list [ref=e345]:
+          - listitem [ref=e346]:
+            - link "ap@lists.cs50.harvard.edu" [ref=e349] [cursor=pointer]:
+              - /url: https://lists.cs50.harvard.edu/postorius/lists/ap.lists.cs50.harvard.edu/
+            - text: if teaching CS50 AP, and/or
+          - listitem [ref=e350]:
+            - link "teachers@lists.cs50.harvard.edu" [ref=e353] [cursor=pointer]:
+              - /url: https://lists.cs50.harvard.edu/postorius/lists/teachers.lists.cs50.harvard.edu/
+            - text: if teaching any of CS50’s courses.
+      - listitem [ref=e354]:
+        - text: Sign into and familiarize yourself with
+        - link "Visual Studio for CS50" [ref=e357] [cursor=pointer]:
+          - /url: https://code.cs50.io
+        - text: ", CS50’s new IDE in collaboration with our friends at GitHub."
+      - listitem [ref=e358]:
+        - text: Email
+        - link "ap@cs50.harvard.edu" [ref=e361] [cursor=pointer]:
+          - /url: mailto:ap@cs50.harvard.edu
+        - text: with any questions!
+    - group [ref=e362]:
+      - generic "What is CS50?" [ref=e363] [cursor=pointer]

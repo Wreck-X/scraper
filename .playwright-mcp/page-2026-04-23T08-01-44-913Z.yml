@@ -1,0 +1,84 @@
+- generic [ref=e3]:
+  - generic [ref=e5]:
+    - link "MIT OpenCourseWare" [ref=e8] [cursor=pointer]:
+      - /url: /
+      - img "MIT OpenCourseWare" [ref=e9]
+    - generic [ref=e10]:
+      - link "Give Now - Donate to MIT OpenCourseWare" [ref=e11] [cursor=pointer]:
+        - /url: https://giving.mit.edu/give/to/ocw/?utm_source=ocw&utm_medium=homepage_banner&utm_campaign=nextgen_home
+        - generic [ref=e12]: GIVE NOW
+      - link "about ocw" [ref=e13] [cursor=pointer]:
+        - /url: /about
+      - link "help & faqs" [ref=e14] [cursor=pointer]:
+        - /url: https://mitocw.zendesk.com/hc/en-us
+      - link "contact us" [ref=e15] [cursor=pointer]:
+        - /url: https://mitocw.zendesk.com/hc/en-us/requests/new
+  - main [ref=e17]:
+    - generic [ref=e22]:
+      - generic [ref=e25]:
+        - heading "Explore OpenCourseWare" [level=1] [ref=e26]
+        - generic [ref=e27]: Search for courses, materials & teaching resources
+        - search [ref=e30]:
+          - searchbox "Search OpenCourseWare" [ref=e31]
+          - button "Search" [ref=e32] [cursor=pointer]
+      - generic [ref=e33]:
+        - generic [ref=e34]:
+          - generic [ref=e35]:
+            - generic [ref=e36]:
+              - text: Filters
+              - button "Clear All" [ref=e37] [cursor=pointer]
+            - generic [ref=e38]:
+              - generic [ref=e39]: Electrical Engineering and Computer Science
+              - button "clear filter" [ref=e40] [cursor=pointer]:
+                - generic [ref=e41]: close
+          - generic [ref=e42]:
+            - button "Departments" [expanded] [ref=e43] [cursor=pointer]:
+              - text: Departments
+              - generic [ref=e44]: arrow_drop_down
+            - generic [ref=e45]:
+              - textbox "Search Departments" [ref=e46]
+              - generic [ref=e47]: search
+            - generic [ref=e49] [cursor=pointer]:
+              - checkbox "Electrical Engineering and Compu…" [checked] [ref=e50]
+              - generic [ref=e51]:
+                - generic [ref=e53]: Electrical Engineering and Compu…
+                - generic [ref=e54]: "0"
+          - generic [ref=e56]:
+            - img "MIT Open Learning" [ref=e57]
+            - link "Accessibility" [ref=e59] [cursor=pointer]:
+              - /url: https://accessibility.mit.edu
+            - link "Creative Commons License" [ref=e61] [cursor=pointer]:
+              - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+            - link "Terms and Conditions" [ref=e63] [cursor=pointer]:
+              - /url: /pages/privacy-and-terms-of-use/
+            - generic [ref=e64]: © 2001–2026 Massachusetts Institute of Technology
+        - generic [ref=e65]:
+          - list [ref=e67]:
+            - listitem [ref=e68]:
+              - button "Courses" [ref=e69] [cursor=pointer]
+            - listitem [ref=e70]:
+              - button "Resources" [ref=e71] [cursor=pointer]
+            - listitem [ref=e72]
+            - listitem [ref=e73]:
+              - generic [ref=e74]: Sort by
+              - combobox "Sort by" [ref=e75]:
+                - option "Relevance"
+                - 'option "MIT course #" [selected]'
+                - option "Date"
+            - generic [ref=e76]:
+              - button "show detailed results" [ref=e77] [cursor=pointer]:
+                - img [ref=e78]
+              - button "show compact results" [ref=e79] [cursor=pointer]:
+                - img [ref=e80]
+          - feed "OpenCourseWare Search Results" [ref=e82]:
+            - generic [ref=e83]:
+              - img "Loading..." [ref=e87]
+              - img "Loading..." [ref=e91]
+              - img "Loading..." [ref=e95]
+              - img "Loading..." [ref=e99]
+              - img "Loading..." [ref=e103]
+              - img "Loading..." [ref=e107]
+              - img "Loading..." [ref=e111]
+              - img "Loading..." [ref=e115]
+              - img "Loading..." [ref=e119]
+              - img "Loading..." [ref=e123]

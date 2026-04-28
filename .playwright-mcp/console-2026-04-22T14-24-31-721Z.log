@@ -1,0 +1,8 @@
+[     953ms] [WARNING] WARNING: cdn.mathjax.org has been retired. Check https://www.mathjax.org/cdn-shutting-down/ for migration tips. @ https://cdn.mathjax.org/mathjax/2.6-latest/MathJax.js:31
+[     965ms] ReferenceError: MathJax is not defined
+    at HTMLDocument.<anonymous> (http://tasks.illustrativemathematics.org/assets/modules/tasks-mathjax-render-526c806b6953e7eb3c17aa991d8ff2a4.js:1:568)
+    at u (http://tasks.illustrativemathematics.org/assets/wondersauce-af054a6e6e0e9320b507f15186de0306.js:2:5121)
+    at Object.fireWith [as resolveWith] (http://tasks.illustrativemathematics.org/assets/wondersauce-af054a6e6e0e9320b507f15186de0306.js:2:5938)
+    at st.ready (http://tasks.illustrativemathematics.org/assets/wondersauce-af054a6e6e0e9320b507f15186de0306.js:2:7798)
+    at HTMLDocument.r (http://tasks.illustrativemathematics.org/assets/wondersauce-af054a6e6e0e9320b507f15186de0306.js:1:1145)
+[    1928ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ https://bam.nr-data.net/1/7ce58f1848?a=1396941&v=1153.61ee9ba&to=d18MRhBXVFUARR1HA1dEC10MZ0pWCkNXUDlXXwxGB1ZMZhZDU1oCVUIGQU1MWUoOaFZRElVZDg%3D%3D&rst=1049&ref=http://tasks.illustrativemathematics.org/content-standards/8/EE/A/3/tasks/476&qt=4&ap=682&be=922&fe=1044&dc=952&perf=%7B%22timing%22:%7B%22of%22:1776867871723,%22n%22:0,%22f%22:306,%22dn%22:307,%22dne%22:313,%22c%22:313,%22ce%22:610,%22rq%22:610,%22rp%22:910,%22rpe%22:912,%22dl%22:917,%22di%22:952,%22ds%22:952,%22de%22:962,%22dc%22:1045,%22l%22:1045,%22le%22:1045%7D,%22navigation%22:%7B%7D%7D&fp=976&fcp=976&jsonp=NREUM.setToken:0

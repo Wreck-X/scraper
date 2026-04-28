@@ -1,0 +1,17 @@
+[    5336ms] [INFO] %ciframe-resizer v5.5.9 (GPLv3) font-weight: bold; @ https://cs50.harvard.edu/x/assets/@iframe-resizer/parent/index.umd.js?1776635241:19
+[    5337ms] [WARNING] iframeResizer(Parent) [1mGPLv3 License Version[m
+
+This version of [3miframe-resizer[m is being used under the terms of the [1mGPL V3[m license. This license allows you to use [3miframe-resizer[m in Open Source projects, but it requires your project to be public, provide attribution and be licensed under version 3 or later of the GNU General Public License.
+
+If you are using this library in a non-open source project or website, you will need to purchase a low cost one time commercial license.
+
+For more information visit [4mhttps://iframe-resizer.com/pricing[m. @ https://cs50.harvard.edu/x/assets/@iframe-resizer/parent/index.umd.js?1776635241:19
+[    5381ms] [WARNING] Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('https://cs50.harvard.edu'). @ https://cs50.harvard.edu/x/assets/@iframe-resizer/parent/index.umd.js?1776635241:19
+[   11214ms] [WARNING] [31;1mNo response from iframe[m
+
+The iframe ([3miFrameResizer0[m) has not responded within 5 seconds. Check [1m@iframe-resizer/child[m package has been loaded in the iframe.
+
+The [1mcheckOrigin[m option is currently enabled. If the iframe redirects away from [3mhttps://www.youtube.com[m, then the connection to the iframe may be blocked by the browser. To disable this option, set [1mcheckOrigin[m to [34;1mfalse[m or an array of allowed origins. See [4mhttps://iframe-resizer.com/checkorigin[m for more information.
+
+This message can be ignored if everything is working, or you can set the [1mwarningTimeout[m option to a higher value or zero to suppress this warning.
+ @ https://cs50.harvard.edu/x/assets/@iframe-resizer/parent/index.umd.js?1776635241:19

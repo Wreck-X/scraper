@@ -1,0 +1,559 @@
+- generic [active] [ref=e1]:
+  - alert [ref=e2]:
+    - button "Close" [ref=e3] [cursor=pointer]
+    - paragraph [ref=e4]:
+      - text: This is CS50x 2026.
+      - img "🎉" [ref=e5]
+      - text: Curious how your 2025 work counts toward the 2026 course? See our
+      - link "FAQs" [ref=e6] [cursor=pointer]:
+        - /url: faqs/#if-i-started-cs50x-before-this-calendar-year-can-i-resume
+      - text: if you started in 2025 or earlier. Interested in
+      - link "a verified certificate, a professional certificate, or transfer credit and accreditation" [ref=e7] [cursor=pointer]:
+        - /url: "#how-to-take-this-course"
+      - text: "?"
+  - generic [ref=e9]:
+    - complementary [ref=e10]:
+      - generic [ref=e11]:
+        - heading "This is CS50" [level=1] [ref=e12]:
+          - link "This is CS50" [ref=e13] [cursor=pointer]:
+            - /url: .
+        - heading "CS50’s Introduction to Computer Science" [level=2] [ref=e14]
+        - paragraph [ref=e15]: OpenCourseWare
+        - paragraph [ref=e16]:
+          - link "Donate" [ref=e17] [cursor=pointer]:
+            - /url: https://cs50.harvard.edu/donate
+            - text: Donate
+            - generic [ref=e18]: 
+        - paragraph [ref=e19]:
+          - link "David J. Malan" [ref=e20] [cursor=pointer]:
+            - /url: https://cs.harvard.edu/malan/
+          - link "malan@harvard.edu" [ref=e21] [cursor=pointer]:
+            - /url: mailto:malan@harvard.edu
+          - link "Facebook" [ref=e22] [cursor=pointer]:
+            - /url: https://www.facebook.com/dmalan
+            - generic [ref=e23]: 
+            - generic [ref=e24]: Facebook
+          - link "GitHub" [ref=e25] [cursor=pointer]:
+            - /url: https://github.com/dmalan
+            - generic [ref=e26]: 
+            - generic [ref=e27]: GitHub
+          - link "Instagram" [ref=e28] [cursor=pointer]:
+            - /url: https://www.instagram.com/davidjmalan/
+            - generic [ref=e29]: 
+            - generic [ref=e30]: Instagram
+          - link "LinkedIn" [ref=e31] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/malan/
+            - generic [ref=e32]: 
+            - generic [ref=e33]: LinkedIn
+          - link "Reddit" [ref=e34] [cursor=pointer]:
+            - /url: https://www.reddit.com/user/davidjmalan
+            - generic [ref=e35]: 
+            - generic [ref=e36]: Reddit
+          - link "Threads" [ref=e37] [cursor=pointer]:
+            - /url: https://www.threads.net/@davidjmalan
+            - generic [ref=e38]: 
+            - generic [ref=e39]: Threads
+          - link "Twitter" [ref=e40] [cursor=pointer]:
+            - /url: https://twitter.com/davidjmalan
+            - generic [ref=e41]: 
+            - generic [ref=e42]: Twitter
+      - navigation [ref=e43]:
+        - separator [ref=e44]
+        - list [ref=e45]:
+          - listitem [ref=e46]:
+            - generic [ref=e48]: 
+            - link " CS50x Puzzle Day" [ref=e49] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/x/puzzles/
+              - generic [ref=e50]: 
+              - text: CS50x Puzzle Day
+          - listitem [ref=e51]:
+            - generic [ref=e53]: 
+            - link " Zoom Meetings" [ref=e54] [cursor=pointer]:
+              - /url: zoom/
+              - generic [ref=e55]: 
+              - text: Zoom Meetings
+        - separator [ref=e56]
+        - list [ref=e57]:
+          - listitem [ref=e58]:
+            - generic [ref=e60]: 
+            - link " CS50.ai" [ref=e61] [cursor=pointer]:
+              - /url: https://cs50.ai/
+              - generic [ref=e62]: 
+              - text: CS50.ai
+          - listitem [ref=e63]:
+            - generic [ref=e65]: 
+            - link " Ed Discussion" [ref=e66] [cursor=pointer]:
+              - /url: https://cs50.edx.org/ed
+              - generic [ref=e67]: 
+              - text: Ed Discussion
+            - text: for Q&A
+          - listitem [ref=e68]:
+            - generic [ref=e70]: 
+            - link " Visual Studio Code" [ref=e71] [cursor=pointer]:
+              - /url: https://cs50.dev/
+              - generic [ref=e72]: 
+              - text: Visual Studio Code
+        - separator [ref=e73]
+        - list [ref=e74]:
+          - listitem [ref=e75]:
+            - generic [ref=e77]: 
+            - link "CS50 Educator Workshop" [ref=e78] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/workshop/
+          - listitem [ref=e79]:
+            - generic [ref=e81]: 
+            - link "Gallery of Final Projects" [ref=e82] [cursor=pointer]:
+              - /url: gallery/
+              - text: Gallery of Final Projects
+              - img [ref=e84]
+        - separator [ref=e85]
+        - list [ref=e86]:
+          - listitem [ref=e87]:
+            - generic [ref=e89]: 
+            - link "Week 0" [ref=e90] [cursor=pointer]:
+              - /url: weeks/0/
+            - text: Scratch
+          - listitem [ref=e91]:
+            - generic [ref=e93]: 
+            - link "Week 1" [ref=e94] [cursor=pointer]:
+              - /url: weeks/1/
+            - text: C
+          - listitem [ref=e95]:
+            - generic [ref=e97]: 
+            - link "Week 2" [ref=e98] [cursor=pointer]:
+              - /url: weeks/2/
+            - text: Arrays
+          - listitem [ref=e99]:
+            - generic [ref=e101]: 
+            - link "Week 3" [ref=e102] [cursor=pointer]:
+              - /url: weeks/3/
+            - text: Algorithms
+          - listitem [ref=e103]:
+            - generic [ref=e105]: 
+            - link "Week 4" [ref=e106] [cursor=pointer]:
+              - /url: weeks/4/
+            - text: Memory
+          - listitem [ref=e107]:
+            - generic [ref=e109]: 
+            - link "Week 5" [ref=e110] [cursor=pointer]:
+              - /url: weeks/5/
+            - text: Data Structures
+          - listitem [ref=e111]:
+            - generic [ref=e113]: 
+            - link "Week 6" [ref=e114] [cursor=pointer]:
+              - /url: weeks/6/
+            - text: Python
+          - listitem [ref=e115]:
+            - generic [ref=e117]: 
+            - link "Week 7" [ref=e118] [cursor=pointer]:
+              - /url: weeks/7/
+            - text: SQL
+          - listitem [ref=e119]:
+            - generic [ref=e121]: 
+            - link "Artificial Intelligence" [ref=e122] [cursor=pointer]:
+              - /url: weeks/ai/
+          - listitem [ref=e123]:
+            - generic [ref=e125]: 
+            - link "Week 8" [ref=e126] [cursor=pointer]:
+              - /url: weeks/8/
+            - text: HTML, CSS, JavaScript
+          - listitem [ref=e127]:
+            - generic [ref=e129]: 
+            - link "Week 9" [ref=e130] [cursor=pointer]:
+              - /url: weeks/9/
+            - text: Flask
+          - listitem [ref=e131]:
+            - generic [ref=e133]: 
+            - link "Week 10" [ref=e134] [cursor=pointer]:
+              - /url: weeks/10/
+            - text: The End
+        - list [ref=e135]:
+          - listitem [ref=e136]:
+            - generic [ref=e138]: 
+            - link " Additional Practice" [ref=e139] [cursor=pointer]:
+              - /url: practice/
+              - generic [ref=e140]: 
+              - text: Additional Practice
+        - separator [ref=e141]
+        - list [ref=e142]:
+          - listitem [ref=e143]:
+            - generic [ref=e145]: 
+            - link "Final Project" [ref=e146] [cursor=pointer]:
+              - /url: project/
+          - listitem [ref=e147]:
+            - generic [ref=e149]: 
+            - link "Gallery of Final Projects" [ref=e150] [cursor=pointer]:
+              - /url: gallery/
+              - text: Gallery of Final Projects
+              - img [ref=e152]
+          - listitem [ref=e153]:
+            - generic [ref=e155]: 
+            - link "Seminars" [ref=e156] [cursor=pointer]:
+              - /url: seminars/
+          - listitem:
+            - generic [ref=e158]: 
+        - separator [ref=e159]
+        - list [ref=e160]:
+          - listitem [ref=e161]:
+            - generic [ref=e163]: 
+            - link "Academic Honesty" [ref=e164] [cursor=pointer]:
+              - /url: honesty/
+          - listitem [ref=e165]:
+            - generic [ref=e167]: 
+            - link "CS50 Certificate" [ref=e168] [cursor=pointer]:
+              - /url: certificate/
+          - listitem [ref=e169]:
+            - generic [ref=e171]: 
+            - link "FAQs" [ref=e172] [cursor=pointer]:
+              - /url: faqs/
+          - listitem [ref=e173]:
+            - generic [ref=e175]: 
+            - link "Gradebook" [ref=e176] [cursor=pointer]:
+              - /url: https://cs50.me/cs50x
+          - listitem [ref=e177]:
+            - generic [ref=e179]: 
+            - link "Staff" [ref=e180] [cursor=pointer]:
+              - /url: staff/
+          - listitem [ref=e181]:
+            - generic [ref=e183]: 
+            - link "Syllabus" [ref=e184] [cursor=pointer]:
+              - /url: syllabus/
+        - separator [ref=e185]
+        - list [ref=e186]:
+          - listitem [ref=e187]:
+            - generic [ref=e189]: 
+            - link "Apple TV" [ref=e190] [cursor=pointer]:
+              - /url: https://apps.apple.com/us/app/cs50/id1631064453
+          - listitem [ref=e191]:
+            - generic [ref=e193]: 
+            - link "edX" [ref=e194] [cursor=pointer]:
+              - /url: https://cs50.edx.org/
+          - listitem:
+            - generic [ref=e196]: 
+          - listitem [ref=e197]:
+            - generic [ref=e199]: 
+            - link "Google TV" [ref=e200] [cursor=pointer]:
+              - /url: https://play.google.com/store/apps/details?id=edu.harvard.cs50.googletv
+          - listitem [ref=e201]:
+            - generic [ref=e203]: 
+            - link "Harvard Extension School" [ref=e204] [cursor=pointer]:
+              - /url: https://web.dce.harvard.edu/extension/csci/e/50
+          - listitem:
+            - generic [ref=e206]: 
+          - listitem [ref=e207]:
+            - generic [ref=e209]: 
+            - link "Harvard Summer School" [ref=e210] [cursor=pointer]:
+              - /url: https://web.dce.harvard.edu/summer/csci/s/50
+          - listitem [ref=e211]:
+            - generic [ref=e213]: 
+            - link "Roku new" [ref=e214] [cursor=pointer]:
+              - /url: https://channelstore.roku.com/details/e338f60adfb133abc19eac2da9e5c505:40cee2a1909355bc4496086c8fa4a86f/cs50
+              - text: Roku
+              - generic [ref=e215]: new
+          - listitem [ref=e216]:
+            - generic [ref=e218]: 
+            - link "YouTube" [ref=e219] [cursor=pointer]:
+              - /url: https://www.youtube.com/playlist?list=PLhQjrBD2T380hlTqAU8HfvVepCcjCqTg6
+        - separator [ref=e220]
+        - list [ref=e221]:
+          - listitem [ref=e222]:
+            - generic [ref=e224]: 
+            - link "Manual Pages" [ref=e225] [cursor=pointer]:
+              - /url: https://manual.cs50.io/
+          - listitem [ref=e226]:
+            - generic [ref=e228]: 
+            - link "Style Guide" [ref=e229] [cursor=pointer]:
+              - /url: https://cs50.readthedocs.io/style/c/
+        - separator [ref=e230]
+        - list [ref=e231]:
+          - listitem [ref=e232]:
+            - generic [ref=e234]: 
+            - link "Status Page" [ref=e235] [cursor=pointer]:
+              - /url: https://cs50.statuspage.io/
+        - separator [ref=e236]
+        - list [ref=e237]:
+          - listitem [ref=e238]:
+            - generic [ref=e240]: 
+            - link "Communities" [ref=e241] [cursor=pointer]:
+              - /url: communities/
+              - strong [ref=e242]: Communities
+          - listitem [ref=e243]:
+            - generic [ref=e245]: 
+            - link "Bluesky" [ref=e246] [cursor=pointer]:
+              - /url: https://bsky.app/profile/cs50.harvard.edu
+          - listitem [ref=e247]:
+            - generic [ref=e249]: 
+            - link "Clubhouse" [ref=e250] [cursor=pointer]:
+              - /url: https://www.clubhouse.com/club/cs50
+          - listitem [ref=e251]:
+            - generic [ref=e253]: 
+            - link "Discord" [ref=e254] [cursor=pointer]:
+              - /url: https://discord.gg/cs50
+            - generic [ref=e255]: Q&A
+          - listitem [ref=e256]:
+            - generic [ref=e258]: 
+            - link "Ed" [ref=e259] [cursor=pointer]:
+              - /url: https://cs50.edx.org/ed
+            - generic [ref=e260]: Q&A
+          - listitem [ref=e261]:
+            - generic [ref=e263]: 
+            - link "Facebook Group" [ref=e264] [cursor=pointer]:
+              - /url: https://www.facebook.com/groups/cs50/
+            - generic [ref=e265]: Q&A
+          - listitem [ref=e266]:
+            - generic [ref=e268]: 
+            - link "Facebook Page" [ref=e269] [cursor=pointer]:
+              - /url: https://www.facebook.com/cs50/
+          - listitem [ref=e270]:
+            - generic [ref=e272]: 
+            - link "GitHub" [ref=e273] [cursor=pointer]:
+              - /url: https://github.com/cs50
+          - listitem [ref=e274]:
+            - generic [ref=e276]: 
+            - link "Gitter" [ref=e277] [cursor=pointer]:
+              - /url: https://gitter.im/cs50/x
+            - generic [ref=e278]: Q&A
+          - listitem [ref=e279]:
+            - generic [ref=e281]: 
+            - link "Instagram" [ref=e282] [cursor=pointer]:
+              - /url: https://instagram.com/cs50
+          - listitem [ref=e283]:
+            - generic [ref=e285]: 
+            - link "LinkedIn Group" [ref=e286] [cursor=pointer]:
+              - /url: https://www.linkedin.com/groups/7437240/
+          - listitem [ref=e287]:
+            - generic [ref=e289]: 
+            - link "LinkedIn Page" [ref=e290] [cursor=pointer]:
+              - /url: https://www.linkedin.com/school/CS50/
+          - listitem [ref=e291]:
+            - generic [ref=e293]: 
+            - link "Medium" [ref=e294] [cursor=pointer]:
+              - /url: https://cs50.medium.com/
+          - listitem [ref=e295]:
+            - generic [ref=e297]: 
+            - link "Quora" [ref=e298] [cursor=pointer]:
+              - /url: https://www.quora.com/topic/CS50
+          - listitem [ref=e299]:
+            - generic [ref=e301]: 
+            - link "Reddit" [ref=e302] [cursor=pointer]:
+              - /url: https://www.reddit.com/r/cs50/
+            - generic [ref=e303]: Q&A
+          - listitem [ref=e304]:
+            - generic [ref=e306]: 
+            - link "Slack" [ref=e307] [cursor=pointer]:
+              - /url: https://cs50.edx.org/slack
+            - generic [ref=e308]: Q&A
+          - listitem [ref=e309]:
+            - generic [ref=e311]: 
+            - link "Snapchat" [ref=e312] [cursor=pointer]:
+              - /url: https://www.snapchat.com/add/cs50
+          - listitem [ref=e313]:
+            - generic [ref=e315]: 
+            - link "SoundCloud" [ref=e316] [cursor=pointer]:
+              - /url: https://soundcloud.com/cs50
+          - listitem [ref=e317]:
+            - generic [ref=e319]: 
+            - link "Stack Exchange" [ref=e320] [cursor=pointer]:
+              - /url: https://cs50.stackexchange.com/
+            - generic [ref=e321]: Q&A
+          - listitem [ref=e322]:
+            - generic [ref=e324]: 
+            - link "Telegram" [ref=e325] [cursor=pointer]:
+              - /url: https://t.me/cs50x
+          - listitem [ref=e326]:
+            - generic [ref=e328]: 
+            - link "TikTok" [ref=e329] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@cs50
+          - listitem [ref=e330]:
+            - generic [ref=e332]: 
+            - link "Threads" [ref=e333] [cursor=pointer]:
+              - /url: https://www.threads.net/@cs50
+          - listitem [ref=e334]:
+            - generic [ref=e336]: 
+            - link "X Account" [ref=e337] [cursor=pointer]:
+              - /url: https://x.com/cs50
+          - listitem [ref=e338]:
+            - generic [ref=e340]: 
+            - link "X Community" [ref=e341] [cursor=pointer]:
+              - /url: https://x.com/i/communities/1722308663522594923
+          - listitem [ref=e342]:
+            - generic [ref=e344]: 
+            - link "YouTube" [ref=e345] [cursor=pointer]:
+              - /url: https://www.youtube.com/subscription_center?add_user=cs50tv
+        - separator [ref=e346]
+        - list [ref=e347]:
+          - listitem [ref=e348]:
+            - generic [ref=e350]: 
+            - link "Courses" [ref=e351] [cursor=pointer]:
+              - /url: courses/
+              - strong [ref=e352]: Courses
+          - listitem [ref=e353]:
+            - generic [ref=e355]: 
+            - link "CS50x" [ref=e356] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/x
+          - listitem [ref=e357]:
+            - generic [ref=e359]: 
+            - link "CS50 2D" [ref=e360] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/games
+          - listitem [ref=e361]:
+            - generic [ref=e363]: 
+            - link "CS50 AI" [ref=e364] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/ai
+          - listitem [ref=e365]:
+            - generic [ref=e367]: 
+            - link "CS50 Business" [ref=e368] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/business
+          - listitem [ref=e369]:
+            - generic [ref=e371]: 
+            - link "CS50 Cybersecurity" [ref=e372] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/cybersecurity
+          - listitem [ref=e373]:
+            - generic [ref=e375]: 
+            - link "CS50 for Lawyers" [ref=e376] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/law
+          - listitem [ref=e377]:
+            - generic [ref=e379]: 
+            - link "CS50 Python" [ref=e380] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/python
+          - listitem [ref=e381]:
+            - generic [ref=e383]: 
+            - link "CS50 R" [ref=e384] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/r
+          - listitem [ref=e385]:
+            - generic [ref=e387]: 
+            - link "CS50 Scratch" [ref=e388] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/scratch
+          - listitem [ref=e389]:
+            - generic [ref=e391]: 
+            - link "CS50 SQL" [ref=e392] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/sql
+          - listitem [ref=e393]:
+            - generic [ref=e395]: 
+            - link "CS50 Web" [ref=e396] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/web
+        - separator [ref=e397]
+        - paragraph [ref=e398]:
+          - link "Harvard Shop" [ref=e399] [cursor=pointer]:
+            - /url: https://cs50.harvardshop.com/
+            - img "Harvard Shop" [ref=e400]
+        - separator [ref=e401]
+        - paragraph [ref=e402]:
+          - link " License" [ref=e403] [cursor=pointer]:
+            - /url: license/
+            - generic [ref=e404]: 
+            - text: License
+    - main [ref=e405]:
+      - heading "Welcome" [level=1] [ref=e406]:
+        - link "Welcome" [ref=e407] [cursor=pointer]:
+          - /url: "#welcome"
+      - paragraph [ref=e408]: This is CS50, Harvard University’s introduction to the intellectual enterprises of computer science and the art of programming, for concentrators and non-concentrators alike, with or without prior programming experience. (Two thirds of CS50 students have never taken CS before.) This course teaches you how to solve problems, both with and without code, with an emphasis on correctness, design, and style. Topics include computational thinking, abstraction, algorithms, data structures, and computer science more generally. Problem sets inspired by the arts, humanities, social sciences, and sciences. More than teach you how to program in one language, this course teaches you how to program fundamentally and how to teach yourself new languages ultimately. The course starts with a traditional but omnipresent language called C that underlies today’s newer languages, via which you’ll learn not only about functions, variables, conditionals, loops, and more, but also about how computers themselves work underneath the hood, memory and all. The course then transitions to Python, a higher-level language that you’ll understand all the more because of C. Toward term’s end, the course introduces SQL, via which you can store data in databases, along with HTML, CSS, and JavaScript, via which you can create web and mobile apps alike. Course culminates in a final project.
+      - group [ref=e409]:
+        - generic "Watch an introduction" [ref=e410] [cursor=pointer]
+      - heading "How to Take this Course" [level=2] [ref=e411]:
+        - link "How to Take this Course" [ref=e412] [cursor=pointer]:
+          - /url: "#how-to-take-this-course"
+      - paragraph [ref=e413]:
+        - text: Even if you are not a student at Harvard, you are welcome to “take” this course for free via this OpenCourseWare by working your way through the course’s eleven
+        - link "weeks" [ref=e414] [cursor=pointer]:
+          - /url: weeks/
+        - text: "of material. For each week, follow this workflow:"
+      - document [ref=e416]:
+        - generic [ref=e418]:
+          - generic [ref=e425]:
+            - paragraph [ref=e431]: recommended
+            - paragraph [ref=e437]: recommended
+          - generic [ref=e438]:
+            - paragraph [ref=e445]: Watch Lecture
+            - paragraph [ref=e452]: Watch Section
+            - paragraph [ref=e459]: Submit Problem Set
+            - paragraph [ref=e466]: Watch Shorts
+      - paragraph [ref=e467]:
+        - text: And then submit the course’s
+        - link "final project" [ref=e468] [cursor=pointer]:
+          - /url: project/
+        - text: .
+      - paragraph [ref=e469]:
+        - text: To submit the course’s
+        - link "problem sets" [ref=e470] [cursor=pointer]:
+          - /url: psets/
+        - text: and
+        - link "final project" [ref=e471] [cursor=pointer]:
+          - /url: project/
+        - text: for feedback, be sure to
+        - link "create an edX account" [ref=e472] [cursor=pointer]:
+          - /url: https://courses.edx.org/register
+        - text: ", if you haven’t already. Ask questions along the way via any of the course’s"
+        - link "communities" [ref=e473] [cursor=pointer]:
+          - /url: communities/
+        - text: "!"
+      - list [ref=e474]:
+        - listitem [ref=e475]:
+          - generic [ref=e477]: 
+          - text: If interested in a
+          - link "verified certificate" [ref=e478] [cursor=pointer]:
+            - /url: https://www.edx.org/verified-certificate
+          - text: from
+          - link "edX" [ref=e479] [cursor=pointer]:
+            - /url: https://www.edx.org/
+          - text: ", enroll at"
+          - link "cs50.edx.org" [ref=e480] [cursor=pointer]:
+            - /url: https://cs50.edx.org/
+          - text: instead.
+        - listitem [ref=e481]:
+          - generic [ref=e483]: 
+          - text: If interested in a professional certificate from
+          - link "edX" [ref=e484] [cursor=pointer]:
+            - /url: https://www.edx.org/
+          - list [ref=e485]:
+            - listitem [ref=e486]:
+              - generic [ref=e488]: 
+              - text: in web development, enroll at
+              - link "cs50.edx.org/programs/web" [ref=e489] [cursor=pointer]:
+                - /url: https://cs50.edx.org/programs/web
+              - text: instead.
+            - listitem [ref=e490]:
+              - generic [ref=e492]: 
+              - text: in artificial intelligence, enroll at
+              - link "cs50.edx.org/programs/ai" [ref=e493] [cursor=pointer]:
+                - /url: https://cs50.edx.org/programs/ai
+              - text: instead.
+            - listitem [ref=e494]:
+              - generic [ref=e496]: 
+              - text: in Python programming, enroll at
+              - link "cs50.edx.org/programs/python" [ref=e497] [cursor=pointer]:
+                - /url: https://cs50.edx.org/programs/python
+              - text: instead.
+        - listitem [ref=e498]:
+          - generic [ref=e500]: 
+          - text: If interested in
+          - link "transfer credit and accreditation" [ref=e501] [cursor=pointer]:
+            - /url: https://extension.harvard.edu/for-students/student-policies-conduct/transfer-credits-accreditation/
+          - text: from
+          - link "Harvard Extension School" [ref=e502] [cursor=pointer]:
+            - /url: https://www.extension.harvard.edu/
+          - text: ", register at"
+          - link "web.dce.harvard.edu/extension/csci/e/50" [ref=e503] [cursor=pointer]:
+            - /url: https://web.dce.harvard.edu/extension/csci/e/50
+          - text: instead.
+        - listitem [ref=e504]:
+          - generic [ref=e506]: 
+          - text: If interested in
+          - link "transfer credit and accreditation" [ref=e507] [cursor=pointer]:
+            - /url: https://summer.harvard.edu/academic-opportunities-support/policies-and-regulations/academic-policies/transfer-credit-accreditation/
+          - text: from
+          - link "Harvard Summer School" [ref=e508] [cursor=pointer]:
+            - /url: https://www.summer.harvard.edu/
+          - text: ", register at"
+          - link "web.dce.harvard.edu/summer/csci/s/50" [ref=e509] [cursor=pointer]:
+            - /url: https://web.dce.harvard.edu/summer/csci/s/50
+          - text: instead.
+      - heading "How to Teach this Course" [level=2] [ref=e510]:
+        - link "How to Teach this Course" [ref=e511] [cursor=pointer]:
+          - /url: "#how-to-teach-this-course"
+      - paragraph [ref=e512]:
+        - text: If you are a teacher, you are welcome to adopt or adapt these materials for your own course, per the
+        - link "license" [ref=e513] [cursor=pointer]:
+          - /url: license/
+        - text: . Additionally, we encourage teachers to participate in the
+        - link "CS50 Educator Workshop" [ref=e514] [cursor=pointer]:
+          - /url: https://cs50.harvard.edu/workshop
+        - text: to learn more about CS50’s curriculum, technology, and pedagogy.

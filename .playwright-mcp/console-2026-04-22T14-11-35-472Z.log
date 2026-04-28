@@ -1,0 +1,9 @@
+[     906ms] [INFO] 19:41:36,377 cb.core.iam INFO  - cb.core.iam init() @ https://athena.collegeboard.org/2.2.4/cbw-widgets.min.js:0
+[     907ms] [INFO] 19:41:36,378 cb.core.protector INFO  - levity protector options in effect: 
+isProtectionEnabled : true
+protectionMode : regular
+protectionTimeoutInSecs : 10
+invisibleTimeoutEnforced : false
+ @ https://athena.collegeboard.org/2.2.4/cbw-widgets.min.js:0
+[     907ms] [INFO] 19:41:36,379 cb.core.protector INFO  - user is not logged in: protection disabled @ https://athena.collegeboard.org/2.2.4/cbw-widgets.min.js:0
+[    1007ms] [INFO] 19:41:36,479 cb.core.iam INFO  - levity AT: started media tracking @ https://athena.collegeboard.org/2.2.4/cbw-widgets.min.js:0

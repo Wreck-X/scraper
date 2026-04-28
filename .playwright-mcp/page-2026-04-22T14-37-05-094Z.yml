@@ -1,0 +1,469 @@
+- generic [active] [ref=e1]:
+  - alertdialog "Cookie Consent Prompt" [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - text: We use essential cookies to make our site work. With your consent, we may also use non-essential cookies to improve user experience and analyze website traffic. By clicking “Accept,” you agree to our website's cookie use as described in our
+        - button "Cookie Policy" [ref=e6] [cursor=pointer]
+        - text: . You can change your cookie settings at any time by clicking “
+        - button "Preferences" [ref=e7] [cursor=pointer]
+        - text: .”
+      - generic [ref=e8]:
+        - button "Preferences" [ref=e9] [cursor=pointer]
+        - button "Decline" [ref=e10] [cursor=pointer]
+        - button "Accept" [ref=e11] [cursor=pointer]
+  - generic [ref=e13]:
+    - banner [ref=e14]:
+      - generic [ref=e15]:
+        - link "Illustrative Mathematics K–12 Math" [ref=e17] [cursor=pointer]:
+          - /url: https://illustrativemathematics.org/
+          - img "Illustrative Mathematics K–12 Math" [ref=e18]
+        - generic [ref=e19]:
+          - navigation [ref=e20]:
+            - list [ref=e21]:
+              - listitem [ref=e22]:
+                - link "Curriculum 3" [ref=e23] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/math-curriculum/
+              - listitem [ref=e24]:
+                - link "Professional Learning 3" [ref=e25] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/professional-learning/
+              - listitem [ref=e26]:
+                - link "IM Experience 3" [ref=e27] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/im-experience/
+              - listitem [ref=e28]:
+                - link "Resources" [ref=e29] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/resource-hub/
+              - listitem [ref=e30]:
+                - link "Blog 3" [ref=e31] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.blog/
+              - listitem [ref=e32]:
+                - link "Schedule a Call" [ref=e33] [cursor=pointer]:
+                  - /url: https://calendly.com/product-support-2/schedule-a-call-with-illustrative-mathematics-team
+          - text: a
+    - generic [ref=e34]:
+      - generic [ref=e37]:
+        - article [ref=e39]:
+          - generic [ref=e40]:
+            - heading "No Results Found" [level=1] [ref=e41]
+            - paragraph [ref=e42]: The page you requested could not be found. Try refining your search, or use the navigation above to locate the post.
+        - generic [ref=e43]:
+          - search [ref=e45]:
+            - generic [ref=e46]:
+              - textbox "Search for:" [ref=e47]
+              - button "Search" [ref=e48] [cursor=pointer]
+          - generic [ref=e49]:
+            - heading "Recent Posts" [level=4] [ref=e50]
+            - list [ref=e51]:
+              - listitem [ref=e52]:
+                - link "Illustrative Mathematics® Welcomes MathTalk as a New IM Certified® Partner to Expand Early Math Learning Beyond the Classroom (opens in a new tab)" [ref=e53] [cursor=pointer]:
+                  - /url: https://knowim.org/mathtalk
+                  - text: Illustrative Mathematics® Welcomes MathTalk as a New IM Certified® Partner to Expand Early Math Learning Beyond the Classroom
+              - listitem [ref=e54]:
+                - link "Illustrative Mathematics Appoints Sally Mayes as Chief of Staff (opens in a new tab)" [ref=e55] [cursor=pointer]:
+                  - /url: https://illustratemath-newsroom.prgloo.com/news/illustrative-mathematicsr-im-appoints-sally-mayes-as-chief-of-staff
+                  - text: Illustrative Mathematics Appoints Sally Mayes as Chief of Staff
+              - listitem [ref=e56]:
+                - link "IM® 9–12 Math v.360 from Illustrative Mathematics® Earns All-Green EdReports Ratings, Completing IM® Math v.360’s All-Green Record Across K–12 (opens in a new tab)" [ref=e57] [cursor=pointer]:
+                  - /url: https://illustratemath-newsroom.prgloo.com/news/imr-912-math-v-360-from-illustrative-mathematicsr-earns-all-green-edreports-ratings-completing-imr-math-v-360s-all-green-record-across-k12
+                  - text: IM® 9–12 Math v.360 from Illustrative Mathematics® Earns All-Green EdReports Ratings, Completing IM® Math v.360’s All-Green Record Across K–12
+              - listitem [ref=e58]:
+                - link "K–4 STEAM Night draws hundreds for hands-on learning (opens in a new tab)" [ref=e59] [cursor=pointer]:
+                  - /url: https://localheadlinenews.com/k-4-steam-night-draws-hundreds-for-hands-on-learning/
+                  - text: K–4 STEAM Night draws hundreds for hands-on learning
+              - listitem [ref=e60]:
+                - link "Illustrative Mathematics® Announces TalkingPoints as Newest IM Certified® Partner (opens in a new tab)" [ref=e61] [cursor=pointer]:
+                  - /url: https://illustratemath-newsroom.prgloo.com/news/illustrative-mathematicsr-announces-talkingpoints-as-newest-im-certifiedr-partner
+                  - text: Illustrative Mathematics® Announces TalkingPoints as Newest IM Certified® Partner
+          - generic [ref=e62]:
+            - heading "Recent Comments" [level=4] [ref=e63]
+            - list
+          - generic [ref=e64]:
+            - heading "Archives" [level=4] [ref=e65]
+            - list [ref=e66]:
+              - listitem [ref=e67]:
+                - link "April 2026" [ref=e68] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2026/04/
+              - listitem [ref=e69]:
+                - link "March 2026" [ref=e70] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2026/03/
+              - listitem [ref=e71]:
+                - link "February 2026" [ref=e72] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2026/02/
+              - listitem [ref=e73]:
+                - link "January 2026" [ref=e74] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2026/01/
+              - listitem [ref=e75]:
+                - link "December 2025" [ref=e76] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2025/12/
+              - listitem [ref=e77]:
+                - link "November 2025" [ref=e78] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2025/11/
+              - listitem [ref=e79]:
+                - link "October 2025" [ref=e80] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2025/10/
+              - listitem [ref=e81]:
+                - link "September 2025" [ref=e82] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2025/09/
+              - listitem [ref=e83]:
+                - link "August 2025" [ref=e84] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2025/08/
+              - listitem [ref=e85]:
+                - link "July 2025" [ref=e86] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2025/07/
+              - listitem [ref=e87]:
+                - link "June 2025" [ref=e88] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2025/06/
+              - listitem [ref=e89]:
+                - link "May 2025" [ref=e90] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2025/05/
+              - listitem [ref=e91]:
+                - link "April 2025" [ref=e92] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2025/04/
+              - listitem [ref=e93]:
+                - link "March 2025" [ref=e94] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2025/03/
+              - listitem [ref=e95]:
+                - link "February 2025" [ref=e96] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2025/02/
+              - listitem [ref=e97]:
+                - link "December 2024" [ref=e98] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2024/12/
+              - listitem [ref=e99]:
+                - link "November 2024" [ref=e100] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2024/11/
+              - listitem [ref=e101]:
+                - link "July 2024" [ref=e102] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2024/07/
+              - listitem [ref=e103]:
+                - link "May 2024" [ref=e104] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2024/05/
+              - listitem [ref=e105]:
+                - link "March 2024" [ref=e106] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2024/03/
+              - listitem [ref=e107]:
+                - link "November 2023" [ref=e108] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2023/11/
+              - listitem [ref=e109]:
+                - link "October 2023" [ref=e110] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2023/10/
+              - listitem [ref=e111]:
+                - link "September 2023" [ref=e112] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2023/09/
+              - listitem [ref=e113]:
+                - link "August 2023" [ref=e114] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2023/08/
+              - listitem [ref=e115]:
+                - link "July 2023" [ref=e116] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2023/07/
+              - listitem [ref=e117]:
+                - link "June 2023" [ref=e118] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2023/06/
+              - listitem [ref=e119]:
+                - link "May 2023" [ref=e120] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2023/05/
+              - listitem [ref=e121]:
+                - link "April 2023" [ref=e122] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2023/04/
+              - listitem [ref=e123]:
+                - link "December 2022" [ref=e124] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2022/12/
+              - listitem [ref=e125]:
+                - link "October 2022" [ref=e126] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2022/10/
+              - listitem [ref=e127]:
+                - link "April 2022" [ref=e128] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2022/04/
+              - listitem [ref=e129]:
+                - link "March 2022" [ref=e130] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2022/03/
+              - listitem [ref=e131]:
+                - link "January 2022" [ref=e132] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2022/01/
+              - listitem [ref=e133]:
+                - link "December 2021" [ref=e134] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2021/12/
+              - listitem [ref=e135]:
+                - link "November 2021" [ref=e136] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2021/11/
+              - listitem [ref=e137]:
+                - link "September 2021" [ref=e138] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2021/09/
+              - listitem [ref=e139]:
+                - link "August 2021" [ref=e140] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2021/08/
+              - listitem [ref=e141]:
+                - link "July 2021" [ref=e142] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2021/07/
+              - listitem [ref=e143]:
+                - link "June 2021" [ref=e144] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2021/06/
+              - listitem [ref=e145]:
+                - link "April 2021" [ref=e146] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2021/04/
+              - listitem [ref=e147]:
+                - link "March 2021" [ref=e148] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2021/03/
+              - listitem [ref=e149]:
+                - link "February 2021" [ref=e150] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2021/02/
+              - listitem [ref=e151]:
+                - link "January 2021" [ref=e152] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2021/01/
+              - listitem [ref=e153]:
+                - link "December 2020" [ref=e154] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2020/12/
+              - listitem [ref=e155]:
+                - link "October 2020" [ref=e156] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2020/10/
+              - listitem [ref=e157]:
+                - link "September 2020" [ref=e158] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2020/09/
+              - listitem [ref=e159]:
+                - link "August 2020" [ref=e160] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2020/08/
+              - listitem [ref=e161]:
+                - link "July 2020" [ref=e162] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2020/07/
+              - listitem [ref=e163]:
+                - link "June 2020" [ref=e164] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2020/06/
+              - listitem [ref=e165]:
+                - link "May 2020" [ref=e166] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2020/05/
+              - listitem [ref=e167]:
+                - link "April 2020" [ref=e168] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2020/04/
+              - listitem [ref=e169]:
+                - link "March 2020" [ref=e170] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2020/03/
+              - listitem [ref=e171]:
+                - link "September 2019" [ref=e172] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2019/09/
+              - listitem [ref=e173]:
+                - link "July 2019" [ref=e174] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2019/07/
+              - listitem [ref=e175]:
+                - link "June 2019" [ref=e176] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2019/06/
+              - listitem [ref=e177]:
+                - link "April 2019" [ref=e178] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2019/04/
+              - listitem [ref=e179]:
+                - link "March 2019" [ref=e180] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2019/03/
+              - listitem [ref=e181]:
+                - link "January 2019" [ref=e182] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2019/01/
+              - listitem [ref=e183]:
+                - link "December 2018" [ref=e184] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2018/12/
+              - listitem [ref=e185]:
+                - link "September 2018" [ref=e186] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2018/09/
+              - listitem [ref=e187]:
+                - link "August 2018" [ref=e188] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2018/08/
+              - listitem [ref=e189]:
+                - link "July 2018" [ref=e190] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2018/07/
+              - listitem [ref=e191]:
+                - link "June 2018" [ref=e192] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2018/06/
+              - listitem [ref=e193]:
+                - link "April 2018" [ref=e194] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2018/04/
+              - listitem [ref=e195]:
+                - link "March 2018" [ref=e196] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2018/03/
+              - listitem [ref=e197]:
+                - link "January 2018" [ref=e198] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2018/01/
+              - listitem [ref=e199]:
+                - link "August 2017" [ref=e200] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2017/08/
+              - listitem [ref=e201]:
+                - link "June 2017" [ref=e202] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2017/06/
+              - listitem [ref=e203]:
+                - link "May 2017" [ref=e204] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/2017/05/
+          - generic [ref=e205]:
+            - heading "Categories" [level=4] [ref=e206]
+            - list [ref=e207]:
+              - listitem [ref=e208]:
+                - link "IM Certified Community Newsletter" [ref=e209] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/category/im-certified-community-newsletter/
+              - listitem [ref=e210]:
+                - link "IM Experience" [ref=e211] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/category/webinars/im-experience/
+              - listitem [ref=e212]:
+                - link "IM News" [ref=e213] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/category/im-news/
+              - listitem [ref=e214]:
+                - link "IMpact Featured News" [ref=e215] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/category/im-news/impact-news/
+              - listitem [ref=e216]:
+                - link "IMpact Story" [ref=e217] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/category/impact-story/
+              - listitem [ref=e218]:
+                - link "K–5 Series" [ref=e219] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/category/k-5-series/
+              - listitem [ref=e220]:
+                - link "K–5 Webinars" [ref=e221] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/category/webinars/k-5-webinars/
+              - listitem [ref=e222]:
+                - link "Webinars" [ref=e223] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/category/webinars/
+          - generic [ref=e224]:
+            - heading "Meta" [level=4] [ref=e225]
+            - list [ref=e226]:
+              - listitem [ref=e227]:
+                - link "Log in" [ref=e228] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/wp-login.php
+              - listitem [ref=e229]:
+                - link "Entries feed" [ref=e230] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/feed/
+              - listitem [ref=e231]:
+                - link "Comments feed" [ref=e232] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/comments/feed/
+              - listitem [ref=e233]:
+                - link "WordPress.org" [ref=e234] [cursor=pointer]:
+                  - /url: https://wordpress.org/
+      - contentinfo [ref=e235]:
+        - generic [ref=e236]:
+          - generic [ref=e238]:
+            - generic [ref=e239]:
+              - img "Illustrative Mathematics" [ref=e242]
+              - list [ref=e243]:
+                - listitem [ref=e244]:
+                  - link "" [ref=e245] [cursor=pointer]:
+                    - /url: https://www.facebook.com/illustratemath
+                - listitem [ref=e246]:
+                  - link "" [ref=e247] [cursor=pointer]:
+                    - /url: https://twitter.com/IllustrateMath
+                - listitem [ref=e248]:
+                  - link "" [ref=e249] [cursor=pointer]:
+                    - /url: https://www.pinterest.com/illustrativemathematics/pins/
+                - listitem [ref=e250]:
+                  - link "" [ref=e251] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/illustrative-mathematics/
+                - listitem [ref=e252]:
+                  - link "" [ref=e253] [cursor=pointer]:
+                    - /url: https://www.instagram.com/illustrativemathematics/
+                - listitem [ref=e254]:
+                  - link "" [ref=e255] [cursor=pointer]:
+                    - /url: https://illustrativemathematics.blog/
+              - link "Subscribe" [ref=e257] [cursor=pointer]:
+                - /url: https://illustrativemathematics.org/subscribe/
+              - paragraph [ref=e260]:
+                - emphasis [ref=e261]: to the IM blog and newsletter
+            - generic [ref=e262]:
+              - heading "Contact Us" [level=3] [ref=e265]
+              - generic [ref=e267]:
+                - generic [ref=e270]: 
+                - generic [ref=e271]:
+                  - heading "Illustrative Mathematics" [level=4] [ref=e272]
+                  - paragraph [ref=e274]:
+                    - text: PO Box 69822
+                    - text: Oro Valley AZ 85737
+              - generic [ref=e276]:
+                - generic [ref=e279]: 
+                - heading "855.741.6284" [level=4] [ref=e281]
+              - generic [ref=e283]:
+                - link "" [ref=e285] [cursor=pointer]:
+                  - /url: mailto:email@illustrativemathematics.org
+                  - generic [ref=e287]: 
+                - heading "Email Us" [level=4] [ref=e289]:
+                  - link "Email Us" [ref=e290] [cursor=pointer]:
+                    - /url: mailto:email@illustrativemathematics.org
+              - generic [ref=e292]:
+                - link "h" [ref=e294] [cursor=pointer]:
+                  - /url: /contact-us
+                  - generic [ref=e296]: h
+                - heading "Contact Us" [level=4] [ref=e298]:
+                  - link "Contact Us" [ref=e299] [cursor=pointer]:
+                    - /url: /contact-us
+            - generic [ref=e300]:
+              - heading "IM TK-12 Math" [level=3] [ref=e303]
+              - list [ref=e307]:
+                - listitem [ref=e308]:
+                  - link "TK Math" [ref=e309] [cursor=pointer]:
+                    - /url: /math-curriculum/tk-math/
+                - listitem [ref=e310]:
+                  - link "K–5 Math" [ref=e311] [cursor=pointer]:
+                    - /url: /math-curriculum/k-5-math/
+                - listitem [ref=e312]:
+                  - link "6–8 Math" [ref=e313] [cursor=pointer]:
+                    - /url: /math-curriculum/6-8-math/
+                - listitem [ref=e314]:
+                  - link "9–12 Math" [ref=e315] [cursor=pointer]:
+                    - /url: /math-curriculum/9-12-math/
+                - listitem [ref=e316]:
+                  - link "Professional Learning" [ref=e317] [cursor=pointer]:
+                    - /url: /professional-learning/
+                - listitem [ref=e318]:
+                  - link "Resources" [ref=e319] [cursor=pointer]:
+                    - /url: https://illustrativemathematics.org/resource-hub/
+            - generic [ref=e320]:
+              - heading "Illustration of Standards" [level=3] [ref=e323]
+              - list [ref=e327]:
+                - listitem [ref=e328]:
+                  - link "Practice Standards" [ref=e329] [cursor=pointer]:
+                    - /url: https://tasks.illustrativemathematics.org/practice-standards/
+                - listitem [ref=e330]:
+                  - link "Content Standards/Tasks" [ref=e331] [cursor=pointer]:
+                    - /url: https://tasks.illustrativemathematics.org/content-standards
+            - generic [ref=e332]:
+              - heading "The IM Story" [level=3] [ref=e335]
+              - list [ref=e339]:
+                - listitem [ref=e340]:
+                  - link "Our Purpose" [ref=e341] [cursor=pointer]:
+                    - /url: /about/
+                - listitem [ref=e342]:
+                  - link "IM Certified Facilitators" [ref=e343] [cursor=pointer]:
+                    - /url: /facilitators/
+                - listitem [ref=e344]:
+                  - link "IM Certified Partners" [ref=e345] [cursor=pointer]:
+                    - /url: /partners/
+            - generic [ref=e346]:
+              - heading "Quick Links" [level=3] [ref=e349]
+              - list [ref=e353]:
+                - listitem [ref=e354]:
+                  - link "IMpact" [ref=e355] [cursor=pointer]:
+                    - /url: /impact/
+                - listitem [ref=e356]:
+                  - link "News" [ref=e357] [cursor=pointer]:
+                    - /url: /mathematic-news/
+                - listitem [ref=e358]:
+                  - link "FAQ" [ref=e359] [cursor=pointer]:
+                    - /url: /frequently-asked-questions/
+                - listitem [ref=e360]:
+                  - link "Careers" [ref=e361] [cursor=pointer]:
+                    - /url: /jobs/
+                - listitem [ref=e362]:
+                  - link "Verification of Employment" [ref=e363] [cursor=pointer]:
+                    - /url: https://illustrativemathematics.org/voe/
+                - listitem [ref=e364]:
+                  - link "Presentations" [ref=e365] [cursor=pointer]:
+                    - /url: /presentations/
+                - listitem [ref=e366]:
+                  - link "IM Swag Shop" [ref=e367] [cursor=pointer]:
+                    - /url: https://www.bystadium.com/us/en/stores/the-im-swag-shop-99709/S765906006
+                - listitem [ref=e368]:
+                  - link "Privacy Policy" [ref=e369] [cursor=pointer]:
+                    - /url: /privacy-policy/
+                - listitem [ref=e370]:
+                  - link "IM Trademark Usage Policy" [ref=e371] [cursor=pointer]:
+                    - /url: /im-trademark-usage-policy/
+                  - link:
+                    - /url: https://illustrativemathematics.org/voe/
+          - generic [ref=e372]:
+            - generic [ref=e373]:
+              - img "Giveing Tuedsday Heart" [ref=e374]
+              - generic [ref=e375]:
+                - heading "Support Free Math Instruction for All Learners" [level=2] [ref=e376]
+                - paragraph [ref=e377]: As a nonprofit, we rely on the support of our generous community. Each contribution allows us to reach more classrooms, develop new educational materials, and create opportunities that inspire curiosity and a love for learning.
+              - button "Learn More" [ref=e378] [cursor=pointer]
+            - button "Press to close this banner message" [ref=e379] [cursor=pointer]:
+              - img "Press to close this banner message" [ref=e380]
+          - generic [ref=e385]: All products and services are offered throughout the United States. Content on this page is licensed. © 2026, Illustrative Mathematics, all rights reserved.
+  - text: "2"

@@ -1,0 +1,7 @@
+[     942ms] [WARNING] Attempted to access server-side environment variable "LOG_LEVEL" on the client @ https://www.edx.org/_next/static/chunks/16725-97bade9dd288e2db.js:0
+[     942ms] [WARNING] Attempted to access server-side environment variable "PRETTY_PRINT_LOGS" on the client @ https://www.edx.org/_next/static/chunks/16725-97bade9dd288e2db.js:0
+[    1137ms] [INFO] {version: ff8dc5e86b0a1155af27250f5d5296ccc8d7bfef} Client Ready @ https://www.edx.org/_next/static/chunks/59054-16d2c77acd8419e5.js:0
+[    1593ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://courses.edx.org/login_refresh:0
+[    1617ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://courses.edx.org/login_refresh:0
+[    1635ms] [LOG] [fetchCart Debug] No cart data in response @ :1
+[    6046ms] [WARNING] The resource https://www.edx.org/favicon.ico was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.edx.org/cs50:0

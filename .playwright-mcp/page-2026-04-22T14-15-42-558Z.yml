@@ -1,0 +1,350 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5]:
+      - heading "CS50 AP" [level=1] [ref=e6]:
+        - link "CS50 AP" [ref=e7] [cursor=pointer]:
+          - /url: ..
+      - paragraph [ref=e8]:
+        - text: OpenCourseWare
+        - text: 2024-2025
+      - paragraph [ref=e9]:
+        - link "AP CSP Endorsed" [ref=e10] [cursor=pointer]:
+          - /url: https://apcentral.collegeboard.org/courses/ap-computer-science-principles/classroom-resources/curricula-pedagogical-support
+          - img "AP CSP Endorsed" [ref=e11]
+      - paragraph [ref=e12]:
+        - link "Donate" [ref=e13] [cursor=pointer]:
+          - /url: https://cs50.harvard.edu/donate
+          - text: Donate
+      - paragraph [ref=e15]:
+        - link "David J. Malan" [ref=e16] [cursor=pointer]:
+          - /url: https://cs.harvard.edu/malan/
+        - link "malan@harvard.edu" [ref=e17] [cursor=pointer]:
+          - /url: mailto:malan@harvard.edu
+        - link "Facebook" [ref=e18] [cursor=pointer]:
+          - /url: https://www.facebook.com/dmalan
+          - text: Facebook
+        - link "GitHub" [ref=e20] [cursor=pointer]:
+          - /url: https://github.com/dmalan
+          - text: GitHub
+        - link "Instagram" [ref=e22] [cursor=pointer]:
+          - /url: https://www.instagram.com/davidjmalan/
+          - text: Instagram
+        - link "LinkedIn" [ref=e24] [cursor=pointer]:
+          - /url: https://www.linkedin.com/in/malan/
+          - text: LinkedIn
+        - link "Reddit" [ref=e26] [cursor=pointer]:
+          - /url: https://www.reddit.com/user/davidjmalan
+          - text: Reddit
+        - link "Threads" [ref=e28] [cursor=pointer]:
+          - /url: https://www.threads.net/@davidjmalan
+          - text: Threads
+        - link "Twitter" [ref=e30] [cursor=pointer]:
+          - /url: https://twitter.com/davidjmalan
+          - text: Twitter
+    - navigation [ref=e32]:
+      - separator [ref=e33]
+      - list [ref=e34]:
+        - listitem [ref=e35]:
+          - link "Curriculum" [ref=e38] [cursor=pointer]:
+            - /url: ./
+            - strong [ref=e39]: Curriculum
+        - listitem [ref=e40]:
+          - link "Syllabus" [ref=e43] [cursor=pointer]:
+            - /url: ../syllabus/
+        - listitem [ref=e44]:
+          - link "Workshop" [ref=e47] [cursor=pointer]:
+            - /url: https://cs50.harvard.edu/workshop/
+      - separator [ref=e48]
+      - list [ref=e49]:
+        - listitem [ref=e50]:
+          - link "Manual Pages" [ref=e53] [cursor=pointer]:
+            - /url: https://man.cs50.io/
+        - listitem [ref=e54]:
+          - link "Python Documentation" [ref=e57] [cursor=pointer]:
+            - /url: https://docs.python.org/3.7/search.html
+        - listitem [ref=e58]:
+          - link "Style Guide" [ref=e61] [cursor=pointer]:
+            - /url: https://cs50.readthedocs.io/style/c/
+        - listitem [ref=e62]:
+          - link "Visual Studio Code" [ref=e65] [cursor=pointer]:
+            - /url: https://cs50.dev/
+        - listitem [ref=e66]:
+          - link "What’s new in 2024?" [ref=e69] [cursor=pointer]:
+            - /url: ../new/
+      - separator [ref=e70]
+      - list [ref=e71]:
+        - listitem
+        - listitem
+        - listitem
+        - listitem
+        - listitem [ref=e80]:
+          - link "Staff" [ref=e83] [cursor=pointer]:
+            - /url: ../staff/
+        - listitem
+      - separator [ref=e86]
+      - list [ref=e87]:
+        - listitem [ref=e88]:
+          - link "Apple TV" [ref=e91] [cursor=pointer]:
+            - /url: https://apps.apple.com/us/app/cs50/id1631064453
+        - listitem
+        - listitem
+        - listitem [ref=e96]:
+          - link "Google TV" [ref=e99] [cursor=pointer]:
+            - /url: https://play.google.com/store/apps/details?id=edu.harvard.cs50.googletv
+        - listitem
+        - listitem
+        - listitem
+        - listitem [ref=e106]:
+          - link "Roku new" [ref=e109] [cursor=pointer]:
+            - /url: https://channelstore.roku.com/details/e338f60adfb133abc19eac2da9e5c505:40cee2a1909355bc4496086c8fa4a86f/cs50
+            - text: Roku
+            - generic [ref=e110]: new
+        - listitem
+      - separator [ref=e113]
+      - list [ref=e114]:
+        - listitem [ref=e115]:
+          - link "Status Page" [ref=e118] [cursor=pointer]:
+            - /url: https://cs50.statuspage.io/
+      - separator [ref=e119]
+      - list [ref=e120]:
+        - listitem [ref=e121]:
+          - link "Communities" [ref=e124] [cursor=pointer]:
+            - /url: ../communities
+            - strong [ref=e125]: Communities
+        - listitem [ref=e126]:
+          - link "Bluesky" [ref=e129] [cursor=pointer]:
+            - /url: https://bsky.app/profile/cs50.harvard.edu
+        - listitem [ref=e130]:
+          - link "Clubhouse" [ref=e133] [cursor=pointer]:
+            - /url: https://www.clubhouse.com/club/cs50
+        - listitem [ref=e134]:
+          - link "Discord" [ref=e137] [cursor=pointer]:
+            - /url: https://discord.gg/cs50
+          - generic [ref=e138]: Q&A
+        - listitem [ref=e139]:
+          - link "Ed" [ref=e142] [cursor=pointer]:
+            - /url: https://cs50.edx.org/ed
+          - generic [ref=e143]: Q&A
+        - listitem [ref=e144]:
+          - link "Facebook Group" [ref=e147] [cursor=pointer]:
+            - /url: https://www.facebook.com/groups/cs50/
+          - generic [ref=e148]: Q&A
+        - listitem [ref=e149]:
+          - link "Facebook Page" [ref=e152] [cursor=pointer]:
+            - /url: https://www.facebook.com/cs50/
+        - listitem [ref=e153]:
+          - link "GitHub" [ref=e156] [cursor=pointer]:
+            - /url: https://github.com/cs50
+        - listitem [ref=e157]:
+          - link "Gitter" [ref=e160] [cursor=pointer]:
+            - /url: https://gitter.im/cs50/x
+          - generic [ref=e161]: Q&A
+        - listitem [ref=e162]:
+          - link "Instagram" [ref=e165] [cursor=pointer]:
+            - /url: https://instagram.com/cs50
+        - listitem [ref=e166]:
+          - link "LinkedIn Group" [ref=e169] [cursor=pointer]:
+            - /url: https://www.linkedin.com/groups/7437240/
+        - listitem [ref=e170]:
+          - link "LinkedIn Page" [ref=e173] [cursor=pointer]:
+            - /url: https://www.linkedin.com/school/CS50/
+        - listitem [ref=e174]:
+          - link "Medium" [ref=e177] [cursor=pointer]:
+            - /url: https://cs50.medium.com/
+        - listitem [ref=e178]:
+          - link "Quora" [ref=e181] [cursor=pointer]:
+            - /url: https://www.quora.com/topic/CS50
+        - listitem [ref=e182]:
+          - link "Reddit" [ref=e185] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/cs50/
+          - generic [ref=e186]: Q&A
+        - listitem [ref=e187]:
+          - link "Slack" [ref=e190] [cursor=pointer]:
+            - /url: https://cs50.edx.org/slack
+          - generic [ref=e191]: Q&A
+        - listitem [ref=e192]:
+          - link "Snapchat" [ref=e195] [cursor=pointer]:
+            - /url: https://www.snapchat.com/add/cs50
+        - listitem [ref=e196]:
+          - link "SoundCloud" [ref=e199] [cursor=pointer]:
+            - /url: https://soundcloud.com/cs50
+        - listitem [ref=e200]:
+          - link "Stack Exchange" [ref=e203] [cursor=pointer]:
+            - /url: https://cs50.stackexchange.com/
+          - generic [ref=e204]: Q&A
+        - listitem [ref=e205]:
+          - link "Telegram" [ref=e208] [cursor=pointer]:
+            - /url: https://t.me/cs50x
+        - listitem [ref=e209]:
+          - link "TikTok" [ref=e212] [cursor=pointer]:
+            - /url: https://www.tiktok.com/@cs50
+        - listitem [ref=e213]:
+          - link "Threads" [ref=e216] [cursor=pointer]:
+            - /url: https://www.threads.net/@cs50
+        - listitem [ref=e217]:
+          - link "X Account" [ref=e220] [cursor=pointer]:
+            - /url: https://x.com/cs50
+        - listitem [ref=e221]:
+          - link "X Community" [ref=e224] [cursor=pointer]:
+            - /url: https://x.com/i/communities/1722308663522594923
+        - listitem [ref=e225]:
+          - link "YouTube" [ref=e228] [cursor=pointer]:
+            - /url: https://www.youtube.com/subscription_center?add_user=cs50tv
+      - separator [ref=e229]
+      - list [ref=e230]:
+        - listitem [ref=e231]:
+          - link "Courses" [ref=e234] [cursor=pointer]:
+            - /url: ../courses
+            - strong [ref=e235]: Courses
+        - listitem [ref=e236]:
+          - link "CS50x" [ref=e239] [cursor=pointer]:
+            - /url: https://cs50.harvard.edu/x
+        - listitem [ref=e240]:
+          - link "CS50 2D" [ref=e243] [cursor=pointer]:
+            - /url: https://cs50.harvard.edu/games
+        - listitem [ref=e244]:
+          - link "CS50 AI" [ref=e247] [cursor=pointer]:
+            - /url: https://cs50.harvard.edu/ai
+        - listitem [ref=e248]:
+          - link "CS50 Business" [ref=e251] [cursor=pointer]:
+            - /url: https://cs50.harvard.edu/business
+        - listitem [ref=e252]:
+          - link "CS50 Cybersecurity" [ref=e255] [cursor=pointer]:
+            - /url: https://cs50.harvard.edu/cybersecurity
+        - listitem [ref=e256]:
+          - link "CS50 for Lawyers" [ref=e259] [cursor=pointer]:
+            - /url: https://cs50.harvard.edu/law
+        - listitem [ref=e260]:
+          - link "CS50 Python" [ref=e263] [cursor=pointer]:
+            - /url: https://cs50.harvard.edu/python
+        - listitem [ref=e264]:
+          - link "CS50 R" [ref=e267] [cursor=pointer]:
+            - /url: https://cs50.harvard.edu/r
+        - listitem [ref=e268]:
+          - link "CS50 Scratch" [ref=e271] [cursor=pointer]:
+            - /url: https://cs50.harvard.edu/scratch
+        - listitem [ref=e272]:
+          - link "CS50 SQL" [ref=e275] [cursor=pointer]:
+            - /url: https://cs50.harvard.edu/sql
+        - listitem [ref=e276]:
+          - link "CS50 Web" [ref=e279] [cursor=pointer]:
+            - /url: https://cs50.harvard.edu/web
+      - separator [ref=e280]
+      - paragraph [ref=e281]:
+        - link "Harvard Shop" [ref=e282] [cursor=pointer]:
+          - /url: https://cs50.harvardshop.com/
+          - img "Harvard Shop" [ref=e283]
+      - separator [ref=e284]
+      - paragraph [ref=e285]:
+        - link "License" [ref=e286] [cursor=pointer]:
+          - /url: ../license/
+          - text: License
+  - main [ref=e288]:
+    - heading "Curriculum" [level=1] [ref=e289]:
+      - link "Curriculum" [ref=e290] [cursor=pointer]:
+        - /url: "#curriculum"
+    - paragraph [ref=e291]:
+      - text: CS50 for AP Computer Science Principles includes materials from
+      - link "CS50T" [ref=e292] [cursor=pointer]:
+        - /url: "#cs50t"
+      - text: (Understanding Technology) and
+      - link "CS50x" [ref=e293] [cursor=pointer]:
+        - /url: "#cs50x"
+      - text: (Introduction to Computer Science) as well as two AP-specific
+      - link "modules" [ref=e294] [cursor=pointer]:
+        - /url: "#modules"
+      - text: (Data Science and Impact of Computing).
+    - heading "CS50T" [level=2] [ref=e295]:
+      - link "CS50T" [ref=e296] [cursor=pointer]:
+        - /url: "#cs50t"
+    - paragraph [ref=e297]:
+      - text: Adapted from
+      - link "cs50.harvard.edu/technology/2017/weeks" [ref=e298] [cursor=pointer]:
+        - /url: https://cs50.harvard.edu/technology/2017/weeks/
+      - text: .
+    - list [ref=e299]:
+      - listitem [ref=e300]:
+        - link "Hardware" [ref=e303] [cursor=pointer]:
+          - /url: technology/weeks/hardware/
+      - listitem [ref=e304]:
+        - link "Internet" [ref=e307] [cursor=pointer]:
+          - /url: technology/weeks/internet/
+      - listitem [ref=e308]:
+        - link "Multimedia" [ref=e311] [cursor=pointer]:
+          - /url: technology/weeks/multimedia/
+      - listitem [ref=e312]:
+        - link "Security" [ref=e315] [cursor=pointer]:
+          - /url: technology/weeks/security/
+      - listitem [ref=e316]:
+        - link "Web Development" [ref=e319] [cursor=pointer]:
+          - /url: technology/weeks/web_development/
+      - listitem [ref=e320]:
+        - link "Programming" [ref=e323] [cursor=pointer]:
+          - /url: technology/weeks/programming/
+        - text: ", also in CS50x’s"
+        - link "Week 0" [ref=e324] [cursor=pointer]:
+          - /url: x/weeks/0/
+    - heading "CS50x" [level=2] [ref=e325]:
+      - link "CS50x" [ref=e326] [cursor=pointer]:
+        - /url: "#cs50x"
+    - paragraph [ref=e327]:
+      - text: Adapted from
+      - link "cs50.harvard.edu/x/2024/weeks" [ref=e328] [cursor=pointer]:
+        - /url: https://cs50.harvard.edu/x/2024/weeks/
+      - text: .
+    - list [ref=e329]:
+      - listitem [ref=e330]:
+        - link "Scratch" [ref=e331] [cursor=pointer]:
+          - /url: x/weeks/0/
+      - listitem [ref=e332]:
+        - link "C" [ref=e333] [cursor=pointer]:
+          - /url: x/weeks/1/
+      - listitem [ref=e334]:
+        - link "Arrays" [ref=e335] [cursor=pointer]:
+          - /url: x/weeks/2/
+      - listitem [ref=e336]:
+        - link "Algorithms" [ref=e337] [cursor=pointer]:
+          - /url: x/weeks/3/
+      - listitem [ref=e338]:
+        - link "Memory" [ref=e339] [cursor=pointer]:
+          - /url: x/weeks/4/
+      - listitem [ref=e340]:
+        - link "Data Structures" [ref=e341] [cursor=pointer]:
+          - /url: x/weeks/5/
+      - listitem [ref=e342]:
+        - link "Python" [ref=e343] [cursor=pointer]:
+          - /url: x/weeks/6/
+      - listitem [ref=e344]:
+        - link "SQL" [ref=e345] [cursor=pointer]:
+          - /url: x/weeks/7/
+      - listitem [ref=e346]:
+        - link "HTML, CSS, JavaScript" [ref=e347] [cursor=pointer]:
+          - /url: x/weeks/8/
+      - listitem [ref=e348]:
+        - link "Flask" [ref=e349] [cursor=pointer]:
+          - /url: x/weeks/9/
+      - listitem [ref=e350]:
+        - link "Cybersecurity" [ref=e351] [cursor=pointer]:
+          - /url: x/weeks/10/
+    - paragraph [ref=e352]:
+      - link "Additional Practice Problems" [ref=e353] [cursor=pointer]:
+        - /url: ../practice/
+        - text: Additional Practice Problems
+    - list [ref=e355]:
+      - listitem [ref=e356]:
+        - link "Artifical Intelligence" [ref=e359] [cursor=pointer]:
+          - /url: x/weeks/ai/
+      - listitem [ref=e360]:
+        - link "Final Project" [ref=e363] [cursor=pointer]:
+          - /url: x/project/
+        - text: ", akin to the Create Performance Task"
+    - heading "AP Modules" [level=2] [ref=e364]:
+      - link "AP Modules" [ref=e365] [cursor=pointer]:
+        - /url: "#modules"
+    - list [ref=e366]:
+      - listitem [ref=e367]:
+        - link "Data Science" [ref=e370] [cursor=pointer]:
+          - /url: modules/data_science/
+      - listitem [ref=e371]:
+        - link "Impact of Computing" [ref=e374] [cursor=pointer]:
+          - /url: modules/impact_of_computing/

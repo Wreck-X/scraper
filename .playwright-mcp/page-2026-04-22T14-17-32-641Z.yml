@@ -1,0 +1,60 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - link [ref=e3] [cursor=pointer]:
+      - /url: https://www.illustrativemathematics.org/
+      - img [ref=e4]
+    - heading "Engage your students with effective distance learning resources. ACCESS RESOURCES>>" [level=5] [ref=e6]:
+      - text: Engage your students with effective distance learning resources.
+      - link "ACCESS RESOURCES>>" [ref=e8] [cursor=pointer]:
+        - /url: https://www.​illustrativemathematics.​org/distance-learning/
+    - navigation:
+      - generic:
+        - list:
+          - listitem
+  - generic [ref=e11]:
+    - link "Grade 8" [ref=e15] [cursor=pointer]:
+      - /url: 8.html
+      - generic [ref=e16]:
+        - generic [ref=e17]: Grade
+        - generic [ref=e18]: "8"
+    - generic [ref=e21]:
+      - link [ref=e24] [cursor=pointer]:
+        - /url: 7.html
+      - generic [ref=e27]:
+        - heading "Grade 8" [level=1] [ref=e28]
+        - paragraph
+        - generic [ref=e29]:
+          - link "View all Grade 8 Tasks" [ref=e30] [cursor=pointer]:
+            - /url: ../8.html
+          - link "Download all tasks for this grade" [ref=e31] [cursor=pointer]:
+            - /url: https://s3.amazonaws.com/illustrativemathematics/attachments/zipped_files/grade_8.zip
+      - generic [ref=e33]:
+        - heading "Domains" [level=2] [ref=e34]
+        - generic [ref=e35]:
+          - generic [ref=e37]:
+            - generic [ref=e38]: 8.NS
+            - generic [ref=e39]: The Number System
+          - generic [ref=e41]:
+            - generic [ref=e42]: 8.EE
+            - generic [ref=e43]: Expressions and Equations
+          - generic [ref=e45]:
+            - generic [ref=e46]: 8.F
+            - generic [ref=e47]: Functions
+          - generic [ref=e49]:
+            - generic [ref=e50]: 8.G
+            - generic [ref=e51]: Geometry
+          - generic [ref=e53]:
+            - generic [ref=e54]: 8.SP
+            - generic [ref=e55]: Statistics and Probability
+  - contentinfo [ref=e56]:
+    - generic [ref=e59]:
+      - link:
+        - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+        - img [ref=e60] [cursor=pointer]
+      - paragraph [ref=e61]:
+        - text: Typeset May 4, 2016 at 18:58:52. Licensed by
+        - link "Illustrative Mathematics" [ref=e62] [cursor=pointer]:
+          - /url: https://www.illustrativemathematics.org
+        - text: under a
+        - link "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License." [ref=e63] [cursor=pointer]:
+          - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en_US

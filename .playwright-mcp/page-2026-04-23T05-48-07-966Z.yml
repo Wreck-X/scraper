@@ -1,0 +1,295 @@
+- generic [ref=e2]:
+  - generic [ref=e3]: Loaded page "Free Chemistry Textbook Available for Download - OpenStax"
+  - link "skip to main content" [ref=e4] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e5]:
+    - generic [ref=e7]:
+      - navigation "Upper Menu" [ref=e8]:
+        - list [ref=e9]:
+          - listitem [ref=e10]:
+            - link "Order Print" [ref=e11] [cursor=pointer]:
+              - /url: /print/
+          - listitem [ref=e12]:
+            - link "Our Impact" [ref=e13] [cursor=pointer]:
+              - /url: /impact
+          - listitem [ref=e14]:
+            - link "Supporters" [ref=e15] [cursor=pointer]:
+              - /url: /foundation
+          - listitem [ref=e16]:
+            - link "Blog" [ref=e17] [cursor=pointer]:
+              - /url: /blog
+          - listitem [ref=e18]:
+            - link "Give" [ref=e19] [cursor=pointer]:
+              - /url: https://riceconnect.rice.edu/donation/support-openstax-header
+          - listitem [ref=e20]:
+            - link "Help" [ref=e21] [cursor=pointer]:
+              - /url: https://help.openstax.org/s/
+          - listitem [ref=e22]:
+            - link "Rice University logo" [ref=e23] [cursor=pointer]:
+              - /url: http://www.rice.edu
+              - img "Rice University logo" [ref=e24]
+      - navigation "Main" [ref=e25]:
+        - generic [ref=e26]:
+          - generic [ref=e27]:
+            - link "Openstax" [ref=e29] [cursor=pointer]:
+              - /url: /
+              - img "OpenStax logo" [ref=e30]
+            - generic [ref=e31]: Access. The future of education.
+          - list [ref=e32]:
+            - listitem [ref=e33]:
+              - button "Subjects" [ref=e35] [cursor=pointer]:
+                - text: Subjects
+                - img [ref=e36]
+            - listitem [ref=e38]:
+              - button "Technology" [ref=e40] [cursor=pointer]:
+                - text: Technology
+                - img [ref=e41]
+            - listitem [ref=e43]:
+              - button "What we do" [ref=e45] [cursor=pointer]:
+                - text: What we do
+                - img [ref=e46]
+            - listitem
+            - listitem [ref=e48]:
+              - link "Log in" [ref=e49] [cursor=pointer]:
+                - /url: https://openstax.org/accounts/login/?r=https%3A%2F%2Fopenstax.org%2Fdetails%2Fbooks%2Fchemistry-2e
+  - complementary "Donation campaign announcement" [ref=e51]:
+    - button "dismiss" [ref=e52] [cursor=pointer]:
+      - img [ref=e53]
+    - generic [ref=e55]:
+      - generic [ref=e56]: If everyone reading this gave $15, that would be enough to keep high-quality educational resources free for everyone for years to come.
+      - link "Give $15 to support learners everywhere!" [ref=e57] [cursor=pointer]:
+        - /url: https://riceconnect.rice.edu/donation/support-openstax-banner
+        - img [ref=e58]
+        - text: Give $15 to support learners everywhere!
+        - img [ref=e60]
+  - main [ref=e63]:
+    - heading "Chemistry 2e" [level=1] [ref=e66]:
+      - img "Chemistry 2e" [ref=e67]
+    - generic [ref=e68]:
+      - button "×" [ref=e70] [cursor=pointer]
+      - generic [ref=e73]:
+        - generic [ref=e74]:
+          - img [ref=e75]
+          - generic [ref=e77]:
+            - text: This textbook is available in English and
+            - link "Spanish" [ref=e78] [cursor=pointer]:
+              - /url: /details/books/química-2ed
+        - generic [ref=e80]:
+          - tablist "Book Info Tabs" [ref=e82]:
+            - tab "Book details" [selected] [ref=e83] [cursor=pointer]
+            - tab "Instructor resources" [ref=e84] [cursor=pointer]
+            - tab "Student resources" [ref=e85] [cursor=pointer]
+          - separator [ref=e86]
+        - tabpanel "Book details" [ref=e89]:
+          - generic [ref=e90]:
+            - generic [ref=e91]:
+              - generic [ref=e92]:
+                - heading "Get the book" [level=2] [ref=e93]
+                - generic [ref=e94]:
+                  - generic [ref=e96]:
+                    - button "Table of contents" [ref=e98] [cursor=pointer]:
+                      - img [ref=e99]
+                      - generic [ref=e101]: Table of contents
+                    - generic [ref=e102]:
+                      - generic:
+                        - link "View online" [ref=e103] [cursor=pointer]:
+                          - /url: https://openstax.org/books/chemistry-2e/pages/1-introduction
+                          - img [ref=e104]
+                          - generic [ref=e106]: View online
+                        - generic [ref=e108]:
+                          - generic [ref=e109]: Recommended
+                          - button "close-popup" [ref=e110] [cursor=pointer]:
+                            - img [ref=e111]
+                          - generic [ref=e113]: New Highlight and add notes — it’s 100% free!
+                    - link "Download a PDF" [ref=e115] [cursor=pointer]:
+                      - /url: https://assets.openstax.org/oscms-prodcms/media/documents/chemistry-2e_-_WEB.pdf
+                      - img [ref=e116]
+                      - generic [ref=e118]: Download a PDF
+                  - navigation "Order print copy Navigation" [ref=e119]:
+                    - generic [ref=e120]:
+                      - generic [ref=e121]:
+                        - heading "Individual" [level=1] [ref=e122]:
+                          - img [ref=e123]
+                          - text: Individual
+                        - link "Buy a print copy" [ref=e125] [cursor=pointer]:
+                          - /url: https://he.kendallhunt.com/product/openstax-chemistry-2?utm_source=openstax&utm_medium=website&utm_campaign=book-details
+                      - generic [ref=e126]:
+                        - heading "Bookstore" [level=1] [ref=e127]:
+                          - img [ref=e128]
+                          - text: Bookstore
+                        - link "Order options" [ref=e130] [cursor=pointer]:
+                          - /url: https://he.kendallhunt.com/sites/default/files/uploadedFiles/Kendall_Hunt/OPENSTAX_PRICE_LIST_and_ORDER_FORM.pdf
+              - generic [ref=e132]:
+                - link "Sign up to learn more" [ref=e133] [cursor=pointer]:
+                  - /url: /interest?Chemistry
+                  - img [ref=e135]
+                  - generic [ref=e137]:
+                    - text: Sign up to
+                    - text: learn more
+                - link "Using this book? Let us know." [ref=e138] [cursor=pointer]:
+                  - /url: /adoption?Chemistry
+                  - img [ref=e140]
+                  - generic [ref=e142]:
+                    - text: Using this book?
+                    - text: Let us know.
+            - generic [ref=e143]:
+              - generic [ref=e144]:
+                - heading "Summary" [level=2] [ref=e145]
+                - paragraph [ref=e147]:
+                  - text: Chemistry 2e is designed to meet the scope and sequence requirements of the two-semester general chemistry course. The textbook provides an important opportunity for students to learn the core concepts of chemistry and understand how those concepts apply to their lives and the world around them. The book also includes a number of innovative features, including interactive exercises and real-world applications, designed to enhance student learning. The second edition has been revised to incorporate clearer, more current, and more dynamic explanations, while maintaining the same organization as the first edition. Substantial improvements have been made in the figures, illustrations, and example exercises that support the text narrative. Changes made in Chemistry 2e are described in the preface to help instructors transition to the second edition. The first edition of Chemistry by OpenStax is available in web view
+                  - link "here" [ref=e148] [cursor=pointer]:
+                    - /url: https://openstax.org/books/chemistry/pages/1-introduction
+                  - text: .
+              - generic [ref=e149]:
+                - heading "Senior Contributing Authors" [level=3] [ref=e150]
+                - generic [ref=e151]: Paul Flowers, University of North Carolina at Pembroke
+                - generic [ref=e152]: Klaus Theopold, University of Delaware
+                - generic [ref=e153]: Richard Langley, Stephen F. Austin State University
+                - generic [ref=e154]: William R. Robinson, PhD, Purdue University
+              - generic [ref=e155]:
+                - heading "Contributing Authors" [level=3] [ref=e156]
+                - generic [ref=e157]: Don Frantz, Wilfrid Laurier University
+                - generic [ref=e158]: Paul Hooker, Westminster College
+                - generic [ref=e159]: George Kaminski, Worcester Polytechnic Institute
+                - generic [ref=e160]: Jennifer Look, Mercer University
+                - generic [ref=e161]: Carol Martinez, Central New Mexico Community College
+                - generic [ref=e162]: Andrew Eklund, Alfred University
+                - generic [ref=e163]: Mark Blaser, Shasta College
+                - generic [ref=e164]: Tom Sorensen, University of Wisconsin-Milwaukee
+                - generic [ref=e165]: Allison Soult, University of Kentucky
+                - generic [ref=e166]: Troy Milliken, Jackson State University
+                - generic [ref=e167]: Vicki Moravec, Trine University
+                - generic [ref=e168]: Jason Powell, Ferrum College
+                - generic [ref=e169]: Emad El-Giar, University of Louisiana at Monroe
+                - generic [ref=e170]: Simon Bott, University of Houston
+                - generic [ref=e171]: Don Carpenetti, Craven Community College
+              - generic [ref=e172]:
+                - heading "Errata" [level=3] [ref=e173]
+                - paragraph [ref=e174]: All OpenStax textbooks undergo a rigorous review process. However, like any professional-grade textbook, errors sometimes occur. The good part is, since our books are web-based, we can make updates periodically. If you have a correction to suggest, submit it here. We review your suggestion and make necessary changes.
+                - generic [ref=e175]:
+                  - link "Suggest a correction" [ref=e176] [cursor=pointer]:
+                    - /url: /errata/form?book=Chemistry%202e
+                  - link "Errata list" [ref=e177] [cursor=pointer]:
+                    - /url: /errata/?book=Chemistry%202e
+              - generic [ref=e178]:
+                - generic [ref=e179]:
+                  - heading "Publish Date:" [level=4] [ref=e180]
+                  - text: Feb 14, 2019
+                - generic [ref=e181]:
+                  - heading "Web Version Last Updated:" [level=4] [ref=e182]
+                  - text: Apr 02, 2026
+                - generic [ref=e183]:
+                  - heading "Color:" [level=4] [ref=e184]
+                  - generic [ref=e185]: "ISBN-13: 978-1-947172-62-3"
+                - generic [ref=e186]:
+                  - heading "Black and White:" [level=4] [ref=e187]
+                  - generic [ref=e188]: "ISBN-13: 978-1-59399-578-2"
+                - generic [ref=e189]:
+                  - heading "Digital PDF:" [level=4] [ref=e190]
+                  - generic [ref=e191]: "ISBN-13: 978-1-947172-61-6"
+                - generic [ref=e192]:
+                  - heading "License:" [level=4] [ref=e193]
+                  - generic [ref=e195]: by OpenStax is licensed under Creative Commons Attribution-NonCommercial-ShareAlike License v4.0
+              - generic [ref=e196]:
+                - img [ref=e198]
+                - generic [ref=e200]:
+                  - text: With philanthropic support, this book is used in 1,985 classrooms, saving students 130,018,122 dollars this school year.
+                  - link "Learn more about our impact" [ref=e201] [cursor=pointer]:
+                    - /url: /impact
+                  - text: and how you can help.
+  - contentinfo [ref=e202]:
+    - generic [ref=e203]:
+      - generic [ref=e205]:
+        - generic [ref=e206]:
+          - heading "OpenStax’s mission is to make an amazing education accessible for all." [level=2] [ref=e207]
+          - paragraph [ref=e208]:
+            - text: OpenStax is part of Rice University, which is a 501(c)(3) nonprofit.
+            - link "Give today" [ref=e209] [cursor=pointer]:
+              - /url: https://riceconnect.rice.edu/donation/support-openstax-footer
+            - text: and help us reach more students.
+        - generic [ref=e210]:
+          - heading "Help" [level=3] [ref=e211]
+          - list [ref=e212]:
+            - listitem [ref=e213]:
+              - link "Contact Us" [ref=e214] [cursor=pointer]:
+                - /url: /contact
+            - listitem [ref=e215]:
+              - link "Support Center" [ref=e216] [cursor=pointer]:
+                - /url: https://help.openstax.org/s/
+            - listitem [ref=e217]:
+              - link "frequently asked questions" [ref=e218] [cursor=pointer]:
+                - /url: /faq
+                - text: FAQ
+            - listitem [ref=e219]:
+              - link "Order Print" [ref=e220] [cursor=pointer]:
+                - /url: /print/
+            - listitem [ref=e221]:
+              - link "System Status" [ref=e222] [cursor=pointer]:
+                - /url: https://status.openstax.org/
+        - generic [ref=e223]:
+          - heading "OpenStax" [level=3] [ref=e224]
+          - list [ref=e225]:
+            - listitem [ref=e226]:
+              - link "Press" [ref=e227] [cursor=pointer]:
+                - /url: /press
+            - listitem [ref=e228]:
+              - link "Newsletter" [ref=e229] [cursor=pointer]:
+                - /url: http://www2.openstax.org/l/218812/2016-10-04/lvk
+            - listitem [ref=e230]:
+              - link "Careers" [ref=e231] [cursor=pointer]:
+                - /url: /careers
+        - generic [ref=e232]:
+          - heading "Policies" [level=3] [ref=e233]
+          - list [ref=e234]:
+            - listitem [ref=e235]:
+              - link "Accessibility Statement" [ref=e236] [cursor=pointer]:
+                - /url: /accessibility-statement
+            - listitem [ref=e237]:
+              - link "Terms of Use" [ref=e238] [cursor=pointer]:
+                - /url: /tos
+            - listitem [ref=e239]:
+              - link "Licensing" [ref=e240] [cursor=pointer]:
+                - /url: /license
+            - listitem [ref=e241]:
+              - link "Privacy Notice" [ref=e242] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=e243]:
+              - button "Manage cookies" [ref=e244] [cursor=pointer]
+      - generic [ref=e246]:
+        - generic [ref=e247]:
+          - generic [ref=e248]:
+            - text: © 1999-2026, Rice University. Except where otherwise noted, textbooks on this site are licensed under a
+            - link "Creative Commons Attribution-NonCommerical-ShareAlike 4.0 International License" [ref=e249] [cursor=pointer]:
+              - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en
+            - text: .
+          - generic [ref=e250]:
+            - text: Advanced Placement
+            - superscript [ref=e251]: ®
+            - text: and AP
+            - superscript [ref=e252]: ®
+            - text: are trademarks registered and/or owned by the College Board, which is not affiliated with, and does not endorse, this site.
+        - list [ref=e253]:
+          - listitem [ref=e254]:
+            - link "OpenStax on Facebook" [ref=e255] [cursor=pointer]:
+              - /url: https://www.facebook.com/openstax
+              - img [ref=e256]
+          - listitem [ref=e258]:
+            - link "OpenStax on X" [ref=e259] [cursor=pointer]:
+              - /url: https://twitter.com/openstax
+              - img [ref=e260]
+          - listitem [ref=e262]:
+            - link "OpenStax on LinkedIn" [ref=e263] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/openstax
+              - img [ref=e264]
+          - listitem [ref=e266]:
+            - link "OpenStax on Instagram" [ref=e267] [cursor=pointer]:
+              - /url: https://www.instagram.com/openstax/
+              - img [ref=e268]
+          - listitem [ref=e270]:
+            - link "OpenStax on YouTube" [ref=e271] [cursor=pointer]:
+              - /url: https://www.youtube.com/openstax/
+              - img [ref=e272]
+          - listitem [ref=e274]:
+            - link "Rice University logo" [ref=e275] [cursor=pointer]:
+              - /url: http://www.rice.edu
+              - img "Rice University logo" [ref=e276]

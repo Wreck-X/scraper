@@ -1,0 +1,198 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: expand_more
+    - generic [ref=e5]:
+      - link "MIT OpenCourseWare" [ref=e8] [cursor=pointer]:
+        - /url: /
+        - img "MIT OpenCourseWare" [ref=e9]
+      - generic [ref=e10]:
+        - link "search" [ref=e11] [cursor=pointer]:
+          - /url: /search/
+          - generic [ref=e12]: search
+        - link "Give Now - Donate to MIT OpenCourseWare" [ref=e13] [cursor=pointer]:
+          - /url: https://giving.mit.edu/give/to/ocw/?utm_source=ocw&utm_medium=homepage_banner&utm_campaign=nextgen_home
+          - generic [ref=e14]: GIVE NOW
+        - link "about ocw" [ref=e15] [cursor=pointer]:
+          - /url: /about
+        - link "help & faqs" [ref=e16] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us
+        - link "contact us" [ref=e17] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us/requests/new
+  - generic [ref=e21]:
+    - text: 7.012 | Fall 2004 | Undergraduate
+    - heading "Introduction to Biology" [level=1] [ref=e22]:
+      - link "Introduction to Biology" [ref=e23] [cursor=pointer]:
+        - /url: /courses/7-012-introduction-to-biology-fall-2004/
+  - generic [ref=e25]:
+    - navigation "Course materials" [ref=e29]:
+      - list [ref=e30]:
+        - listitem [ref=e31]:
+          - link "Syllabus" [ref=e34] [cursor=pointer]:
+            - /url: /courses/7-012-introduction-to-biology-fall-2004/pages/syllabus/
+        - listitem [ref=e35]:
+          - link "Calendar" [ref=e38] [cursor=pointer]:
+            - /url: /courses/7-012-introduction-to-biology-fall-2004/pages/calendar/
+        - listitem [ref=e39]:
+          - link "Readings" [ref=e42] [cursor=pointer]:
+            - /url: /courses/7-012-introduction-to-biology-fall-2004/pages/readings/
+        - listitem [ref=e43]:
+          - link "Recitations" [ref=e46] [cursor=pointer]:
+            - /url: /courses/7-012-introduction-to-biology-fall-2004/pages/recitations/
+        - listitem [ref=e47]:
+          - link "Assignments" [ref=e50] [cursor=pointer]:
+            - /url: /courses/7-012-introduction-to-biology-fall-2004/pages/assignments/
+        - listitem [ref=e51]:
+          - link "Exams" [ref=e54] [cursor=pointer]:
+            - /url: /courses/7-012-introduction-to-biology-fall-2004/pages/exams/
+        - listitem [ref=e55]:
+          - link "Study Materials" [ref=e58] [cursor=pointer]:
+            - /url: /courses/7-012-introduction-to-biology-fall-2004/pages/study-materials/
+        - listitem [ref=e59]:
+          - link "Video Lectures" [ref=e62] [cursor=pointer]:
+            - /url: /courses/7-012-introduction-to-biology-fall-2004/video_galleries/video-lectures/
+    - generic [ref=e66]:
+      - generic [ref=e68]:
+        - banner [ref=e70]:
+          - generic [ref=e72]:
+            - generic [ref=e73]: Assignments
+            - heading "ps1.pdf" [level=2] [ref=e74]
+        - generic [ref=e75]:
+          - generic [ref=e76]:
+            - generic [ref=e77]: "Description:"
+            - paragraph [ref=e79]: Homework assignment.
+          - generic [ref=e80]:
+            - generic [ref=e81]: "Resource Type:"
+            - generic [ref=e82]: Problem Sets
+          - generic [ref=e85]:
+            - generic [ref=e86]:
+              - link "Download file" [ref=e87] [cursor=pointer]:
+                - /url: /courses/7-012-introduction-to-biology-fall-2004/76dcd8f54ba1822106e15dc8d6b8b314_ps1.pdf
+                - generic [ref=e89]: pdf
+                - generic [ref=e90]:
+                  - img [ref=e92]
+                  - generic [ref=e93]: 341 kB
+              - generic [ref=e94]: ps1.pdf
+            - link "Download File" [ref=e97] [cursor=pointer]:
+              - /url: /courses/7-012-introduction-to-biology-fall-2004/76dcd8f54ba1822106e15dc8d6b8b314_ps1.pdf
+          - iframe [ref=e100]:
+            
+      - button "Course Info" [expanded] [ref=e101] [cursor=pointer]
+      - generic [ref=e102]:
+        - generic [ref=e103]:
+          - heading "Course Info" [level=2] [ref=e105]
+          - generic [ref=e108]:
+            - generic [ref=e109]:
+              - heading "Instructors" [level=5] [ref=e110]
+              - list [ref=e112]:
+                - listitem [ref=e113]:
+                  - link "Dr. Claudette Gardel" [ref=e114] [cursor=pointer]:
+                    - /url: /search/?q=Dr.+Claudette+Gardel
+                - listitem [ref=e115]:
+                  - link "Prof. Eric Lander" [ref=e116] [cursor=pointer]:
+                    - /url: /search/?q=Prof.+Eric+Lander
+                - listitem [ref=e117]:
+                  - link "Prof. Robert Weinberg" [ref=e118] [cursor=pointer]:
+                    - /url: /search/?q=Prof.+Robert+Weinberg
+                - listitem [ref=e119]:
+                  - link "Prof. Andrew Chess" [ref=e120] [cursor=pointer]:
+                    - /url: /search/?q=Prof.+Andrew+Chess
+            - generic [ref=e121]:
+              - heading "Departments" [level=5] [ref=e122]
+              - list [ref=e124]:
+                - listitem [ref=e125]:
+                  - link "Biology" [ref=e126] [cursor=pointer]:
+                    - /url: /search/?d=Biology
+            - generic [ref=e127]:
+              - heading "As Taught In" [level=5] [ref=e128]
+              - generic [ref=e129]: Fall 2004
+            - generic [ref=e130]:
+              - heading "Level" [level=5] [ref=e131]
+              - link "Undergraduate" [ref=e133] [cursor=pointer]:
+                - /url: /search/?l=Undergraduate
+        - generic [ref=e134]:
+          - generic [ref=e135]:
+            - heading "Topics" [level=5] [ref=e136]
+            - list [ref=e137]:
+              - listitem [ref=e138]:
+                - generic [ref=e139]:
+                  - button "Science subtopics" [expanded] [ref=e140] [cursor=pointer]:
+                    - generic [ref=e141]: expand_more
+                  - link "Science" [ref=e143] [cursor=pointer]:
+                    - /url: /search/?t=Science
+                - list "Subtopics" [ref=e144]:
+                  - listitem [ref=e145]:
+                    - link "Biology" [ref=e148] [cursor=pointer]:
+                      - /url: /search/?t=Biology
+                    - list "Specialties"
+          - generic [ref=e149]:
+            - heading "Learning Resource Types" [level=5] [ref=e150]
+            - generic [ref=e152]:
+              - generic [ref=e155]:
+                - generic [ref=e156]: grading
+                - generic [ref=e157]: Exam Solutions
+              - generic [ref=e160]:
+                - generic [ref=e161]: grading
+                - generic [ref=e162]: Exams
+              - generic [ref=e165]:
+                - generic [ref=e166]: notes
+                - generic [ref=e167]: Lecture Notes
+              - generic [ref=e170]:
+                - generic [ref=e171]: theaters
+                - generic [ref=e172]: Lecture Videos
+              - generic [ref=e175]:
+                - generic [ref=e176]: assignment_turned_in
+                - generic [ref=e177]: Problem Set Solutions
+              - generic [ref=e180]:
+                - generic [ref=e181]: assignment
+                - generic [ref=e182]: Problem Sets
+          - separator [ref=e183]
+          - button "Download Course" [ref=e185] [cursor=pointer]:
+            - generic [ref=e186]: Download Course
+  - generic [ref=e188]:
+    - generic [ref=e190]:
+      - generic [ref=e192]:
+        - link "MIT Open Learning" [ref=e193] [cursor=pointer]:
+          - /url: https://openlearning.mit.edu/
+          - img "MIT Open Learning" [ref=e194]
+        - generic [ref=e195]:
+          - generic [ref=e196]: Over 2,500 courses & materials
+          - generic [ref=e197]:
+            - text: Freely sharing knowledge with learners and educators around the world.
+            - link "Learn more" [ref=e198] [cursor=pointer]:
+              - /url: /about
+      - generic [ref=e200]:
+        - link "facebook" [ref=e202] [cursor=pointer]:
+          - /url: https://www.facebook.com/MITOCW
+          - img "facebook" [ref=e203]
+        - link "instagram" [ref=e205] [cursor=pointer]:
+          - /url: https://www.instagram.com/mitocw
+          - img "instagram" [ref=e206]
+        - link "x (formerly twitter)" [ref=e208] [cursor=pointer]:
+          - /url: https://twitter.com/MITOCW
+          - img "x (formerly twitter)" [ref=e209]
+        - link "youtube" [ref=e211] [cursor=pointer]:
+          - /url: https://www.youtube.com/mitocw
+          - img "youtube" [ref=e212]
+        - link "linkedin" [ref=e214] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/mit-opencourseware/
+          - img "linkedin" [ref=e215]
+        - link "bluesky" [ref=e217] [cursor=pointer]:
+          - /url: https://bsky.app/profile/mitocw.bsky.social
+          - img "bluesky" [ref=e218]
+        - link "mastodon" [ref=e220] [cursor=pointer]:
+          - /url: https://mastodon.social/@mitocw
+          - img "mastodon" [ref=e221]
+    - generic [ref=e223]:
+      - generic [ref=e225]:
+        - generic [ref=e226]: © 2001–2026 Massachusetts Institute of Technology
+        - link "Accessibility" [ref=e228] [cursor=pointer]:
+          - /url: https://accessibility.mit.edu
+        - link "Creative Commons License" [ref=e230] [cursor=pointer]:
+          - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+        - link "Terms and Conditions" [ref=e232] [cursor=pointer]:
+          - /url: /pages/privacy-and-terms-of-use/
+      - generic [ref=e235]:
+        - text: "Proud member of:"
+        - link "Open Education Global" [ref=e236] [cursor=pointer]:
+          - /url: https://www.oeglobal.org/
+          - img "Open Education Global" [ref=e237]

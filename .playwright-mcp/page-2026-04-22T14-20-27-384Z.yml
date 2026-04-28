@@ -1,0 +1,18 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "Logo" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - img "Logo" [ref=e7]
+      - img [ref=e9]
+  - generic [ref=e12]:
+    - generic [ref=e14]:
+      - heading "The requested resource could not be found." [level=1] [ref=e15]
+      - heading "Return to the home page" [level=3] [ref=e16]:
+        - link "Return to the home page" [ref=e17] [cursor=pointer]:
+          - /url: /
+    - search [ref=e20]:
+      - textbox "curriculum search box" [ref=e22]:
+        - /placeholder: Search for curricula
+      - button "Search for curricula" [ref=e23] [cursor=pointer]:
+        - generic [ref=e24]: 

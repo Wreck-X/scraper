@@ -1,0 +1,286 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down expand_more
+    - generic [ref=e5]:
+      - link "MIT OpenCourseWare" [ref=e8] [cursor=pointer]:
+        - /url: /
+        - img "MIT OpenCourseWare" [ref=e9]
+      - generic [ref=e10]:
+        - link "search" [ref=e11] [cursor=pointer]:
+          - /url: /search/
+          - generic [ref=e12]: search
+        - link "Give Now - Donate to MIT OpenCourseWare" [ref=e13] [cursor=pointer]:
+          - /url: https://giving.mit.edu/give/to/ocw/?utm_source=ocw&utm_medium=homepage_banner&utm_campaign=nextgen_home
+          - generic [ref=e14]: GIVE NOW
+        - link "about ocw" [ref=e15] [cursor=pointer]:
+          - /url: /about
+        - link "help & faqs" [ref=e16] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us
+        - link "contact us" [ref=e17] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us/requests/new
+  - generic [ref=e21]:
+    - text: 18.01SC | Fall 2010 | Undergraduate
+    - heading "Single Variable Calculus" [level=1] [ref=e22]:
+      - link "Single Variable Calculus" [ref=e23] [cursor=pointer]:
+        - /url: /courses/18-01sc-single-variable-calculus-fall-2010/
+  - generic [ref=e25]:
+    - navigation "Course materials" [ref=e29]:
+      - list [ref=e30]:
+        - listitem [ref=e31]:
+          - link "Syllabus" [ref=e34] [cursor=pointer]:
+            - /url: /courses/18-01sc-single-variable-calculus-fall-2010/pages/syllabus/
+        - listitem [ref=e35]:
+          - generic [ref=e36]:
+            - link "1. Differentiation" [ref=e38] [cursor=pointer]:
+              - /url: /courses/18-01sc-single-variable-calculus-fall-2010/pages/1.-differentiation/
+            - button "Subsections for 1. Differentiation" [ref=e39] [cursor=pointer]:
+              - generic [ref=e40]: keyboard_arrow_down
+        - listitem [ref=e41]:
+          - generic [ref=e42]:
+            - link "2. Applications of Differentiation" [ref=e44] [cursor=pointer]:
+              - /url: /courses/18-01sc-single-variable-calculus-fall-2010/pages/unit-2-applications-of-differentiation/
+            - button "Subsections for 2. Applications of Differentiation" [ref=e45] [cursor=pointer]:
+              - generic [ref=e46]: keyboard_arrow_down
+        - listitem [ref=e47]:
+          - generic [ref=e48]:
+            - link "3. The Definite Integral and its Applications" [ref=e50] [cursor=pointer]:
+              - /url: /courses/18-01sc-single-variable-calculus-fall-2010/pages/unit-3-the-definite-integral-and-its-applications/
+            - button "Subsections for 3. The Definite Integral and its Applications" [ref=e51] [cursor=pointer]:
+              - generic [ref=e52]: keyboard_arrow_down
+        - listitem [ref=e53]:
+          - generic [ref=e54]:
+            - link "4. Techniques of Integration" [ref=e56] [cursor=pointer]:
+              - /url: /courses/18-01sc-single-variable-calculus-fall-2010/pages/unit-4-techniques-of-integration/
+            - button "Subsections for 4. Techniques of Integration" [ref=e57] [cursor=pointer]:
+              - generic [ref=e58]: keyboard_arrow_down
+        - listitem [ref=e59]:
+          - generic [ref=e60]:
+            - link "5. Exploring the Infinite" [ref=e62] [cursor=pointer]:
+              - /url: /courses/18-01sc-single-variable-calculus-fall-2010/pages/unit-5-exploring-the-infinite/
+            - button "Subsections for 5. Exploring the Infinite" [ref=e63] [cursor=pointer]:
+              - generic [ref=e64]: keyboard_arrow_down
+        - listitem [ref=e65]:
+          - link "Final Exam" [ref=e68] [cursor=pointer]:
+            - /url: /courses/18-01sc-single-variable-calculus-fall-2010/pages/final-exam/
+    - generic [ref=e72]:
+      - generic [ref=e75]:
+        - banner [ref=e76]:
+          - generic [ref=e78]:
+            - generic [ref=e79]: "Part A: Definition and Basic Rules"
+            - heading "Problem Set 1" [level=2] [ref=e80]
+        - article [ref=e81]:
+          - main [ref=e82]:
+            - paragraph [ref=e83]:
+              - text: «
+              - link "Previous" [ref=e84] [cursor=pointer]:
+                - /url: /courses/18-01sc-single-variable-calculus-fall-2010/pages/1.-differentiation/part-a-definition-and-basic-rules/session-12-higher-derivatives/
+              - text: "|"
+              - link "Next" [ref=e85] [cursor=pointer]:
+                - /url: /courses/18-01sc-single-variable-calculus-fall-2010/pages/1.-differentiation/part-b-implicit-differentiation-and-inverse-functions/
+              - text: »
+            - heading "Overview" [level=3] [ref=e86]
+            - paragraph [ref=e87]: "In this session you will:"
+            - list [ref=e88]:
+              - listitem [ref=e89]: Do practice problems
+              - listitem [ref=e90]: Use the solutions to check your work
+            - heading "Problem Set" [level=3] [ref=e91]
+            - paragraph [ref=e92]:
+              - text: Use
+              - link "Differentiation (PDF)" [ref=e93] [cursor=pointer]:
+                - /url: /courses/18-01sc-single-variable-calculus-fall-2010/resources/mit18_01sc_pset1prb/
+              - text: to do the problems below.
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - table [ref=e94]:
+              - rowgroup [ref=e95]:
+                - row "Section Topic Exercises" [ref=e96]:
+                  - columnheader "Section" [ref=e97]
+                  - columnheader "Topic" [ref=e98]
+                  - columnheader "Exercises" [ref=e99]
+              - rowgroup [ref=e100]:
+                - row "1A Graphing 1b, 2b, 3a, 3b, 3e, 6b, 7b" [ref=e101]:
+                  - cell "1A" [ref=e102]
+                  - cell "Graphing" [ref=e103]
+                  - cell "1b, 2b, 3a, 3b, 3e, 6b, 7b" [ref=e104]
+                - row "1B Velocity and rates of change 1a, 1b, 1c" [ref=e105]:
+                  - cell "1B" [ref=e106]
+                  - cell "Velocity and rates of change" [ref=e107]
+                  - cell "1a, 1b, 1c" [ref=e108]
+                - row "1C Slope and derivative 1a, 3a, 3b, 3e, 4a, 4b, 5, 6, 2" [ref=e109]:
+                  - cell "1C" [ref=e110]
+                  - cell "Slope and derivative" [ref=e111]
+                  - cell "1a, 3a, 3b, 3e, 4a, 4b, 5, 6, 2" [ref=e112]
+                - row "1D Limits and continuity 1a, 1c, 1d, 1f, 1g, 3a, 3c, 3d, 3e, 6a, 8a" [ref=e113]:
+                  - cell "1D" [ref=e114]
+                  - cell "Limits and continuity" [ref=e115]
+                  - cell "1a, 1c, 1d, 1f, 1g, 3a, 3c, 3d, 3e, 6a, 8a" [ref=e116]
+                - row "1E Differentiation formulas, polynomials, products, quotients 1a, 1c, 2b, 3, 4b, 5a, 5c" [ref=e117]:
+                  - cell "1E" [ref=e118]
+                  - cell "Differentiation formulas, polynomials, products, quotients" [ref=e119]
+                  - cell "1a, 1c, 2b, 3, 4b, 5a, 5c" [ref=e120]
+                - row "1J Trigonometric functions 1e, 2" [ref=e121]:
+                  - cell "1J" [ref=e122]
+                  - cell "Trigonometric functions" [ref=e123]
+                  - cell "1e, 2" [ref=e124]
+                - row "1F Chain rule, implicit differentiation 1a, 1b, 2, 6, 7b, 7c" [ref=e125]:
+                  - cell "1F" [ref=e126]
+                  - cell "Chain rule, implicit differentiation" [ref=e127]
+                  - cell "1a, 1b, 2, 6, 7b, 7c" [ref=e128]
+                - row "1J Trigonometric functions, continued 1a, 1k, 1m" [ref=e129]:
+                  - cell "1J" [ref=e130]
+                  - cell "Trigonometric functions, continued" [ref=e131]
+                  - cell "1a, 1k, 1m" [ref=e132]
+                - row "1G Higher derivatives 1b, 1c, 5a" [ref=e133]:
+                  - cell "1G" [ref=e134]
+                  - cell "Higher derivatives" [ref=e135]
+                  - cell "1b, 1c, 5a" [ref=e136]
+            - heading "Solutions" [level=4] [ref=e137]
+            - paragraph [ref=e138]:
+              - link "Solutions to Differentiation problems (PDF)" [ref=e139] [cursor=pointer]:
+                - /url: /courses/18-01sc-single-variable-calculus-fall-2010/resources/mit18_01sc_pset1sol/
+            - paragraph [ref=e140]:
+              - emphasis [ref=e141]: This problem set is from exercises and solutions written by David Jerison and Arthur Mattuck.
+            - paragraph [ref=e142]:
+              - text: «
+              - link "Previous" [ref=e143] [cursor=pointer]:
+                - /url: /courses/18-01sc-single-variable-calculus-fall-2010/pages/1.-differentiation/part-a-definition-and-basic-rules/session-12-higher-derivatives/
+              - text: "|"
+              - link "Next" [ref=e144] [cursor=pointer]:
+                - /url: /courses/18-01sc-single-variable-calculus-fall-2010/pages/1.-differentiation/part-b-implicit-differentiation-and-inverse-functions/
+              - text: »
+      - button "Course Info" [expanded] [ref=e145] [cursor=pointer]
+      - generic [ref=e146]:
+        - generic [ref=e147]:
+          - heading "Course Info" [level=2] [ref=e149]
+          - generic [ref=e152]:
+            - generic [ref=e153]:
+              - heading "Instructor" [level=5] [ref=e154]
+              - list [ref=e156]:
+                - listitem [ref=e157]:
+                  - link "Prof. David Jerison" [ref=e158] [cursor=pointer]:
+                    - /url: /search/?q=Prof.+David+Jerison
+            - generic [ref=e159]:
+              - heading "Departments" [level=5] [ref=e160]
+              - list [ref=e162]:
+                - listitem [ref=e163]:
+                  - link "Mathematics" [ref=e164] [cursor=pointer]:
+                    - /url: /search/?d=Mathematics
+            - generic [ref=e165]:
+              - heading "As Taught In" [level=5] [ref=e166]
+              - generic [ref=e167]: Fall 2010
+            - generic [ref=e168]:
+              - heading "Level" [level=5] [ref=e169]
+              - link "Undergraduate" [ref=e171] [cursor=pointer]:
+                - /url: /search/?l=Undergraduate
+        - generic [ref=e172]:
+          - generic [ref=e173]:
+            - heading "Topics" [level=5] [ref=e174]
+            - list [ref=e175]:
+              - listitem [ref=e176]:
+                - generic [ref=e177]:
+                  - button "Mathematics subtopics" [expanded] [ref=e178] [cursor=pointer]:
+                    - generic [ref=e179]: expand_more
+                  - link "Mathematics" [ref=e181] [cursor=pointer]:
+                    - /url: /search/?t=Mathematics
+                - list "Subtopics" [ref=e182]:
+                  - listitem [ref=e183]:
+                    - link "Calculus" [ref=e186] [cursor=pointer]:
+                      - /url: /search/?t=Calculus
+                    - list "Specialties"
+                  - listitem [ref=e187]:
+                    - link "Differential Equations" [ref=e190] [cursor=pointer]:
+                      - /url: /search/?t=Differential+Equations
+                    - list "Specialties"
+          - generic [ref=e191]:
+            - heading "Learning Resource Types" [level=5] [ref=e192]
+            - generic [ref=e194]:
+              - generic [ref=e197]:
+                - generic [ref=e198]: grading
+                - generic [ref=e199]: Exam Solutions
+              - generic [ref=e202]:
+                - generic [ref=e203]: grading
+                - generic [ref=e204]: Exams
+              - generic [ref=e207]:
+                - generic [ref=e208]: notes
+                - generic [ref=e209]: Lecture Notes
+              - generic [ref=e212]:
+                - generic [ref=e213]: theaters
+                - generic [ref=e214]: Lecture Videos
+              - generic [ref=e217]:
+                - generic [ref=e218]: assignment_turned_in
+                - generic [ref=e219]: Problem Set Solutions
+              - generic [ref=e222]:
+                - generic [ref=e223]: assignment
+                - generic [ref=e224]: Problem Sets
+              - generic [ref=e227]:
+                - generic [ref=e228]: theaters
+                - generic [ref=e229]: Problem-solving Videos
+          - separator [ref=e230]
+          - button "Download Course" [ref=e232] [cursor=pointer]:
+            - generic [ref=e233]: Download Course
+  - generic [ref=e235]:
+    - generic [ref=e237]:
+      - generic [ref=e239]:
+        - link "MIT Open Learning" [ref=e240] [cursor=pointer]:
+          - /url: https://openlearning.mit.edu/
+          - img "MIT Open Learning" [ref=e241]
+        - generic [ref=e242]:
+          - generic [ref=e243]: Over 2,500 courses & materials
+          - generic [ref=e244]:
+            - text: Freely sharing knowledge with learners and educators around the world.
+            - link "Learn more" [ref=e245] [cursor=pointer]:
+              - /url: /about
+      - generic [ref=e247]:
+        - link "facebook" [ref=e249] [cursor=pointer]:
+          - /url: https://www.facebook.com/MITOCW
+          - img "facebook" [ref=e250]
+        - link "instagram" [ref=e252] [cursor=pointer]:
+          - /url: https://www.instagram.com/mitocw
+          - img "instagram" [ref=e253]
+        - link "x (formerly twitter)" [ref=e255] [cursor=pointer]:
+          - /url: https://twitter.com/MITOCW
+          - img "x (formerly twitter)" [ref=e256]
+        - link "youtube" [ref=e258] [cursor=pointer]:
+          - /url: https://www.youtube.com/mitocw
+          - img "youtube" [ref=e259]
+        - link "linkedin" [ref=e261] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/mit-opencourseware/
+          - img "linkedin" [ref=e262]
+        - link "bluesky" [ref=e264] [cursor=pointer]:
+          - /url: https://bsky.app/profile/mitocw.bsky.social
+          - img "bluesky" [ref=e265]
+        - link "mastodon" [ref=e267] [cursor=pointer]:
+          - /url: https://mastodon.social/@mitocw
+          - img "mastodon" [ref=e268]
+    - generic [ref=e270]:
+      - generic [ref=e272]:
+        - generic [ref=e273]: © 2001–2026 Massachusetts Institute of Technology
+        - link "Accessibility" [ref=e275] [cursor=pointer]:
+          - /url: https://accessibility.mit.edu
+        - link "Creative Commons License" [ref=e277] [cursor=pointer]:
+          - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+        - link "Terms and Conditions" [ref=e279] [cursor=pointer]:
+          - /url: /pages/privacy-and-terms-of-use/
+      - generic [ref=e282]:
+        - text: "Proud member of:"
+        - link "Open Education Global" [ref=e283] [cursor=pointer]:
+          - /url: https://www.oeglobal.org/
+          - img "Open Education Global" [ref=e284]

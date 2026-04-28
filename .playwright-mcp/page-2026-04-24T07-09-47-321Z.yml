@@ -1,0 +1,206 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - text: keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down expand_more expand_more
+      - generic [ref=e5]:
+        - link "MIT OpenCourseWare" [ref=e8] [cursor=pointer]:
+          - /url: /
+          - img "MIT OpenCourseWare" [ref=e9]
+        - generic [ref=e10]:
+          - link "search" [ref=e11] [cursor=pointer]:
+            - /url: /search/
+            - generic [ref=e12]: search
+          - link "Give Now - Donate to MIT OpenCourseWare" [ref=e13] [cursor=pointer]:
+            - /url: https://giving.mit.edu/give/to/ocw/?utm_source=ocw&utm_medium=homepage_banner&utm_campaign=nextgen_home
+            - generic [ref=e14]: GIVE NOW
+          - link "about ocw" [ref=e15] [cursor=pointer]:
+            - /url: /about
+          - link "help & faqs" [ref=e16] [cursor=pointer]:
+            - /url: https://mitocw.zendesk.com/hc/en-us
+          - link "contact us" [ref=e17] [cursor=pointer]:
+            - /url: https://mitocw.zendesk.com/hc/en-us/requests/new
+      - generic [ref=e21]:
+        - text: 7.01SC | Fall 2011 | Undergraduate
+        - heading "Fundamentals of Biology" [level=1] [ref=e22]:
+          - link "Fundamentals of Biology" [ref=e23] [cursor=pointer]:
+            - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/
+    - generic [ref=e25]:
+      - navigation "Course materials" [ref=e29]:
+        - list [ref=e30]:
+          - listitem [ref=e31]:
+            - generic [ref=e32]:
+              - link "Syllabus" [ref=e34] [cursor=pointer]:
+                - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/syllabus/
+              - button "Subsections for Syllabus" [ref=e35] [cursor=pointer]:
+                - generic [ref=e36]: keyboard_arrow_down
+          - listitem [ref=e37]:
+            - generic [ref=e38]:
+              - link "Biochemistry" [ref=e40] [cursor=pointer]:
+                - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/biochemistry/
+              - button "Subsections for Biochemistry" [ref=e41] [cursor=pointer]:
+                - generic [ref=e42]: keyboard_arrow_down
+          - listitem [ref=e43]:
+            - generic [ref=e44]:
+              - link "Molecular Biology" [ref=e46] [cursor=pointer]:
+                - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/molecular-biology/
+              - button "Subsections for Molecular Biology" [ref=e47] [cursor=pointer]:
+                - generic [ref=e48]: keyboard_arrow_down
+          - listitem [ref=e49]:
+            - generic [ref=e50]:
+              - link "Genetics" [ref=e52] [cursor=pointer]:
+                - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/genetics/
+              - button "Subsections for Genetics" [ref=e53] [cursor=pointer]:
+                - generic [ref=e54]: keyboard_arrow_down
+          - listitem [ref=e55]:
+            - generic [ref=e56]:
+              - link "Recombinant DNA" [ref=e58] [cursor=pointer]:
+                - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/recombinant-dna/
+              - button "Subsections for Recombinant DNA" [ref=e59] [cursor=pointer]:
+                - generic [ref=e60]: keyboard_arrow_down
+          - listitem [ref=e61]:
+            - link "Resource Index" [ref=e64] [cursor=pointer]:
+              - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/resource-index/
+      - generic [ref=e67]:
+        - generic [ref=e69]:
+          - heading "Course Description" [level=4] [ref=e70]
+          - generic [ref=e71]:
+            - paragraph [ref=e72]:
+              - emphasis [ref=e73]: Fundamentals of Biology
+              - text: focuses on the basic principles of biochemistry, molecular biology, genetics, and recombinant DNA. These principles are necessary to understanding the basic mechanisms of life and anchor the biological knowledge that is required to understand many of the challenges in everyday life, from human …
+            - button "Show more" [ref=e74] [cursor=pointer]
+        - generic [ref=e76]:
+          - heading "Course Info" [level=2] [ref=e78]
+          - generic [ref=e80]:
+            - generic [ref=e81]:
+              - generic [ref=e82]:
+                - heading "Instructors" [level=5] [ref=e83]
+                - list [ref=e85]:
+                  - listitem [ref=e86]:
+                    - link "Prof. Eric Lander" [ref=e87] [cursor=pointer]:
+                      - /url: /search/?q=Prof.+Eric+Lander
+                  - listitem [ref=e88]:
+                    - link "Prof. Robert Weinberg" [ref=e89] [cursor=pointer]:
+                      - /url: /search/?q=Prof.+Robert+Weinberg
+                  - listitem [ref=e90]:
+                    - link "Prof. Tyler Jacks" [ref=e91] [cursor=pointer]:
+                      - /url: /search/?q=Prof.+Tyler+Jacks
+                  - listitem [ref=e92]:
+                    - link "Prof. Hazel Sive" [ref=e93] [cursor=pointer]:
+                      - /url: /search/?q=Prof.+Hazel+Sive
+                  - listitem [ref=e94]:
+                    - link "Prof. Graham Walker" [ref=e95] [cursor=pointer]:
+                      - /url: /search/?q=Prof.+Graham+Walker
+                  - listitem [ref=e96]:
+                    - link "Prof. Sallie Chisholm" [ref=e97] [cursor=pointer]:
+                      - /url: /search/?q=Prof.+Sallie+Chisholm
+                  - listitem [ref=e98]:
+                    - link "Dr. Michelle Mischke" [ref=e99] [cursor=pointer]:
+                      - /url: /search/?q=Dr.+Michelle+Mischke
+              - generic [ref=e100]:
+                - heading "Departments" [level=5] [ref=e101]
+                - list [ref=e103]:
+                  - listitem [ref=e104]:
+                    - link "Biology" [ref=e105] [cursor=pointer]:
+                      - /url: /search/?d=Biology
+            - generic [ref=e108]:
+              - heading "Topics" [level=5] [ref=e109]
+              - list [ref=e110]:
+                - listitem [ref=e111]:
+                  - generic [ref=e112]:
+                    - button "Science subtopics" [expanded] [ref=e113] [cursor=pointer]:
+                      - generic [ref=e114]: expand_more
+                    - link "Science" [ref=e116] [cursor=pointer]:
+                      - /url: /search/?t=Science
+                  - list "Subtopics" [ref=e117]:
+                    - listitem [ref=e118]:
+                      - link "Biology" [ref=e121] [cursor=pointer]:
+                        - /url: /search/?t=Biology
+                      - list "Specialties"
+        - generic [ref=e123]:
+          - heading "Learning Resource Types" [level=5] [ref=e124]
+          - generic [ref=e126]:
+            - generic [ref=e129]:
+              - generic [ref=e130]: grading
+              - generic [ref=e131]: Exam Solutions
+            - generic [ref=e134]:
+              - generic [ref=e135]: grading
+              - generic [ref=e136]: Exams
+            - generic [ref=e139]:
+              - generic [ref=e140]: notes
+              - generic [ref=e141]: Lecture Notes
+            - generic [ref=e144]:
+              - generic [ref=e145]: theaters
+              - generic [ref=e146]: Lecture Videos
+            - generic [ref=e149]:
+              - generic [ref=e150]: assignment_turned_in
+              - generic [ref=e151]: Problem Set Solutions
+            - generic [ref=e154]:
+              - generic [ref=e155]: assignment
+              - generic [ref=e156]: Problem Sets
+            - generic [ref=e159]:
+              - generic [ref=e160]: theaters
+              - generic [ref=e161]: Tutorial Videos
+      - generic [ref=e165]:
+        - generic [ref=e166]:
+          - img "An illustration showing the double helix structure of DNA" [ref=e168]
+          - generic [ref=e170]:
+            - text: An illustration showing the double helix structure of DNA (Image courtesy of the
+            - link "National Human Genome Research Institute (opens in a new tab)" [ref=e171] [cursor=pointer]:
+              - /url: http://www.genome.gov/
+              - text: National Human Genome Research Institute
+            - text: ).
+        - generic [ref=e172]:
+          - separator [ref=e173]
+          - button "Download Course" [ref=e175] [cursor=pointer]:
+            - generic [ref=e176]: Download Course
+    - generic [ref=e178]:
+      - generic [ref=e180]:
+        - generic [ref=e182]:
+          - link "MIT Open Learning" [ref=e183] [cursor=pointer]:
+            - /url: https://openlearning.mit.edu/
+            - img "MIT Open Learning" [ref=e184]
+          - generic [ref=e185]:
+            - generic [ref=e186]: Over 2,500 courses & materials
+            - generic [ref=e187]:
+              - text: Freely sharing knowledge with learners and educators around the world.
+              - link "Learn more" [ref=e188] [cursor=pointer]:
+                - /url: /about
+        - generic [ref=e190]:
+          - link "facebook" [ref=e192] [cursor=pointer]:
+            - /url: https://www.facebook.com/MITOCW
+            - img "facebook" [ref=e193]
+          - link "instagram" [ref=e195] [cursor=pointer]:
+            - /url: https://www.instagram.com/mitocw
+            - img "instagram" [ref=e196]
+          - link "x (formerly twitter)" [ref=e198] [cursor=pointer]:
+            - /url: https://twitter.com/MITOCW
+            - img "x (formerly twitter)" [ref=e199]
+          - link "youtube" [ref=e201] [cursor=pointer]:
+            - /url: https://www.youtube.com/mitocw
+            - img "youtube" [ref=e202]
+          - link "linkedin" [ref=e204] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/mit-opencourseware/
+            - img "linkedin" [ref=e205]
+          - link "bluesky" [ref=e207] [cursor=pointer]:
+            - /url: https://bsky.app/profile/mitocw.bsky.social
+            - img "bluesky" [ref=e208]
+          - link "mastodon" [ref=e210] [cursor=pointer]:
+            - /url: https://mastodon.social/@mitocw
+            - img "mastodon" [ref=e211]
+      - generic [ref=e213]:
+        - generic [ref=e215]:
+          - generic [ref=e216]: © 2001–2026 Massachusetts Institute of Technology
+          - link "Accessibility" [ref=e218] [cursor=pointer]:
+            - /url: https://accessibility.mit.edu
+          - link "Creative Commons License" [ref=e220] [cursor=pointer]:
+            - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+          - link "Terms and Conditions" [ref=e222] [cursor=pointer]:
+            - /url: /pages/privacy-and-terms-of-use/
+        - generic [ref=e225]:
+          - text: "Proud member of:"
+          - link "Open Education Global" [ref=e226] [cursor=pointer]:
+            - /url: https://www.oeglobal.org/
+            - img "Open Education Global" [ref=e227]
+  - button "Open feedback survey" [ref=e228] [cursor=pointer]:
+    - iframe [ref=e229]:
+      - generic [ref=f2e4] [cursor=pointer]: Feedback

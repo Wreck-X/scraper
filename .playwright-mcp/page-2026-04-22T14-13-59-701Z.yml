@@ -1,0 +1,96 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - link "NYSED LOGO" [ref=e4] [cursor=pointer]:
+        - /url: http://www.nysed.gov/
+        - img "NYSED LOGO" [ref=e5]
+      - link "Skip To Content" [ref=e6] [cursor=pointer]:
+        - /url: "#content_column"
+    - generic [ref=e9]:
+      - textbox "Enter your Search." [ref=e10]
+      - button "Search Examinations" [ref=e11]
+    - heading "OSA" [level=1] [ref=e13]:
+      - link "OSA" [ref=e14] [cursor=pointer]:
+        - /url: http://www.nysed.gov/state-assessment
+    - heading "Office of State Assessment" [level=1] [ref=e16]
+  - generic [ref=e17]:
+    - list [ref=e19]:
+      - listitem [ref=e20]:
+        - link "English" [ref=e21] [cursor=pointer]:
+          - /url: https://www.nysedregents.org/regents_ela.html
+      - listitem [ref=e22]:
+        - link "Foreign Languages" [ref=e23] [cursor=pointer]:
+          - /url: https://www.nysedregents.org/regents_lang.html
+      - listitem [ref=e24]:
+        - link "Mathematics" [ref=e25] [cursor=pointer]:
+          - /url: https://www.nysedregents.org/regents_math.html
+      - listitem [ref=e26]:
+        - link "Science" [ref=e27] [cursor=pointer]:
+          - /url: https://www.nysedregents.org/regents_sci.html
+      - listitem [ref=e28]:
+        - link "Social Studies" [ref=e29] [cursor=pointer]:
+          - /url: https://www.nysedregents.org/regents_ss.html
+      - listitem [ref=e30]:
+        - link "Elementary and Intermediate" [ref=e31] [cursor=pointer]:
+          - /url: https://www.nysedregents.org/elementary-intermediate.html
+    - generic [ref=e33]:
+      - generic [ref=e34]:
+        - link "NYSED" [ref=e35] [cursor=pointer]:
+          - /url: http://www.nysed.gov/
+        - text: /
+        - link "P-12" [ref=e36] [cursor=pointer]:
+          - /url: http://www.nysed.gov/about/program-offices
+        - text: /
+        - link "OCAET" [ref=e37] [cursor=pointer]:
+          - /url: http://www.nysed.gov/curriculum-instruction
+        - text: /
+        - link "OSA" [ref=e38] [cursor=pointer]:
+          - /url: http://www.nysed.gov/state-assessment
+        - text: /
+        - link "Past Examinations" [ref=e39] [cursor=pointer]:
+          - /url: https://www.nysedregents.org/
+        - text: / Social Studies Regents Exams
+        - separator [ref=e40]
+      - generic [ref=e41]:
+        - heading "Social Studies Regents Exams" [level=2] [ref=e42]
+        - list [ref=e43]:
+          - listitem [ref=e44]:
+            - link "Regents Exam in Global History and Geography II" [ref=e45] [cursor=pointer]:
+              - /url: ghg2/home.html
+          - listitem [ref=e46]:
+            - link "United States History and Government" [ref=e47] [cursor=pointer]:
+              - /url: us-history-govt/home.html
+        - heading "Archives" [level=3] [ref=e48]
+        - list [ref=e49]:
+          - listitem [ref=e50]:
+            - 'link "Archive: United States History & Government" [ref=e51] [cursor=pointer]':
+              - /url: USHistoryGov/home.html
+          - listitem [ref=e52]:
+            - 'link "Archive: Transition Regents Examination in Global History and Geography – Grade 10" [ref=e53] [cursor=pointer]':
+              - /url: transitionghg10/home.html
+          - listitem [ref=e54]:
+            - 'link "Archive: Global History & Geography" [ref=e55] [cursor=pointer]':
+              - /url: GlobalHistoryGeography/
+      - list [ref=e57]:
+        - listitem [ref=e58]:
+          - link "Current Regents Examinations in Social Studies Essay Booklets" [ref=e59] [cursor=pointer]:
+            - /url: http://www.nysed.gov/state-assessment/testing-materials-duplication-schools
+          - img "PDF" [ref=e60]
+          - text: (84 Kb)
+      - generic [ref=e62]: "Last Updated: April 18, 2024"
+    - generic [ref=e63]:
+      - link "Contact" [ref=e64] [cursor=pointer]:
+        - /url: http://www.nysed.gov/state-assessment/contact-information
+      - heading "University of the State of New York - New York State Education Department" [level=3] [ref=e65]
+      - generic [ref=e66]:
+        - link "Contact NYSED" [ref=e67] [cursor=pointer]:
+          - /url: http://www.nysed.gov/contact-NYSED
+        - text: "|"
+        - link "Index A - Z" [ref=e68] [cursor=pointer]:
+          - /url: http://www.nysed.gov/about/index-a-z/
+        - text: "|"
+        - link "Accessibility" [ref=e69] [cursor=pointer]:
+          - /url: http://www.nysed.gov/terms-of-use#Accessibility
+        - text: "|"
+        - link "Terms of Use" [ref=e70] [cursor=pointer]:
+          - /url: http://www.nysed.gov/terms-of-use

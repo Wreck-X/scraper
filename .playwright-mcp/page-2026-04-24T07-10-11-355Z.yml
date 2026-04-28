@@ -1,0 +1,247 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_up keyboard_arrow_down expand_more expand_more
+    - generic [ref=e5]:
+      - link "MIT OpenCourseWare" [ref=e8] [cursor=pointer]:
+        - /url: /
+        - img "MIT OpenCourseWare" [ref=e9]
+      - generic [ref=e10]:
+        - link "search" [ref=e11] [cursor=pointer]:
+          - /url: /search/
+          - generic [ref=e12]: search
+        - link "Give Now - Donate to MIT OpenCourseWare" [ref=e13] [cursor=pointer]:
+          - /url: https://giving.mit.edu/give/to/ocw/?utm_source=ocw&utm_medium=homepage_banner&utm_campaign=nextgen_home
+          - generic [ref=e14]: GIVE NOW
+        - link "about ocw" [ref=e15] [cursor=pointer]:
+          - /url: /about
+        - link "help & faqs" [ref=e16] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us
+        - link "contact us" [ref=e17] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us/requests/new
+  - generic [ref=e21]:
+    - text: 7.01SC | Fall 2011 | Undergraduate
+    - heading "Fundamentals of Biology" [level=1] [ref=e22]:
+      - link "Fundamentals of Biology" [ref=e23] [cursor=pointer]:
+        - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/
+  - generic [ref=e25]:
+    - navigation "Course materials" [ref=e29]:
+      - list [ref=e30]:
+        - listitem [ref=e31]:
+          - generic [ref=e32]:
+            - link "Syllabus" [ref=e34] [cursor=pointer]:
+              - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/syllabus/
+            - button "Subsections for Syllabus" [ref=e35] [cursor=pointer]:
+              - generic [ref=e36]: keyboard_arrow_down
+        - listitem [ref=e37]:
+          - generic [ref=e38]:
+            - link "Biochemistry" [ref=e40] [cursor=pointer]:
+              - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/biochemistry/
+            - button "Subsections for Biochemistry" [ref=e41] [cursor=pointer]:
+              - generic [ref=e42]: keyboard_arrow_down
+        - listitem [ref=e43]:
+          - generic [ref=e44]:
+            - link "Molecular Biology" [ref=e46] [cursor=pointer]:
+              - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/molecular-biology/
+            - button "Subsections for Molecular Biology" [ref=e47] [cursor=pointer]:
+              - generic [ref=e48]: keyboard_arrow_down
+        - listitem [ref=e49]:
+          - generic [ref=e50]:
+            - link "Genetics" [ref=e52] [cursor=pointer]:
+              - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/genetics/
+            - button "Subsections for Genetics" [expanded] [ref=e53] [cursor=pointer]:
+              - generic [ref=e54]: keyboard_arrow_up
+          - list "Subsections for Genetics" [ref=e55]:
+            - listitem [ref=e56]:
+              - link "Mendel's Laws" [ref=e59] [cursor=pointer]:
+                - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/genetics/mendels-laws/
+            - listitem [ref=e60]:
+              - link "Linkage and Recombination, Genetic Maps" [ref=e63] [cursor=pointer]:
+                - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/genetics/linkage-and-recombination-genetic-maps/
+            - listitem [ref=e64]:
+              - link "Pedigrees" [ref=e67] [cursor=pointer]:
+                - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/genetics/pedigrees/
+            - listitem [ref=e68]:
+              - link "Biochemical Genetics" [ref=e71] [cursor=pointer]:
+                - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/genetics/biochemical-genetics/
+            - listitem [ref=e72]:
+              - link "Exam 3" [ref=e75] [cursor=pointer]:
+                - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/genetics/exam-3/
+        - listitem [ref=e76]:
+          - generic [ref=e77]:
+            - link "Recombinant DNA" [ref=e79] [cursor=pointer]:
+              - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/recombinant-dna/
+            - button "Subsections for Recombinant DNA" [ref=e80] [cursor=pointer]:
+              - generic [ref=e81]: keyboard_arrow_down
+        - listitem [ref=e82]:
+          - link "Resource Index" [ref=e85] [cursor=pointer]:
+            - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/resource-index/
+    - generic [ref=e89]:
+      - generic [ref=e92]:
+        - banner [ref=e93]:
+          - heading "Genetics" [level=2] [ref=e96]
+        - article [ref=e97]:
+          - main [ref=e98]:
+            - paragraph [ref=e99]:
+              - text: «
+              - link "Previous" [ref=e100] [cursor=pointer]:
+                - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/molecular-biology/exam-2/
+              - text: "|"
+              - link "Next" [ref=e101] [cursor=pointer]:
+                - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/genetics/mendels-laws/
+              - text: »
+            - paragraph [ref=e102]:
+              - img "a diagram of a human pedigree chart" [ref=e103]
+            - paragraph [ref=e104]: A diagram of a human pedigree chart (image by Michelle Mischke).
+            - paragraph [ref=e105]: This unit will cover the background and assumptions that Mendel made regarding the inheritance of particular traits, the hypotheses he developed, the experiments he performed to test the hypotheses, and the conclusions he made. We will explore why inheritance does not always follow Mendel’s rules, or the rules predicted for the chromosome theory of inheritance, and how the pattern of inheritance depends upon the location of the genes studied with respect to one another. We will study the inheritance of genes in humans, using pedigree analysis. Finally, we will cover how genetics can be used to study biochemistry, and how a collection of mutants with the same phenotype can be used to study a biochemical pathway.
+            - paragraph [ref=e106]: During this unit, you will be introduced to common genetic terms and learn to use them accurately. You will predict the outcome of genetic crosses involving one, two or three unlinked genes, as well as one, two, or three linked genes. In addition, you will design genetic crosses that can determine the genotype of an individual, and whether a trait is dominant or recessive. You will then draw a simple genetic map based upon data from test crosses. You will also construct a pedigree based on a family history, and analyze the information in the pedigree by applying the laws of inheritance.
+            - paragraph [ref=e107]: By the end of this unit, you will understand the relationship of meiosis to Mendelian inheritance and Punnett Squares, and why Mendel’s laws of inheritance do not apply to linked genes. You will understand the linear arrangement of genes along a chromosome, and how meiosis and crossing over results in recombinant gametes. You will be able to determine the mode of inheritance of a trait based upon the information in a pedigree, and predict the probability that a child of particular parents would inherit the trait in question.
+            - paragraph [ref=e108]: Finally, you will become familiar with the life cycle of yeast and understand the difference between a genetic screen and a genetic selection. You will have learned why mutants with mutations in different genes can have the same phenotype. You will understand tests of dominance, complementation, and epistasis, and why they are performed.
+            - paragraph [ref=e109]:
+              - text: Looking for something specific in this course? The
+              - link "Resource Index" [ref=e110] [cursor=pointer]:
+                - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/resource-index/
+              - text: compiles links to most course resources in a single page.
+            - paragraph [ref=e111]:
+              - text: «
+              - link "Previous" [ref=e112] [cursor=pointer]:
+                - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/molecular-biology/exam-2/
+              - text: "|"
+              - link "Next" [ref=e113] [cursor=pointer]:
+                - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/genetics/mendels-laws/
+              - text: »
+      - button "Course Info" [expanded] [ref=e114] [cursor=pointer]
+      - generic [ref=e115]:
+        - generic [ref=e116]:
+          - heading "Course Info" [level=2] [ref=e118]
+          - generic [ref=e121]:
+            - generic [ref=e122]:
+              - heading "Instructors" [level=5] [ref=e123]
+              - generic [ref=e125]:
+                - link "expand_more" [ref=e126] [cursor=pointer]:
+                  - /url: "#partial-collapse-container_instructors"
+                  - generic [ref=e128]: expand_more
+                - list [ref=e130]:
+                  - listitem [ref=e131]:
+                    - link "Prof. Eric Lander" [ref=e132] [cursor=pointer]:
+                      - /url: /search/?q=Prof.+Eric+Lander
+                  - listitem [ref=e133]:
+                    - link "Prof. Robert Weinberg" [ref=e134] [cursor=pointer]:
+                      - /url: /search/?q=Prof.+Robert+Weinberg
+                  - listitem [ref=e135]:
+                    - link "Prof. Tyler Jacks" [ref=e136] [cursor=pointer]:
+                      - /url: /search/?q=Prof.+Tyler+Jacks
+                  - listitem [ref=e137]:
+                    - link "Prof. Hazel Sive" [ref=e138] [cursor=pointer]:
+                      - /url: /search/?q=Prof.+Hazel+Sive
+                  - listitem [ref=e139]:
+                    - link "Prof. Graham Walker" [ref=e140] [cursor=pointer]:
+                      - /url: /search/?q=Prof.+Graham+Walker
+                  - listitem [ref=e141]:
+                    - link "Prof. Sallie Chisholm" [ref=e142] [cursor=pointer]:
+                      - /url: /search/?q=Prof.+Sallie+Chisholm
+                  - listitem [ref=e143]:
+                    - link "Dr. Michelle Mischke" [ref=e144] [cursor=pointer]:
+                      - /url: /search/?q=Dr.+Michelle+Mischke
+            - generic [ref=e146]:
+              - heading "Departments" [level=5] [ref=e147]
+              - list [ref=e149]:
+                - listitem [ref=e150]:
+                  - link "Biology" [ref=e151] [cursor=pointer]:
+                    - /url: /search/?d=Biology
+            - generic [ref=e152]:
+              - heading "As Taught In" [level=5] [ref=e153]
+              - generic [ref=e154]: Fall 2011
+            - generic [ref=e155]:
+              - heading "Level" [level=5] [ref=e156]
+              - link "Undergraduate" [ref=e158] [cursor=pointer]:
+                - /url: /search/?l=Undergraduate
+        - generic [ref=e159]:
+          - generic [ref=e160]:
+            - heading "Topics" [level=5] [ref=e161]
+            - list [ref=e162]:
+              - listitem [ref=e163]:
+                - generic [ref=e164]:
+                  - button "Science subtopics" [expanded] [ref=e165] [cursor=pointer]:
+                    - generic [ref=e166]: expand_more
+                  - link "Science" [ref=e168] [cursor=pointer]:
+                    - /url: /search/?t=Science
+                - list "Subtopics" [ref=e169]:
+                  - listitem [ref=e170]:
+                    - link "Biology" [ref=e173] [cursor=pointer]:
+                      - /url: /search/?t=Biology
+                    - list "Specialties"
+          - generic [ref=e174]:
+            - heading "Learning Resource Types" [level=5] [ref=e175]
+            - generic [ref=e177]:
+              - generic [ref=e180]:
+                - generic [ref=e181]: grading
+                - generic [ref=e182]: Exam Solutions
+              - generic [ref=e185]:
+                - generic [ref=e186]: grading
+                - generic [ref=e187]: Exams
+              - generic [ref=e190]:
+                - generic [ref=e191]: notes
+                - generic [ref=e192]: Lecture Notes
+              - generic [ref=e195]:
+                - generic [ref=e196]: theaters
+                - generic [ref=e197]: Lecture Videos
+              - generic [ref=e200]:
+                - generic [ref=e201]: assignment_turned_in
+                - generic [ref=e202]: Problem Set Solutions
+              - generic [ref=e205]:
+                - generic [ref=e206]: assignment
+                - generic [ref=e207]: Problem Sets
+              - generic [ref=e210]:
+                - generic [ref=e211]: theaters
+                - generic [ref=e212]: Tutorial Videos
+          - separator [ref=e213]
+          - button "Download Course" [ref=e215] [cursor=pointer]:
+            - generic [ref=e216]: Download Course
+  - generic [ref=e218]:
+    - generic [ref=e220]:
+      - generic [ref=e222]:
+        - link "MIT Open Learning" [ref=e223] [cursor=pointer]:
+          - /url: https://openlearning.mit.edu/
+          - img "MIT Open Learning" [ref=e224]
+        - generic [ref=e225]:
+          - generic [ref=e226]: Over 2,500 courses & materials
+          - generic [ref=e227]:
+            - text: Freely sharing knowledge with learners and educators around the world.
+            - link "Learn more" [ref=e228] [cursor=pointer]:
+              - /url: /about
+      - generic [ref=e230]:
+        - link "facebook" [ref=e232] [cursor=pointer]:
+          - /url: https://www.facebook.com/MITOCW
+          - img "facebook" [ref=e233]
+        - link "instagram" [ref=e235] [cursor=pointer]:
+          - /url: https://www.instagram.com/mitocw
+          - img "instagram" [ref=e236]
+        - link "x (formerly twitter)" [ref=e238] [cursor=pointer]:
+          - /url: https://twitter.com/MITOCW
+          - img "x (formerly twitter)" [ref=e239]
+        - link "youtube" [ref=e241] [cursor=pointer]:
+          - /url: https://www.youtube.com/mitocw
+          - img "youtube" [ref=e242]
+        - link "linkedin" [ref=e244] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/mit-opencourseware/
+          - img "linkedin" [ref=e245]
+        - link "bluesky" [ref=e247] [cursor=pointer]:
+          - /url: https://bsky.app/profile/mitocw.bsky.social
+          - img "bluesky" [ref=e248]
+        - link "mastodon" [ref=e250] [cursor=pointer]:
+          - /url: https://mastodon.social/@mitocw
+          - img "mastodon" [ref=e251]
+    - generic [ref=e253]:
+      - generic [ref=e255]:
+        - generic [ref=e256]: © 2001–2026 Massachusetts Institute of Technology
+        - link "Accessibility" [ref=e258] [cursor=pointer]:
+          - /url: https://accessibility.mit.edu
+        - link "Creative Commons License" [ref=e260] [cursor=pointer]:
+          - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+        - link "Terms and Conditions" [ref=e262] [cursor=pointer]:
+          - /url: /pages/privacy-and-terms-of-use/
+      - generic [ref=e265]:
+        - text: "Proud member of:"
+        - link "Open Education Global" [ref=e266] [cursor=pointer]:
+          - /url: https://www.oeglobal.org/
+          - img "Open Education Global" [ref=e267]

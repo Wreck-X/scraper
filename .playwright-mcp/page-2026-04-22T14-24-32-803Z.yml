@@ -1,0 +1,105 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]: "Processing math: 100%"
+  - banner [ref=e3]:
+    - link [ref=e4] [cursor=pointer]:
+      - /url: https://www.illustrativemathematics.org/
+      - img [ref=e5]
+    - heading "Engage your students with effective distance learning resources. ACCESS RESOURCES>>" [level=5] [ref=e7]:
+      - text: Engage your students with effective distance learning resources.
+      - link "ACCESS RESOURCES>>" [ref=e9] [cursor=pointer]:
+        - /url: https://www.​illustrativemathematics.​org/distance-learning/
+    - navigation:
+      - generic:
+        - list:
+          - listitem
+  - generic [ref=e12]:
+    - generic [ref=e14]:
+      - link "Grade 8" [ref=e16] [cursor=pointer]:
+        - /url: ../../../../../8.html
+        - generic [ref=e17]:
+          - generic [ref=e18]: Grade
+          - generic [ref=e19]: "8"
+      - link "Domain Expressions and Equations" [ref=e21] [cursor=pointer]:
+        - /url: ../../../../EE.html
+        - generic [ref=e22]:
+          - generic [ref=e23]: Domain
+          - generic [ref=e24]: Expressions and Equations
+      - link "Cluster Work with radicals and integer exponents." [ref=e26] [cursor=pointer]:
+        - /url: ../../../A.html
+        - generic [ref=e27]:
+          - generic [ref=e28]: Cluster
+          - generic [ref=e29]: Work with radicals and integer exponents.
+      - link "Standard Use numbers expressed in the form of a single digit times an integer power of 10 to estimate very large or very small quantities, and to express how many times as much one is than the other. <span class='clarification'>For example, estimate the population of the United States as 3 \\times 10^8 and the population of the world as 7 \\times 10^9 , and determine that the world population is more than 20 times larger.</span>" [ref=e31] [cursor=pointer]:
+        - /url: ../../3.html
+        - generic [ref=e32]:
+          - generic [ref=e33]: Standard
+          - generic [ref=e34]:
+            - text: Use numbers expressed in the form of a single digit times an integer power of 10 to estimate very large or very small quantities, and to express how many times as much one is than the other. <span class='clarification'>For example, estimate the population of the United States as
+            - generic [ref=e35]: 3 \times 10^8
+            - text: and the population of the world as
+            - generic [ref=e36]: 7 \times 10^9
+            - text: ", and determine that the world population is more than"
+            - generic [ref=e37]: "20"
+            - text: times larger.</span>
+      - link "Task Ant and Elephant" [ref=e39] [cursor=pointer]:
+        - /url: 476.html
+        - generic [ref=e40]:
+          - generic [ref=e41]: Task
+          - generic [ref=e42]: Ant and Elephant
+    - generic [ref=e45]:
+      - link [ref=e48] [cursor=pointer]:
+        - /url: 1291.html
+      - generic [ref=e51]:
+        - heading "Ant and Elephant" [level=1] [ref=e52]
+        - generic [ref=e53]:
+          - link [ref=e55] [cursor=pointer]:
+            - /url: http://s3.amazonaws.com/illustrativemathematics/attachments/000/008/761/original/public_task_476.pdf?1462392490
+          - generic [ref=e60]: No Tags
+        - generic [ref=e62]:
+          - text: "Alignments to Content Standards:"
+          - link "8.EE.A.3" [ref=e63] [cursor=pointer]:
+            - /url: ../../3.html
+        - link "Student View" [ref=e66] [cursor=pointer]:
+          - /url: ../../../../../../index.html
+        - generic [ref=e67]:
+          - heading "Task" [level=2] [ref=e68]
+          - paragraph
+          - paragraph [ref=e69]: "An ant has a mass of approximately 4 \\times 10^{−3} grams and an elephant has a mass of approximately 8 metric tons."
+          - list [ref=e70]:
+            - listitem [ref=e71]:
+              - paragraph [ref=e72]: How many ants does it take to have the same mass as an elephant?
+            - listitem [ref=e73]:
+              - paragraph [ref=e74]: "An ant is 10^{−1} cm long. If you put all these ants from your answer to part (a) in a line (front to back), how long would the line be? Find two cities in the United States that are a similar distance apart to illustrate this length."
+          - paragraph [ref=e75]: "Note: 1 kg = 1000 grams, 1 metric ton = 1000 kg, 1m = 100 cm, 1km = 1000 m"
+        - generic [ref=e76]:
+          - heading "IM Commentary" [level=2] [ref=e77]
+          - paragraph
+          - paragraph [ref=e78]: In this problem students are comparing a very small quantity with a very large quantity using the metric system. The metric system is especially convenient when comparing measurements using scientific notations since different units within the system are related by powers of ten.
+        - generic [ref=e79]:
+          - heading "Solution" [level=2] [ref=e80]
+          - paragraph
+          - list [ref=e81]:
+            - listitem [ref=e82]:
+              - paragraph [ref=e83]: First we observe that the mass of the ant is in grams, where the mass of the elephant is in metric tons. We cannot compare the two masses as is, so we first convert them into the same units. We can do this with ratios, using the conversion chart above to convert metric tons into kilograms and then kilograms into grams.
+              - generic [ref=e84]: "\\begin{align} (8 \\text{ metric tons}) \\left( \\frac{1000 \\text{ kg}}{1 \\text{ metric ton}} \\right) \\left( \\frac{1000 \\text{ grams}}{1 \\text{ kg}} \\right) &= 8,000,000 \\text{ grams}\\\\ &= 8 \\times 10^6 \\text{ grams} \\end{align}"
+              - paragraph [ref=e85]: Notice that both metric tons and kg appear once on both the top and the bottom, enabling them to be canceled out, leaving only grams. Also note that we could have converted .003 grams into metric tons, and though this would have given an answer with a large number of decimal places, we would end up with the same final result.
+              - paragraph [ref=e86]: "Now that both quantities are in grams, we want to find how many ants, n , are required to have the same mass as the elephant. As each ant has a mass of 4 \\times 10^{−3} grams, we multiply 4 \\times 10^{−3} by n to get the total mass of the ants \\text{total mass of } n \\text{ ants} = 4 \\times 10^{-3}n"
+              - paragraph [ref=e87]: "and then we set this equal to the mass of the elephant: 4 \\times 10^{-3} n = 8 \\times 10^6"
+              - paragraph [ref=e88]: We find that n = 2\times10^9 ants.
+              - paragraph [ref=e89]: Thus, it takes approximately 2 \times 10^9 ants to have the same mass as an elephant.
+            - listitem [ref=e90]:
+              - paragraph [ref=e91]: "Each ant is 10^{−1} cm long, and we have 2 \\times 10^9 ants total. If we put all these ants in a line (front to back), we can find the length of the line by multiplying the length of one ant by how many ants we have: 2 \\times 10^9 \\times 10^{−1} \\text{ cm} = 2 \\times 10^8 \\text{ cm}"
+              - paragraph [ref=e92]: "As is, this answer is difficult to illustrate because it is such a large number. To find two objects that are this distance apart, we first want to convert centimeters into more useful units. We do this by using ratios from the above chart, converting centimeters to meters and meters to kilometers. (2 \\times 10^8 \\text{ cm}) \\left( \\frac{1 \\text{ m}}{10^2 \\text{ cm}} \\right) \\left( \\frac{1 \\text{ km}}{10^3 \\text{ m}} \\right) = 2 \\times 10^3 \\text{ km} = 2000 \\text{ km}"
+              - paragraph [ref=e93]: This amount is much easier to visualize, and it turns out that 2000 km is approximately the driving distance from San Francisco, California to Denver, Colorado.
+  - contentinfo [ref=e94]:
+    - generic [ref=e97]:
+      - link:
+        - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+        - img [ref=e98] [cursor=pointer]
+      - paragraph [ref=e99]:
+        - text: Typeset May 4, 2016 at 18:58:52. Licensed by
+        - link "Illustrative Mathematics" [ref=e100] [cursor=pointer]:
+          - /url: https://www.illustrativemathematics.org
+        - text: under a
+        - link "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License." [ref=e101] [cursor=pointer]:
+          - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en_US

@@ -1,0 +1,67 @@
+- generic [ref=e3]:
+  - generic [ref=e5]:
+    - link "MIT OpenCourseWare" [ref=e8] [cursor=pointer]:
+      - /url: /
+      - img "MIT OpenCourseWare" [ref=e9]
+    - generic [ref=e10]:
+      - link "Give Now - Donate to MIT OpenCourseWare" [ref=e11] [cursor=pointer]:
+        - /url: https://giving.mit.edu/give/to/ocw/?utm_source=ocw&utm_medium=homepage_banner&utm_campaign=nextgen_home
+        - generic [ref=e12]: GIVE NOW
+      - link "about ocw" [ref=e13] [cursor=pointer]:
+        - /url: /about
+      - link "help & faqs" [ref=e14] [cursor=pointer]:
+        - /url: https://mitocw.zendesk.com/hc/en-us
+      - link "contact us" [ref=e15] [cursor=pointer]:
+        - /url: https://mitocw.zendesk.com/hc/en-us/requests/new
+  - main [ref=e17]:
+    - generic [ref=e22]:
+      - generic [ref=e25]:
+        - heading "Explore OpenCourseWare" [level=1] [ref=e26]
+        - generic [ref=e27]: Search for courses, materials & teaching resources
+        - search [ref=e30]:
+          - searchbox "Search OpenCourseWare" [ref=e31]
+          - button "Search" [ref=e32] [cursor=pointer]
+      - generic [ref=e33]:
+        - generic [ref=e34]:
+          - generic [ref=e36]:
+            - text: Filters
+            - button "Clear All" [ref=e37] [cursor=pointer]
+          - generic [ref=e39]:
+            - img "MIT Open Learning" [ref=e40]
+            - link "Accessibility" [ref=e42] [cursor=pointer]:
+              - /url: https://accessibility.mit.edu
+            - link "Creative Commons License" [ref=e44] [cursor=pointer]:
+              - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+            - link "Terms and Conditions" [ref=e46] [cursor=pointer]:
+              - /url: /pages/privacy-and-terms-of-use/
+            - generic [ref=e47]: © 2001–2026 Massachusetts Institute of Technology
+        - generic [ref=e48]:
+          - list [ref=e50]:
+            - listitem [ref=e51]:
+              - button "Courses" [ref=e52] [cursor=pointer]
+            - listitem [ref=e53]:
+              - button "Resources" [ref=e54] [cursor=pointer]
+            - listitem [ref=e55]
+            - listitem [ref=e56]:
+              - generic [ref=e57]: Sort by
+              - combobox "Sort by" [ref=e58]:
+                - option "Relevance"
+                - 'option "MIT course #" [selected]'
+                - option "Date"
+            - generic [ref=e59]:
+              - button "show detailed results" [ref=e60] [cursor=pointer]:
+                - img [ref=e61]
+              - button "show compact results" [ref=e62] [cursor=pointer]:
+                - img [ref=e63]
+          - feed "OpenCourseWare Search Results" [ref=e65]:
+            - generic [ref=e66]:
+              - img "Loading..." [ref=e70]
+              - img "Loading..." [ref=e74]
+              - img "Loading..." [ref=e78]
+              - img "Loading..." [ref=e82]
+              - img "Loading..." [ref=e86]
+              - img "Loading..." [ref=e90]
+              - img "Loading..." [ref=e94]
+              - img "Loading..." [ref=e98]
+              - img "Loading..." [ref=e102]
+              - img "Loading..." [ref=e106]

@@ -1,0 +1,164 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: expand_more expand_more
+    - generic [ref=e5]:
+      - link "MIT OpenCourseWare" [ref=e8] [cursor=pointer]:
+        - /url: /
+        - img "MIT OpenCourseWare" [ref=e9]
+      - generic [ref=e10]:
+        - link "search" [ref=e11] [cursor=pointer]:
+          - /url: /search/
+          - generic [ref=e12]: search
+        - link "Give Now - Donate to MIT OpenCourseWare" [ref=e13] [cursor=pointer]:
+          - /url: https://giving.mit.edu/give/to/ocw/?utm_source=ocw&utm_medium=homepage_banner&utm_campaign=nextgen_home
+          - generic [ref=e14]: GIVE NOW
+        - link "about ocw" [ref=e15] [cursor=pointer]:
+          - /url: /about
+        - link "help & faqs" [ref=e16] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us
+        - link "contact us" [ref=e17] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us/requests/new
+    - generic [ref=e21]:
+      - text: 6.047 | Fall 2015 | Undergraduate
+      - heading "Computational Biology" [level=1] [ref=e22]:
+        - link "Computational Biology" [ref=e23] [cursor=pointer]:
+          - /url: /courses/6-047-computational-biology-fall-2015/
+  - generic [ref=e25]:
+    - navigation "Course materials" [ref=e29]:
+      - list [ref=e30]:
+        - listitem [ref=e31]:
+          - link "Syllabus" [ref=e34] [cursor=pointer]:
+            - /url: /courses/6-047-computational-biology-fall-2015/pages/syllabus/
+        - listitem [ref=e35]:
+          - link "Calendar" [ref=e38] [cursor=pointer]:
+            - /url: /courses/6-047-computational-biology-fall-2015/pages/calendar/
+        - listitem [ref=e39]:
+          - link "Open Textbook" [ref=e42] [cursor=pointer]:
+            - /url: /courses/6-047-computational-biology-fall-2015/pages/open-textbook/
+        - listitem [ref=e43]:
+          - link "Lecture Slides" [ref=e46] [cursor=pointer]:
+            - /url: /courses/6-047-computational-biology-fall-2015/pages/lectures_slides/
+        - listitem [ref=e47]:
+          - link "Assignments" [ref=e50] [cursor=pointer]:
+            - /url: /courses/6-047-computational-biology-fall-2015/pages/assignments/
+        - listitem [ref=e51]:
+          - link "Projects" [ref=e54] [cursor=pointer]:
+            - /url: /courses/6-047-computational-biology-fall-2015/pages/projects/
+    - generic [ref=e57]:
+      - generic [ref=e59]:
+        - heading "Course Description" [level=4] [ref=e60]
+        - generic [ref=e61]:
+          - text: This course covers the algorithmic and machine learning foundations of computational biology combining theory with practice. We cover both foundational topics in computational biology, and current research frontiers. We study fundamental techniques, recent advances in the field, and work directly with current …
+          - button "Show more" [ref=e62] [cursor=pointer]
+      - generic [ref=e64]:
+        - heading "Course Info" [level=2] [ref=e66]
+        - generic [ref=e68]:
+          - generic [ref=e69]:
+            - generic [ref=e70]:
+              - heading "Instructor" [level=5] [ref=e71]
+              - list [ref=e73]:
+                - listitem [ref=e74]:
+                  - link "Prof. Manolis Kellis" [ref=e75] [cursor=pointer]:
+                    - /url: /search/?q=Prof.+Manolis+Kellis
+            - generic [ref=e76]:
+              - heading "Departments" [level=5] [ref=e77]
+              - list [ref=e79]:
+                - listitem [ref=e80]:
+                  - link "Electrical Engineering and Computer Science" [ref=e81] [cursor=pointer]:
+                    - /url: /search/?d=Electrical+Engineering+and+Computer+Science
+                - listitem [ref=e82]:
+                  - link "Health Sciences and Technology" [ref=e83] [cursor=pointer]:
+                    - /url: /search/?d=Health+Sciences+and+Technology
+          - generic [ref=e86]:
+            - heading "Topics" [level=5] [ref=e87]
+            - list [ref=e88]:
+              - listitem [ref=e89]:
+                - generic [ref=e90]:
+                  - button "Engineering subtopics" [expanded] [ref=e91] [cursor=pointer]:
+                    - generic [ref=e92]: expand_more
+                  - link "Engineering" [ref=e94] [cursor=pointer]:
+                    - /url: /search/?t=Engineering
+                - list "Subtopics" [ref=e95]:
+                  - listitem [ref=e96]:
+                    - generic [ref=e97]:
+                      - button "Biological Engineering specialties" [expanded] [ref=e98] [cursor=pointer]:
+                        - generic [ref=e99]: expand_more
+                      - link "Biological Engineering" [ref=e101] [cursor=pointer]:
+                        - /url: /search/?t=Biological+Engineering
+                    - list "Specialties" [ref=e102]:
+                      - listitem [ref=e103]:
+                        - link "Computational Biology" [ref=e105] [cursor=pointer]:
+                          - /url: /search/?t=Computational+Biology
+      - generic [ref=e107]:
+        - heading "Learning Resource Types" [level=5] [ref=e108]
+        - generic [ref=e110]:
+          - generic [ref=e113]:
+            - generic [ref=e114]: menu_book
+            - generic [ref=e115]: Open Textbooks
+          - generic [ref=e118]:
+            - generic [ref=e119]: assignment
+            - generic [ref=e120]: Problem Sets
+          - generic [ref=e123]:
+            - generic [ref=e124]: group_work
+            - generic [ref=e125]: Projects
+    - generic [ref=e129]:
+      - generic [ref=e130]:
+        - img "A colorful rendering of the cytoplasm model." [ref=e132]
+        - generic [ref=e134]:
+          - text: Computational biology allows for the creation of dynamic molecular models, as in this figure of the cytoplasm. (Courtesy of
+          - link "Sean R. McGuffee and Adrian H. Elcock (opens in a new tab)" [ref=e135] [cursor=pointer]:
+            - /url: http://dx.doi.org/10.1371/journal.pcbi.1000694
+            - text: Sean R. McGuffee and Adrian H. Elcock
+          - text: ". License: CC BY.)"
+      - generic [ref=e136]:
+        - separator [ref=e137]
+        - button "Download Course" [ref=e139] [cursor=pointer]:
+          - generic [ref=e140]: Download Course
+  - generic [ref=e142]:
+    - generic [ref=e144]:
+      - generic [ref=e146]:
+        - link "MIT Open Learning" [ref=e147] [cursor=pointer]:
+          - /url: https://openlearning.mit.edu/
+          - img "MIT Open Learning" [ref=e148]
+        - generic [ref=e149]:
+          - generic [ref=e150]: Over 2,500 courses & materials
+          - generic [ref=e151]:
+            - text: Freely sharing knowledge with learners and educators around the world.
+            - link "Learn more" [ref=e152] [cursor=pointer]:
+              - /url: /about
+      - generic [ref=e154]:
+        - link "facebook" [ref=e156] [cursor=pointer]:
+          - /url: https://www.facebook.com/MITOCW
+          - img "facebook" [ref=e157]
+        - link "instagram" [ref=e159] [cursor=pointer]:
+          - /url: https://www.instagram.com/mitocw
+          - img "instagram" [ref=e160]
+        - link "x (formerly twitter)" [ref=e162] [cursor=pointer]:
+          - /url: https://twitter.com/MITOCW
+          - img "x (formerly twitter)" [ref=e163]
+        - link "youtube" [ref=e165] [cursor=pointer]:
+          - /url: https://www.youtube.com/mitocw
+          - img "youtube" [ref=e166]
+        - link "linkedin" [ref=e168] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/mit-opencourseware/
+          - img "linkedin" [ref=e169]
+        - link "bluesky" [ref=e171] [cursor=pointer]:
+          - /url: https://bsky.app/profile/mitocw.bsky.social
+          - img "bluesky" [ref=e172]
+        - link "mastodon" [ref=e174] [cursor=pointer]:
+          - /url: https://mastodon.social/@mitocw
+          - img "mastodon" [ref=e175]
+    - generic [ref=e177]:
+      - generic [ref=e179]:
+        - generic [ref=e180]: © 2001–2026 Massachusetts Institute of Technology
+        - link "Accessibility" [ref=e182] [cursor=pointer]:
+          - /url: https://accessibility.mit.edu
+        - link "Creative Commons License" [ref=e184] [cursor=pointer]:
+          - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+        - link "Terms and Conditions" [ref=e186] [cursor=pointer]:
+          - /url: /pages/privacy-and-terms-of-use/
+      - generic [ref=e189]:
+        - text: "Proud member of:"
+        - link "Open Education Global" [ref=e190] [cursor=pointer]:
+          - /url: https://www.oeglobal.org/
+          - img "Open Education Global" [ref=e191]

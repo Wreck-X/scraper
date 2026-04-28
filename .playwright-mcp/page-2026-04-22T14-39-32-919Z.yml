@@ -1,0 +1,691 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down expand_more expand_more expand_more
+    - generic [ref=e5]:
+      - link "MIT OpenCourseWare" [ref=e8] [cursor=pointer]:
+        - /url: /
+        - img "MIT OpenCourseWare" [ref=e9]
+      - generic [ref=e10]:
+        - link "search" [ref=e11] [cursor=pointer]:
+          - /url: /search/
+          - generic [ref=e12]: search
+        - link "Give Now - Donate to MIT OpenCourseWare" [ref=e13] [cursor=pointer]:
+          - /url: https://giving.mit.edu/give/to/ocw/?utm_source=ocw&utm_medium=homepage_banner&utm_campaign=nextgen_home
+          - generic [ref=e14]: GIVE NOW
+        - link "about ocw" [ref=e15] [cursor=pointer]:
+          - /url: /about
+        - link "help & faqs" [ref=e16] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us
+        - link "contact us" [ref=e17] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us/requests/new
+  - generic [ref=e21]:
+    - text: 8.01SC | Fall 2016 | Undergraduate
+    - heading "Classical Mechanics" [level=1] [ref=e22]:
+      - link "Classical Mechanics" [ref=e23] [cursor=pointer]:
+        - /url: /courses/8-01sc-classical-mechanics-fall-2016/
+  - generic [ref=e25]:
+    - navigation "Course materials" [ref=e29]:
+      - list [ref=e30]:
+        - listitem [ref=e31]:
+          - generic [ref=e32]:
+            - link "Syllabus" [ref=e34] [cursor=pointer]:
+              - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/syllabus/
+            - button "Subsections for Syllabus" [ref=e35] [cursor=pointer]:
+              - generic [ref=e36]: keyboard_arrow_down
+        - listitem [ref=e37]:
+          - link "Online Textbook" [ref=e40] [cursor=pointer]:
+            - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/online-textbook/
+        - listitem [ref=e41]:
+          - link "Readings" [ref=e44] [cursor=pointer]:
+            - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/readings/
+        - listitem [ref=e45]:
+          - link "Assignments" [ref=e48] [cursor=pointer]:
+            - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/assignments/
+        - listitem [ref=e49]:
+          - generic [ref=e50]:
+            - 'link "Review: Vectors" [ref=e52] [cursor=pointer]':
+              - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/review-vectors/
+            - 'button "Subsections for Review: Vectors" [ref=e53] [cursor=pointer]':
+              - generic [ref=e54]: keyboard_arrow_down
+        - listitem [ref=e55]:
+          - generic [ref=e56]:
+            - 'link "Week 1: Kinematics" [ref=e58] [cursor=pointer]':
+              - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-1-kinematics/
+            - 'button "Subsections for Week 1: Kinematics" [ref=e59] [cursor=pointer]':
+              - generic [ref=e60]: keyboard_arrow_down
+        - listitem [ref=e61]:
+          - generic [ref=e62]:
+            - 'link "Week 2: Newton''s Laws" [ref=e64] [cursor=pointer]':
+              - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-2-newtons-laws/
+            - 'button "Subsections for Week 2: Newton''s Laws" [ref=e65] [cursor=pointer]':
+              - generic [ref=e66]: keyboard_arrow_down
+        - listitem [ref=e67]:
+          - generic [ref=e68]:
+            - 'link "Week 3: Circular Motion" [ref=e70] [cursor=pointer]':
+              - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-3-circular-motion/
+            - 'button "Subsections for Week 3: Circular Motion" [ref=e71] [cursor=pointer]':
+              - generic [ref=e72]: keyboard_arrow_down
+        - listitem [ref=e73]:
+          - generic [ref=e74]:
+            - 'link "Week 4: Drag Forces, Constraints and Continuous Systems" [ref=e76] [cursor=pointer]':
+              - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-4-drag-forces-constraints-and-continuous-systems/
+            - 'button "Subsections for Week 4: Drag Forces, Constraints and Continuous Systems" [ref=e77] [cursor=pointer]':
+              - generic [ref=e78]: keyboard_arrow_down
+        - listitem [ref=e79]:
+          - generic [ref=e80]:
+            - 'link "Week 5: Momentum and Impulse" [ref=e82] [cursor=pointer]':
+              - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-5-momentum-and-impulse/
+            - 'button "Subsections for Week 5: Momentum and Impulse" [ref=e83] [cursor=pointer]':
+              - generic [ref=e84]: keyboard_arrow_down
+        - listitem [ref=e85]:
+          - generic [ref=e86]:
+            - 'link "Week 6: Continuous Mass Transfer" [ref=e88] [cursor=pointer]':
+              - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-6-continuous-mass-transfer/
+            - 'button "Subsections for Week 6: Continuous Mass Transfer" [ref=e89] [cursor=pointer]':
+              - generic [ref=e90]: keyboard_arrow_down
+        - listitem [ref=e91]:
+          - generic [ref=e92]:
+            - 'link "Week 7: Kinetic Energy and Work" [ref=e94] [cursor=pointer]':
+              - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-7-kinetic-energy-and-work/
+            - 'button "Subsections for Week 7: Kinetic Energy and Work" [ref=e95] [cursor=pointer]':
+              - generic [ref=e96]: keyboard_arrow_down
+        - listitem [ref=e97]:
+          - generic [ref=e98]:
+            - 'link "Week 8: Potential Energy and Energy Conservation" [ref=e100] [cursor=pointer]':
+              - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-8-potential-energy-and-energy-conservation/
+            - 'button "Subsections for Week 8: Potential Energy and Energy Conservation" [ref=e101] [cursor=pointer]':
+              - generic [ref=e102]: keyboard_arrow_down
+        - listitem [ref=e103]:
+          - generic [ref=e104]:
+            - 'link "Week 9: Collision Theory" [ref=e106] [cursor=pointer]':
+              - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-9-collision-theory/
+            - 'button "Subsections for Week 9: Collision Theory" [ref=e107] [cursor=pointer]':
+              - generic [ref=e108]: keyboard_arrow_down
+        - listitem [ref=e109]:
+          - generic [ref=e110]:
+            - 'link "Week 10: Rotational Motion" [ref=e112] [cursor=pointer]':
+              - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-10-rotational-motion/
+            - 'button "Subsections for Week 10: Rotational Motion" [ref=e113] [cursor=pointer]':
+              - generic [ref=e114]: keyboard_arrow_down
+        - listitem [ref=e115]:
+          - generic [ref=e116]:
+            - 'link "Week 11: Angular Momentum" [ref=e118] [cursor=pointer]':
+              - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-11-angular-momentum/
+            - 'button "Subsections for Week 11: Angular Momentum" [ref=e119] [cursor=pointer]':
+              - generic [ref=e120]: keyboard_arrow_down
+        - listitem [ref=e121]:
+          - generic [ref=e122]:
+            - 'link "Week 12: Rotations and Translation - Rolling" [ref=e124] [cursor=pointer]':
+              - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-12-rotations-and-translation-rolling/
+            - 'button "Subsections for Week 12: Rotations and Translation - Rolling" [ref=e125] [cursor=pointer]':
+              - generic [ref=e126]: keyboard_arrow_down
+    - generic [ref=e130]:
+      - generic [ref=e133]:
+        - banner [ref=e134]:
+          - heading "Assignments" [level=2] [ref=e137]
+        - article [ref=e138]:
+          - main [ref=e139]:
+            - paragraph [ref=e140]:
+              - text: «
+              - link "Previous" [ref=e141] [cursor=pointer]:
+                - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/readings/
+              - text: "|"
+              - link "Next" [ref=e142] [cursor=pointer]:
+                - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/review-vectors/
+              - text: »
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - paragraph
+            - table [ref=e143]:
+              - rowgroup [ref=e144]:
+                - 'row "LESSON # Lesson Titles PROBLEM SETS related worked examples" [ref=e145]':
+                  - 'columnheader "LESSON #" [ref=e146]'
+                  - columnheader "Lesson Titles" [ref=e147]
+                  - columnheader "PROBLEM SETS" [ref=e148]
+                  - columnheader "related worked examples" [ref=e149]
+              - rowgroup [ref=e150]:
+                - row "0 Vectors None None" [ref=e151]:
+                  - cell "0" [ref=e152]
+                  - cell "Vectors" [ref=e153]
+                  - cell "None" [ref=e154]
+                  - cell "None" [ref=e155]
+                - 'row "Week 1: Kinematics" [ref=e156]':
+                  - 'cell "Week 1: Kinematics" [ref=e157]':
+                    - strong [ref=e158]: "Week 1: Kinematics"
+                - row "1 1D Kinematics - Position and Velocity Problem Set 1 (PDF) Derivatives in Kinematics Acceleration from Position Shooting the Apple Braking Car Sketch the Motion Pedestrian and Bike at Intersection" [ref=e159]:
+                  - cell "1" [ref=e160]
+                  - cell "1D Kinematics - Position and Velocity" [ref=e161]
+                  - cell "Problem Set 1 (PDF)" [ref=e162]:
+                    - link "Problem Set 1 (PDF)" [ref=e163] [cursor=pointer]:
+                      - /url: /courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01f16_pset1_new/
+                  - cell "Derivatives in Kinematics Acceleration from Position Shooting the Apple Braking Car Sketch the Motion Pedestrian and Bike at Intersection" [ref=e164]:
+                    - paragraph [ref=e165]:
+                      - link "Derivatives in Kinematics" [ref=e166] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-1-kinematics/1-7-worked-example-derivatives-in-kinematics/
+                    - paragraph [ref=e167]:
+                      - link "Acceleration from Position" [ref=e168] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-1-kinematics/2-3-worked-example-acceleration-from-position/
+                    - paragraph [ref=e169]:
+                      - link "Shooting the Apple" [ref=e170] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-1-kinematics/ps-1-2-shooting-the-apple/
+                    - paragraph [ref=e171]:
+                      - link "Braking Car" [ref=e172] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-1-kinematics/ps-1-3-worked-example-braking-car/
+                    - paragraph [ref=e173]:
+                      - link "Sketch the Motion" [ref=e174] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-1-kinematics/ps-1-4-sketch-the-motion/
+                    - paragraph [ref=e175]:
+                      - link "Pedestrian and Bike at Intersection" [ref=e176] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-1-kinematics/ps-1-5-worked-example-pedestrian-and-bike-at-intersection/
+                - row "2 1D Kinematics - Acceleration" [ref=e177]:
+                  - cell "2" [ref=e178]
+                  - cell "1D Kinematics - Acceleration" [ref=e179]
+                - row "3 2D Kinematics - Position, Velocity, and Acceleration" [ref=e180]:
+                  - cell "3" [ref=e181]
+                  - cell "2D Kinematics - Position, Velocity, and Acceleration" [ref=e182]
+                - 'row "Week 2: Newton’s Laws" [ref=e183]':
+                  - 'cell "Week 2: Newton’s Laws" [ref=e184]':
+                    - strong [ref=e185]: "Week 2: Newton’s Laws"
+                - row "4 Newton’s Laws of Motion Problem Set 2 (PDF) Gravity Superposition Sliding Block Pushing Stacked Blocks Window Washer Problem" [ref=e186]:
+                  - cell "4" [ref=e187]
+                  - cell "Newton’s Laws of Motion" [ref=e188]
+                  - cell "Problem Set 2 (PDF)" [ref=e189]:
+                    - link "Problem Set 2 (PDF)" [ref=e190] [cursor=pointer]:
+                      - /url: /courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01f16_pset2/
+                  - cell "Gravity Superposition Sliding Block Pushing Stacked Blocks Window Washer Problem" [ref=e191]:
+                    - paragraph [ref=e192]:
+                      - link "Gravity Superposition" [ref=e193] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-2-newtons-laws/5-2-worked-example-gravity-superposition/
+                    - paragraph [ref=e194]:
+                      - link "Sliding Block" [ref=e195] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-2-newtons-laws/ps-2-1-worked-example-sliding-block/
+                    - paragraph [ref=e196]:
+                      - link "Pushing Stacked Blocks" [ref=e197] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-2-newtons-laws/ps-2-2-worked-example-pushing-stacked-blocks/
+                    - paragraph [ref=e198]:
+                      - link "Window Washer Problem" [ref=e199] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-2-newtons-laws/ps-2-3-window-washer-problem/
+                - row "5 Gravity" [ref=e200]:
+                  - cell "5" [ref=e201]
+                  - cell "Gravity" [ref=e202]
+                - row "6 Contact Forces" [ref=e203]:
+                  - cell "6" [ref=e204]
+                  - cell "Contact Forces" [ref=e205]
+                - row "7 Tension and Springs" [ref=e206]:
+                  - cell "7" [ref=e207]
+                  - cell "Tension and Springs" [ref=e208]
+                - row "Deep Dive 1 Friction" [ref=e209]:
+                  - cell "Deep Dive 1" [ref=e210]
+                  - cell "Friction" [ref=e211]
+                - 'row "Week 3: Circular Motion" [ref=e212]':
+                  - 'cell "Week 3: Circular Motion" [ref=e213]':
+                    - strong [ref=e214]: "Week 3: Circular Motion"
+                - row "8 Circular Motion - Position and Velocity Problem Set 3 (PDF) Angular Position from Angular Acceleration Car on a Banked Turn Orbital Circular Motion" [ref=e215]:
+                  - cell "8" [ref=e216]
+                  - cell "Circular Motion - Position and Velocity" [ref=e217]
+                  - cell "Problem Set 3 (PDF)" [ref=e218]:
+                    - link "Problem Set 3 (PDF)" [ref=e219] [cursor=pointer]:
+                      - /url: /courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01f16_pset3/
+                  - cell "Angular Position from Angular Acceleration Car on a Banked Turn Orbital Circular Motion" [ref=e220]:
+                    - paragraph [ref=e221]:
+                      - link "Angular Position from Angular Acceleration" [ref=e222] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-3-circular-motion/10-3-worked-example-angular-position-from-angular-acceleration/
+                    - paragraph [ref=e223]:
+                      - link "Car on a Banked Turn" [ref=e224] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-3-circular-motion/11-2-worked-example-car-on-a-banked-turn/
+                    - paragraph [ref=e225]:
+                      - link "Orbital Circular Motion" [ref=e226] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-3-circular-motion/ps-3-1-worked-example-orbital-circular-motion/
+                - row "9 Uniform Circular Motion" [ref=e227]:
+                  - cell "9" [ref=e228]
+                  - cell "Uniform Circular Motion" [ref=e229]
+                - row "10 Circular Motion - Acceleration" [ref=e230]:
+                  - cell "10" [ref=e231]
+                  - cell "Circular Motion - Acceleration" [ref=e232]
+                - row "11 Newton’s 2nd Law and Circular Motion" [ref=e233]:
+                  - cell "11" [ref=e234]
+                  - cell "Newton’s 2nd Law and Circular Motion" [ref=e235]:
+                    - text: Newton’s 2
+                    - superscript [ref=e236]: nd
+                    - text: Law and Circular Motion
+                - 'row "Week 4: Drag Forces, Constraints and Continuous Systems" [ref=e237]':
+                  - 'cell "Week 4: Drag Forces, Constraints and Continuous Systems" [ref=e238]':
+                    - strong [ref=e239]: "Week 4: Drag Forces, Constraints and Continuous Systems"
+                - row "12 Pulleys and Constraints Problem Set 4 (PDF) 2 Blocks and 2 Pulleys" [ref=e240]:
+                  - cell "12" [ref=e241]
+                  - cell "Pulleys and Constraints" [ref=e242]
+                  - cell "Problem Set 4 (PDF)" [ref=e243]:
+                    - link "Problem Set 4 (PDF)" [ref=e244] [cursor=pointer]:
+                      - /url: /courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01f16_pset4/
+                  - cell "2 Blocks and 2 Pulleys" [ref=e245]:
+                    - link "2 Blocks and 2 Pulleys" [ref=e246] [cursor=pointer]:
+                      - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-4-drag-forces-constraints-and-continuous-systems/12-5-worked-example-2-blocks-and-2-pulleys/
+                - row "13 Massive Rope" [ref=e247]:
+                  - cell "13" [ref=e248]
+                  - cell "Massive Rope" [ref=e249]
+                - row "14 Resistive Forces" [ref=e250]:
+                  - cell "14" [ref=e251]
+                  - cell "Resistive Forces" [ref=e252]
+                - 'row "Week 5: Momentum and Impulse" [ref=e253]':
+                  - 'cell "Week 5: Momentum and Impulse" [ref=e254]':
+                    - strong [ref=e255]: "Week 5: Momentum and Impulse"
+                - row "15 Momentum and Impulse Problem Set 5 (PDF) Bouncing Ball Center of Mass of 3 Objects Center of Mass of a Uniform Rod" [ref=e256]:
+                  - cell "15" [ref=e257]
+                  - cell "Momentum and Impulse" [ref=e258]
+                  - cell "Problem Set 5 (PDF)" [ref=e259]:
+                    - link "Problem Set 5 (PDF)" [ref=e260] [cursor=pointer]:
+                      - /url: /courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01f16_pset5/
+                  - cell "Bouncing Ball Center of Mass of 3 Objects Center of Mass of a Uniform Rod" [ref=e261]:
+                    - paragraph [ref=e262]:
+                      - link "Bouncing Ball" [ref=e263] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-5-momentum-and-impulse/15-3-worked-example-bouncing-ball/
+                    - paragraph [ref=e264]:
+                      - link "Center of Mass of 3 Objects" [ref=e265] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-5-momentum-and-impulse/17-2-worked-example-center-of-mass-of-3-objects/
+                    - paragraph [ref=e266]:
+                      - link "Center of Mass of a Uniform Rod" [ref=e267] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-5-momentum-and-impulse/17-5-worked-example-center-of-mass-of-a-uniform-rod/
+                - row "16 Conservation of Momentum" [ref=e268]:
+                  - cell "16" [ref=e269]
+                  - cell "Conservation of Momentum" [ref=e270]
+                - row "17 Center of Mass and Motion of the Center of Mass" [ref=e271]:
+                  - cell "17" [ref=e272]
+                  - cell "Center of Mass and Motion of the Center of Mass" [ref=e273]
+                - 'row "Week 6: Continuous Mass Transfer" [ref=e274]':
+                  - 'cell "Week 6: Continuous Mass Transfer" [ref=e275]':
+                    - strong [ref=e276]: "Week 6: Continuous Mass Transfer"
+                - row "18 Relative Velocity and Recoil Problem Set 6 (PDF) Rocket Sled Problem Snowplow Problem" [ref=e277]:
+                  - cell "18" [ref=e278]
+                  - cell "Relative Velocity and Recoil" [ref=e279]
+                  - cell "Problem Set 6 (PDF)" [ref=e280]:
+                    - link "Problem Set 6 (PDF)" [ref=e281] [cursor=pointer]:
+                      - /url: /courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01f16_pset6/
+                  - cell "Rocket Sled Problem Snowplow Problem" [ref=e282]:
+                    - paragraph [ref=e283]:
+                      - link "Rocket Sled Problem" [ref=e284] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-6-continuous-mass-transfer/ps-6-1-rocket-sled-problem/
+                    - paragraph [ref=e285]:
+                      - link "Snowplow Problem" [ref=e286] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-6-continuous-mass-transfer/ps-6-2-snowplow-problem/
+                - row "19 Continuous Mass Transfer" [ref=e287]:
+                  - cell "19" [ref=e288]
+                  - cell "Continuous Mass Transfer" [ref=e289]
+                - 'row "Week 7: Kinetic Energy and Work" [ref=e290]':
+                  - 'cell "Week 7: Kinetic Energy and Work" [ref=e291]':
+                    - strong [ref=e292]: "Week 7: Kinetic Energy and Work"
+                - row "20 Kinetic Energy and Work in 1D Problem Set 7 (PDF) Block Going Down a Ramp Collision and Sliding on a Rough Surface" [ref=e293]:
+                  - cell "20" [ref=e294]
+                  - cell "Kinetic Energy and Work in 1D" [ref=e295]
+                  - cell "Problem Set 7 (PDF)" [ref=e296]:
+                    - link "Problem Set 7 (PDF)" [ref=e297] [cursor=pointer]:
+                      - /url: /courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01f16_pset7/
+                  - cell "Block Going Down a Ramp Collision and Sliding on a Rough Surface" [ref=e298]:
+                    - paragraph [ref=e299]:
+                      - link "Block Going Down a Ramp" [ref=e300] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-7-kinetic-energy-and-work/21-6-worked-example-block-going-down-a-ramp/
+                    - paragraph [ref=e301]:
+                      - link "Collision and Sliding on a Rough Surface" [ref=e302] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-7-kinetic-energy-and-work/ps-7-1-worked-example-collision-and-sliding-on-a-rough-surface/
+                - row "21 Kinetic Energy and Work in 2D and 3D" [ref=e303]:
+                  - cell "21" [ref=e304]
+                  - cell "Kinetic Energy and Work in 2D and 3D" [ref=e305]
+                - row "22 Conservative and Non-conservative Forces" [ref=e306]:
+                  - cell "22" [ref=e307]
+                  - cell "Conservative and Non-conservative Forces" [ref=e308]
+                - 'row "Week 8: Potential Energy and Energy Conservation" [ref=e309]':
+                  - 'cell "Week 8: Potential Energy and Energy Conservation" [ref=e310]':
+                    - strong [ref=e311]: "Week 8: Potential Energy and Energy Conservation"
+                - row "23 Potential Energy Problem Set 8 (PDF) Block Sliding Down Circular Slope" [ref=e312]:
+                  - cell "23" [ref=e313]
+                  - cell "Potential Energy" [ref=e314]
+                  - cell "Problem Set 8 (PDF)" [ref=e315]:
+                    - link "Problem Set 8 (PDF)" [ref=e316] [cursor=pointer]:
+                      - /url: /courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01f16_pset8/
+                  - cell "Block Sliding Down Circular Slope" [ref=e317]:
+                    - paragraph [ref=e318]:
+                      - link "Block Sliding Down Circular Slope" [ref=e319] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-8-potential-energy-and-energy-conservation/24-3-worked-example-block-sliding-down-circular-slope/
+                - row "24 Conservation of Energy" [ref=e320]:
+                  - cell "24" [ref=e321]
+                  - cell "Conservation of Energy" [ref=e322]
+                - row "25 Potential Energy Diagrams" [ref=e323]:
+                  - cell "25" [ref=e324]
+                  - cell "Potential Energy Diagrams" [ref=e325]
+                - 'row "Week 9: Collision Theory" [ref=e326]':
+                  - 'cell "Week 9: Collision Theory" [ref=e327]':
+                    - strong [ref=e328]: "Week 9: Collision Theory"
+                - row "26 Types of Collision Problem Set 9 (PDF) Elastic 1D Collision Elastic 1D Collision Again Gravitational Slingshot 1D Elastic Collision in CM" [ref=e329]:
+                  - cell "26" [ref=e330]
+                  - cell "Types of Collision" [ref=e331]
+                  - cell "Problem Set 9 (PDF)" [ref=e332]:
+                    - link "Problem Set 9 (PDF)" [ref=e333] [cursor=pointer]:
+                      - /url: /courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01f16_pset9/
+                  - cell "Elastic 1D Collision Elastic 1D Collision Again Gravitational Slingshot 1D Elastic Collision in CM" [ref=e334]:
+                    - paragraph [ref=e335]:
+                      - link "Elastic 1D Collision" [ref=e336] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-9-collision-theory/27-1-worked-example-elastic-1d-collision/
+                    - paragraph [ref=e337]:
+                      - link "Elastic 1D Collision Again" [ref=e338] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-9-collision-theory/27-4-worked-example-elastic-1d-collision-again/
+                    - paragraph [ref=e339]:
+                      - link "Gravitational Slingshot" [ref=e340] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-9-collision-theory/27-5-worked-example-gravitational-slingshot/
+                    - paragraph [ref=e341]:
+                      - link "1D Elastic Collision in CM" [ref=e342] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-9-collision-theory/dd-2-4-worked-example-1d-elastic-collision-in-cm/
+                - row "27 Elastic Collisions" [ref=e343]:
+                  - cell "27" [ref=e344]
+                  - cell "Elastic Collisions" [ref=e345]
+                - row "Deep Dive 2 Center of Mass Reference Frame" [ref=e346]:
+                  - cell "Deep Dive 2" [ref=e347]
+                  - cell "Center of Mass Reference Frame" [ref=e348]
+                - 'row "Week 10: Rotational Motion" [ref=e349]':
+                  - 'cell "Week 10: Rotational Motion" [ref=e350]':
+                    - strong [ref=e351]: "Week 10: Rotational Motion"
+                - row "28 Motion of a Rigid Body Problem Set 10 (PDF) Find the Moment of Inertia of a Disc from a Falling Mass Atwood Machine Two Blocks and a Pulley Using Energy Blocks and Massive Pulley" [ref=e352]:
+                  - cell "28" [ref=e353]
+                  - cell "Motion of a Rigid Body" [ref=e354]
+                  - cell "Problem Set 10 (PDF)" [ref=e355]:
+                    - link "Problem Set 10 (PDF)" [ref=e356] [cursor=pointer]:
+                      - /url: /courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01f16_pset10/
+                  - cell "Find the Moment of Inertia of a Disc from a Falling Mass Atwood Machine Two Blocks and a Pulley Using Energy Blocks and Massive Pulley" [ref=e357]:
+                    - paragraph [ref=e358]:
+                      - link "Find the Moment of Inertia of a Disc from a Falling Mass" [ref=e359] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-10-rotational-motion/31-3-worked-example-find-the-moment-of-inertia-of-a-disc-from-a-falling-mass/
+                    - paragraph [ref=e360]:
+                      - link "Atwood Machine" [ref=e361] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-10-rotational-motion/31-4-worked-example-atwood-machine/
+                    - paragraph [ref=e362]:
+                      - link "Two Blocks and a Pulley Using Energy" [ref=e363] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-10-rotational-motion/31-7-worked-example-two-blocks-and-a-pulley-using-energy/
+                    - paragraph [ref=e364]:
+                      - link "Blocks and Massive Pulley" [ref=e365] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-10-rotational-motion/ps-10-1-blocks-and-massive-pulley/
+                - row "29 Moment of Inertia" [ref=e366]:
+                  - cell "29" [ref=e367]
+                  - cell "Moment of Inertia" [ref=e368]
+                - row "30 Torque" [ref=e369]:
+                  - cell "30" [ref=e370]
+                  - cell "Torque" [ref=e371]
+                - row "31 Rotational Dynamics" [ref=e372]:
+                  - cell "31" [ref=e373]
+                  - cell "Rotational Dynamics" [ref=e374]
+                - 'row "Week 11: Angular Momentum" [ref=e375]':
+                  - 'cell "Week 11: Angular Momentum" [ref=e376]':
+                    - strong [ref=e377]: "Week 11: Angular Momentum"
+                - row "32 Angular Momentum of a Point Particle Problem Set 11 (PDF) Angular Momentum About Different Points Angular Momentum of 2 Rotating Point Particles Particle Hits Pivoted Ring" [ref=e378]:
+                  - cell "32" [ref=e379]
+                  - cell "Angular Momentum of a Point Particle" [ref=e380]
+                  - cell "Problem Set 11 (PDF)" [ref=e381]:
+                    - link "Problem Set 11 (PDF)" [ref=e382] [cursor=pointer]:
+                      - /url: /courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01f16_pset11/
+                  - cell "Angular Momentum About Different Points Angular Momentum of 2 Rotating Point Particles Particle Hits Pivoted Ring" [ref=e383]:
+                    - paragraph [ref=e384]:
+                      - link "Angular Momentum About Different Points" [ref=e385] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-11-angular-momentum/32-3-worked-example-angular-momentum-about-different-points/
+                    - paragraph [ref=e386]:
+                      - link "Angular Momentum of 2 Rotating Point Particles" [ref=e387] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-11-angular-momentum/33-1-worked-example-angular-momentum-of-2-rotating-point-particles/
+                    - paragraph [ref=e388]:
+                      - link "Particle Hits Pivoted Ring" [ref=e389] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-11-angular-momentum/34-5-worked-example-particle-hits-pivoted-ring/
+                - row "33 Angular Momentum of a Rigid Body about a Fixed Axis" [ref=e390]:
+                  - cell "33" [ref=e391]
+                  - cell "Angular Momentum of a Rigid Body about a Fixed Axis" [ref=e392]
+                - row "34 Torque and Angular Impulse" [ref=e393]:
+                  - cell "34" [ref=e394]
+                  - cell "Torque and Angular Impulse" [ref=e395]
+                - 'row "Week 12: Rotations and Translation - Rolling" [ref=e396]':
+                  - 'cell "Week 12: Rotations and Translation - Rolling" [ref=e397]':
+                    - strong [ref=e398]: "Week 12: Rotations and Translation - Rolling"
+                - row "35 Rolling Kinematics Problem Set 12 (PDF) Wheel Rolling Without Slipping Down Inclined Plane - Torque Method Yoyo Pulled Along the Ground Wheel Rolling Without Slipping Down Inclined Plane" [ref=e399]:
+                  - cell "35" [ref=e400]
+                  - cell "Rolling Kinematics" [ref=e401]
+                  - cell "Problem Set 12 (PDF)" [ref=e402]:
+                    - link "Problem Set 12 (PDF)" [ref=e403] [cursor=pointer]:
+                      - /url: /courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01f16_pset12/
+                  - cell "Wheel Rolling Without Slipping Down Inclined Plane - Torque Method Yoyo Pulled Along the Ground Wheel Rolling Without Slipping Down Inclined Plane" [ref=e404]:
+                    - paragraph [ref=e405]:
+                      - link "Wheel Rolling Without Slipping Down Inclined Plane - Torque Method" [ref=e406] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-12-rotations-and-translation-rolling/36-2-worked-example-wheel-rolling-without-slipping-down-inclined-plane-torque-method/
+                    - paragraph [ref=e407]:
+                      - link "Yoyo Pulled Along the Ground" [ref=e408] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-12-rotations-and-translation-rolling/36-4-worked-example-yoyo-pulled-along-the-ground/
+                    - paragraph [ref=e409]:
+                      - link "Wheel Rolling Without Slipping Down Inclined Plane" [ref=e410] [cursor=pointer]:
+                        - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/week-12-rotations-and-translation-rolling/37-2-worked-example-wheel-rolling-without-slipping-down-inclined-plane/
+                - row "36 Rolling Dynamics" [ref=e411]:
+                  - cell "36" [ref=e412]
+                  - cell "Rolling Dynamics" [ref=e413]
+                - row "37 Rolling Kinetic Energy and Angular Momentum" [ref=e414]:
+                  - cell "37" [ref=e415]
+                  - cell "Rolling Kinetic Energy and Angular Momentum" [ref=e416]
+                - row "Deep Dive 3 Gyroscopes" [ref=e417]:
+                  - cell "Deep Dive 3" [ref=e418]
+                  - cell "Gyroscopes" [ref=e419]
+            - paragraph [ref=e420]:
+              - text: «
+              - link "Previous" [ref=e421] [cursor=pointer]:
+                - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/readings/
+              - text: "|"
+              - link "Next" [ref=e422] [cursor=pointer]:
+                - /url: /courses/8-01sc-classical-mechanics-fall-2016/pages/review-vectors/
+              - text: »
+      - button "Course Info" [expanded] [ref=e423] [cursor=pointer]
+      - generic [ref=e424]:
+        - generic [ref=e425]:
+          - heading "Course Info" [level=2] [ref=e427]
+          - generic [ref=e430]:
+            - generic [ref=e431]:
+              - heading "Instructors" [level=5] [ref=e432]
+              - generic [ref=e434]:
+                - link "expand_more" [ref=e435] [cursor=pointer]:
+                  - /url: "#partial-collapse-container_instructors"
+                  - generic [ref=e437]: expand_more
+                - list [ref=e439]:
+                  - listitem [ref=e440]:
+                    - link "Prof. Deepto Chakrabarty" [ref=e441] [cursor=pointer]:
+                      - /url: /search/?q=Prof.+Deepto+Chakrabarty
+                  - listitem [ref=e442]:
+                    - link "Dr. Peter Dourmashkin" [ref=e443] [cursor=pointer]:
+                      - /url: /search/?q=Dr.+Peter+Dourmashkin
+                  - listitem [ref=e444]:
+                    - link "Dr. Michelle Tomasik" [ref=e445] [cursor=pointer]:
+                      - /url: /search/?q=Dr.+Michelle+Tomasik
+                  - listitem [ref=e446]:
+                    - link "Prof. Anna Frebel" [ref=e447] [cursor=pointer]:
+                      - /url: /search/?q=Prof.+Anna+Frebel
+                  - listitem [ref=e448]:
+                    - link "Prof. Vladan Vuletic" [ref=e449] [cursor=pointer]:
+                      - /url: /search/?q=Prof.+Vladan+Vuletic
+            - generic [ref=e451]:
+              - heading "Departments" [level=5] [ref=e452]
+              - list [ref=e454]:
+                - listitem [ref=e455]:
+                  - link "Physics" [ref=e456] [cursor=pointer]:
+                    - /url: /search/?d=Physics
+            - generic [ref=e457]:
+              - heading "As Taught In" [level=5] [ref=e458]
+              - generic [ref=e459]: Fall 2016
+            - generic [ref=e460]:
+              - heading "Level" [level=5] [ref=e461]
+              - link "Undergraduate" [ref=e463] [cursor=pointer]:
+                - /url: /search/?l=Undergraduate
+        - generic [ref=e464]:
+          - generic [ref=e465]:
+            - heading "Topics" [level=5] [ref=e466]
+            - list [ref=e467]:
+              - listitem [ref=e468]:
+                - generic [ref=e469]:
+                  - button "Science subtopics" [expanded] [ref=e470] [cursor=pointer]:
+                    - generic [ref=e471]: expand_more
+                  - link "Science" [ref=e473] [cursor=pointer]:
+                    - /url: /search/?t=Science
+                - list "Subtopics" [ref=e474]:
+                  - listitem [ref=e475]:
+                    - generic [ref=e476]:
+                      - button "Physics specialties" [expanded] [ref=e477] [cursor=pointer]:
+                        - generic [ref=e478]: expand_more
+                      - link "Physics" [ref=e480] [cursor=pointer]:
+                        - /url: /search/?t=Physics
+                    - list "Specialties" [ref=e481]:
+                      - listitem [ref=e482]:
+                        - link "Classical Mechanics" [ref=e484] [cursor=pointer]:
+                          - /url: /search/?t=Classical+Mechanics
+          - generic [ref=e485]:
+            - heading "Learning Resource Types" [level=5] [ref=e486]
+            - generic [ref=e488]:
+              - generic [ref=e491]:
+                - generic [ref=e492]: theaters
+                - generic [ref=e493]: Lecture Videos
+              - generic [ref=e496]:
+                - generic [ref=e497]: menu_book
+                - generic [ref=e498]: Open Textbooks
+              - generic [ref=e501]:
+                - generic [ref=e502]: assignment
+                - generic [ref=e503]: Problem Sets
+          - separator [ref=e504]
+          - button "Download Course" [ref=e506] [cursor=pointer]:
+            - generic [ref=e507]: Download Course
+  - generic [ref=e509]:
+    - generic [ref=e511]:
+      - generic [ref=e513]:
+        - link "MIT Open Learning" [ref=e514] [cursor=pointer]:
+          - /url: https://openlearning.mit.edu/
+          - img "MIT Open Learning" [ref=e515]
+        - generic [ref=e516]:
+          - generic [ref=e517]: Over 2,500 courses & materials
+          - generic [ref=e518]:
+            - text: Freely sharing knowledge with learners and educators around the world.
+            - link "Learn more" [ref=e519] [cursor=pointer]:
+              - /url: /about
+      - generic [ref=e521]:
+        - link "facebook" [ref=e523] [cursor=pointer]:
+          - /url: https://www.facebook.com/MITOCW
+          - img "facebook" [ref=e524]
+        - link "instagram" [ref=e526] [cursor=pointer]:
+          - /url: https://www.instagram.com/mitocw
+          - img "instagram" [ref=e527]
+        - link "x (formerly twitter)" [ref=e529] [cursor=pointer]:
+          - /url: https://twitter.com/MITOCW
+          - img "x (formerly twitter)" [ref=e530]
+        - link "youtube" [ref=e532] [cursor=pointer]:
+          - /url: https://www.youtube.com/mitocw
+          - img "youtube" [ref=e533]
+        - link "linkedin" [ref=e535] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/mit-opencourseware/
+          - img "linkedin" [ref=e536]
+        - link "bluesky" [ref=e538] [cursor=pointer]:
+          - /url: https://bsky.app/profile/mitocw.bsky.social
+          - img "bluesky" [ref=e539]
+        - link "mastodon" [ref=e541] [cursor=pointer]:
+          - /url: https://mastodon.social/@mitocw
+          - img "mastodon" [ref=e542]
+    - generic [ref=e544]:
+      - generic [ref=e546]:
+        - generic [ref=e547]: © 2001–2026 Massachusetts Institute of Technology
+        - link "Accessibility" [ref=e549] [cursor=pointer]:
+          - /url: https://accessibility.mit.edu
+        - link "Creative Commons License" [ref=e551] [cursor=pointer]:
+          - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+        - link "Terms and Conditions" [ref=e553] [cursor=pointer]:
+          - /url: /pages/privacy-and-terms-of-use/
+      - generic [ref=e556]:
+        - text: "Proud member of:"
+        - link "Open Education Global" [ref=e557] [cursor=pointer]:
+          - /url: https://www.oeglobal.org/
+          - img "Open Education Global" [ref=e558]

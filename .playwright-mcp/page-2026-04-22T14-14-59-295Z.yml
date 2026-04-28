@@ -1,0 +1,130 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - link "NYSED LOGO" [ref=e4] [cursor=pointer]:
+        - /url: http://www.nysed.gov/
+        - img "NYSED LOGO" [ref=e5]
+      - link "Skip To Content" [ref=e6] [cursor=pointer]:
+        - /url: "#content_column"
+    - generic [ref=e9]:
+      - textbox "Enter your Search." [ref=e10]
+      - button "Search Examinations" [ref=e11]
+    - heading "OSA" [level=1] [ref=e13]:
+      - link "OSA" [ref=e14] [cursor=pointer]:
+        - /url: http://www.nysed.gov/state-assessment
+    - heading "Office of State Assessment" [level=1] [ref=e16]
+  - generic [ref=e17]:
+    - list [ref=e19]:
+      - listitem [ref=e20]:
+        - link "English" [ref=e21] [cursor=pointer]:
+          - /url: https://www.nysedregents.org/regents_ela.html
+      - listitem [ref=e22]:
+        - link "Foreign Languages" [ref=e23] [cursor=pointer]:
+          - /url: https://www.nysedregents.org/regents_lang.html
+      - listitem [ref=e24]:
+        - link "Mathematics" [ref=e25] [cursor=pointer]:
+          - /url: https://www.nysedregents.org/regents_math.html
+      - listitem [ref=e26]:
+        - link "Science" [ref=e27] [cursor=pointer]:
+          - /url: https://www.nysedregents.org/regents_sci.html
+      - listitem [ref=e28]:
+        - link "Social Studies" [ref=e29] [cursor=pointer]:
+          - /url: https://www.nysedregents.org/regents_ss.html
+      - listitem [ref=e30]:
+        - link "Elementary and Intermediate" [ref=e31] [cursor=pointer]:
+          - /url: https://www.nysedregents.org/elementary-intermediate.html
+    - generic [ref=e33]:
+      - generic [ref=e34]:
+        - link "NYSED" [ref=e35] [cursor=pointer]:
+          - /url: http://www.nysed.gov/
+        - text: /
+        - link "P-12" [ref=e36] [cursor=pointer]:
+          - /url: http://www.nysed.gov/about/program-offices
+        - text: /
+        - link "OCAET" [ref=e37] [cursor=pointer]:
+          - /url: http://www.nysed.gov/curriculum-instruction
+        - text: /
+        - link "OSA" [ref=e38] [cursor=pointer]:
+          - /url: http://www.nysed.gov/state-assessment
+        - text: /
+        - link "Past Examinations" [ref=e39] [cursor=pointer]:
+          - /url: https://www.nysedregents.org/
+        - text: /
+        - link "English Language Arts" [ref=e40] [cursor=pointer]:
+          - /url: ../regents_ela.html
+        - text: / High School English Language Arts
+        - separator [ref=e41]
+      - generic [ref=e42]:
+        - heading "Regents Examination in English Language Arts" [level=2] [ref=e43]
+        - generic [ref=e44]:
+          - paragraph [ref=e46]:
+            - text: "Please note: You must use"
+            - link "Adobe Acrobat Reader/Professional X or higher" [ref=e47] [cursor=pointer]:
+              - /url: https://get.adobe.com/reader/
+            - img "external link" [ref=e48]
+            - text: to open the secure PDF files of scoring materials. If you are using an earlier version of Adobe Acrobat Reader/Professional, you will not be able to open the secure PDF files. Please ensure that you are using Adobe Acrobat Reader/Professional X or higher prior to attempting to access these secure PDF files.
+          - paragraph [ref=e49]:
+            - generic [ref=e50] [cursor=pointer]: Expand All
+            - generic [ref=e51] [cursor=pointer]: Collapse All
+          - list [ref=e52]:
+            - listitem [ref=e53] [cursor=pointer]: January 2026
+            - listitem [ref=e54] [cursor=pointer]: August 2025
+            - listitem [ref=e55] [cursor=pointer]: June 2025
+            - listitem [ref=e56] [cursor=pointer]: January 2025
+            - listitem [ref=e57] [cursor=pointer]: August 2024
+            - listitem [ref=e58] [cursor=pointer]: June 2024
+            - listitem [ref=e59] [cursor=pointer]: January 2024
+            - listitem [ref=e60] [cursor=pointer]: August 2023
+            - listitem [ref=e61] [cursor=pointer]: June 2023
+            - listitem [ref=e62] [cursor=pointer]: January 2023
+            - listitem [ref=e63] [cursor=pointer]: August 2022
+            - listitem [ref=e64] [cursor=pointer]: June 2022
+            - listitem [ref=e65] [cursor=pointer]: June 2021 (v202)
+            - listitem [ref=e66] [cursor=pointer]: January 2020
+            - listitem [ref=e67] [cursor=pointer]: August 2019
+            - listitem [ref=e68] [cursor=pointer]: June 2019
+            - listitem [ref=e69] [cursor=pointer]: January 2019
+            - listitem [ref=e70] [cursor=pointer]: August 2018
+            - listitem [ref=e71] [cursor=pointer]: June 2018
+            - listitem [ref=e72] [cursor=pointer]: January 2018
+            - listitem [ref=e73] [cursor=pointer]: August 2017
+            - listitem [ref=e74] [cursor=pointer]: June 2017
+            - listitem [ref=e75] [cursor=pointer]: January 2017
+            - listitem [ref=e76] [cursor=pointer]: August 2016
+            - listitem [ref=e77] [cursor=pointer]: June 2016
+            - listitem [ref=e78] [cursor=pointer]: January 2016
+            - listitem [ref=e79] [cursor=pointer]: August 2015
+            - listitem [ref=e80] [cursor=pointer]: June 2015
+            - listitem [ref=e81] [cursor=pointer]: January 2015
+            - listitem [ref=e82] [cursor=pointer]: August 2014
+            - listitem [ref=e83] [cursor=pointer]: June 2014
+      - list [ref=e85]:
+        - listitem [ref=e86]:
+          - link "Regents Examination in English Language Arts Essay Booklet" [ref=e87] [cursor=pointer]:
+            - /url: http://www.nysed.gov/common/nysed/files/programs/state-assessment/625-17.pdf
+          - img "PDF file icon" [ref=e88]
+          - text: (198 KB)
+        - listitem [ref=e89]:
+          - link "Regents Examination in English Language Arts Sample Questions" [ref=e90] [cursor=pointer]:
+            - /url: http://www.engageny.org/resource/regents-exams-ela-sample-items
+          - img "external link" [ref=e91]
+        - listitem [ref=e92]:
+          - link "Additional Information" [ref=e93] [cursor=pointer]:
+            - /url: http://www.nysed.gov/state-assessment/high-school-english-language-arts
+      - generic [ref=e95]: "Last Updated: February 6, 2026"
+    - generic [ref=e96]:
+      - link "Contact" [ref=e97] [cursor=pointer]:
+        - /url: http://www.nysed.gov/state-assessment/contact-information
+      - heading "University of the State of New York - New York State Education Department" [level=3] [ref=e98]
+      - generic [ref=e99]:
+        - link "Contact NYSED" [ref=e100] [cursor=pointer]:
+          - /url: http://www.nysed.gov/contact-NYSED
+        - text: "|"
+        - link "Index A - Z" [ref=e101] [cursor=pointer]:
+          - /url: http://www.nysed.gov/about/index-a-z/
+        - text: "|"
+        - link "Accessibility" [ref=e102] [cursor=pointer]:
+          - /url: http://www.nysed.gov/terms-of-use#Accessibility
+        - text: "|"
+        - link "Terms of Use" [ref=e103] [cursor=pointer]:
+          - /url: http://www.nysed.gov/terms-of-use

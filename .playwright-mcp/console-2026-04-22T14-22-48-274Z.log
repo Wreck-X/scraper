@@ -1,0 +1,46 @@
+[     673ms] [LOG] waldo trigged on complete @ https://d31vxm9ubutrmw.cloudfront.net/static/js/719.js:0
+[     675ms] [LOG] init @ https://d31vxm9ubutrmw.cloudfront.net/static/js/719.js:0
+[     713ms] [WARNING]  is not a valid value for uspDnsText @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.biologycorner.com:1
+[     748ms] [WARNING] [GPT] PubAdsService.disableInitialLoad is deprecated, use googletag.setConfig({disableInitialLoad: ...}) instead.
+https://goo.gle/gpt-message#170 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202604160201/pubads_impl.js:18
+[     751ms] [WARNING] [GPT] Slot.setTargeting is deprecated, use Slot.setConfig({targeting: ...}) instead.
+https://goo.gle/gpt-message#171 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202604160201/pubads_impl.js:18
+[     833ms] [LOG] uspData set usp out of jurisiction value @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.biologycorner.com:1
+[     833ms] [WARNING] Google basic consent is not applicable. @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.biologycorner.com:1
+[     835ms] [WARNING] Regulation is not applicable, hence visit event is not sent. @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.biologycorner.com:1
+[     835ms] [LOG] Regulation is not applicable, but make signalStatus as ready. @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.biologycorner.com:1
+[     840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://ssc.33across.com/api/v1/hb?guid=c2uq4MGH8r6y0WaKkGJozW:0
+[     840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://ssc.33across.com/api/v1/hb?guid=dVQ06ADzGr6yooaKlId8sQ:0
+[    2643ms] [ERROR] Attestation check for Shared Storage on https://www.googleadservices.com failed. @ https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.html:0
+[    5465ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://visitor-betweenx.omnitagjs.com/visitor/bsync?uid=cd6403e2c067b584fecdd6a3847819bf&name=gen01&url=https%3A%2F%2Fads.betweendigital.com%2Fmatch%3Fbidder_id%3D416%26external_user_id%3DPARTNER_USER_ID&visitor=1049cc55-8880-5470-81ef-4430e8079d89&gdpr=0&gdpr_consent=&us_privacy=${GPP_STRING_123}:0
+[    5465ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://visitor-betweenx.omnitagjs.com/visitor/bsync?uid=cd6403e2c067b584fecdd6a3847819bf&name=gen01&url=https%3A%2F%2Fads.betweendigital.com%2Fmatch%3Fbidder_id%3D416%26external_user_id%3DPARTNER_USER_ID&visitor=1049cc55-8880-5470-81ef-4430e8079d89&gdpr=0&gdpr_consent=&us_privacy=${GPP_STRING_123}:0
+[    5465ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://visitor-betweenx.omnitagjs.com/visitor/bsync?uid=cd6403e2c067b584fecdd6a3847819bf&name=gen01&url=https%3A%2F%2Fads.betweendigital.com%2Fmatch%3Fbidder_id%3D416%26external_user_id%3DPARTNER_USER_ID&visitor=1049cc55-8880-5470-81ef-4430e8079d89&gdpr=0&gdpr_consent=&us_privacy=${GPP_STRING_123}:0
+[    5920ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[    5920ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[    5976ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://eb2.3lift.com/getuid?gdpr=0&redir=https%3A%2F%2Fsync.missena.io%2Ftriplelift%2F%24UID:0
+[    5920ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[    5976ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://eb2.3lift.com/getuid?gdpr=0&redir=https%3A%2F%2Fsync.missena.io%2Ftriplelift%2F%24UID:0
+[    6011ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[    6014ms] [ERROR] Refused to display 'https://csync-apac.smilewanted.com/' in a frame because it set 'X-Frame-Options' to 'sameorigin'. @ chrome-error://chromewebdata/:0
+[    6161ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[    6618ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[    6839ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[    7052ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[    5920ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[    6161ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[    6618ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[    6839ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[    7052ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[    5920ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[    6161ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[    6618ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[    6839ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[    7052ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[   13455ms] [ERROR] Failed to load resource: the server responded with a status of 400 (Bad Request) @ https://sync.adkernel.com/user-sync?dsp=3&t=image&uid=ed0eadf1-9f85-4d7c-af61-13bd1be08f0c:0
+[    5920ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[    6161ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[    6618ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[    6839ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[    7052ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[   13756ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[   14663ms] [ERROR] Failed to load resource: net::ERR_HTTP2_SERVER_REFUSED_STREAM @ https://cs.admanmedia.com/73c1e1bfc3bde354d60b80e601ae3914.gif?puid=[UID]&redir=https%3A%2F%2Fonetag-sys.com%2Fmatch%2F%3Fint_id%3D164%26gdpr%3D0%26gdpr_consent%3D%26uid%3D%5BUID%5D&gdpr=0&gdpr_consent=&ccpa=&coppa=:0

@@ -1,0 +1,166 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: expand_more expand_more
+    - generic [ref=e5]:
+      - link "MIT OpenCourseWare" [ref=e8] [cursor=pointer]:
+        - /url: /
+        - img "MIT OpenCourseWare" [ref=e9]
+      - generic [ref=e10]:
+        - link "search" [ref=e11] [cursor=pointer]:
+          - /url: /search/
+          - generic [ref=e12]: search
+        - link "Give Now - Donate to MIT OpenCourseWare" [ref=e13] [cursor=pointer]:
+          - /url: https://giving.mit.edu/give/to/ocw/?utm_source=ocw&utm_medium=homepage_banner&utm_campaign=nextgen_home
+          - generic [ref=e14]: GIVE NOW
+        - link "about ocw" [ref=e15] [cursor=pointer]:
+          - /url: /about
+        - link "help & faqs" [ref=e16] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us
+        - link "contact us" [ref=e17] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us/requests/new
+    - generic [ref=e21]:
+      - text: 6.002 | Spring 2007 | Undergraduate
+      - heading "Circuits and Electronics" [level=1] [ref=e22]:
+        - link "Circuits and Electronics" [ref=e23] [cursor=pointer]:
+          - /url: /courses/6-002-circuits-and-electronics-spring-2007/
+  - generic [ref=e25]:
+    - navigation "Course materials" [ref=e29]:
+      - list [ref=e30]:
+        - listitem [ref=e31]:
+          - link "Syllabus" [ref=e34] [cursor=pointer]:
+            - /url: /courses/6-002-circuits-and-electronics-spring-2007/pages/syllabus/
+        - listitem [ref=e35]:
+          - link "Calendar" [ref=e38] [cursor=pointer]:
+            - /url: /courses/6-002-circuits-and-electronics-spring-2007/pages/calendar/
+        - listitem [ref=e39]:
+          - link "Lecture Notes" [ref=e42] [cursor=pointer]:
+            - /url: /courses/6-002-circuits-and-electronics-spring-2007/pages/lecture-notes/
+        - listitem [ref=e43]:
+          - link "Readings" [ref=e46] [cursor=pointer]:
+            - /url: /courses/6-002-circuits-and-electronics-spring-2007/pages/readings/
+        - listitem [ref=e47]:
+          - link "Labs" [ref=e50] [cursor=pointer]:
+            - /url: /courses/6-002-circuits-and-electronics-spring-2007/pages/labs/
+        - listitem [ref=e51]:
+          - link "Assignments" [ref=e54] [cursor=pointer]:
+            - /url: /courses/6-002-circuits-and-electronics-spring-2007/pages/assignments/
+        - listitem [ref=e55]:
+          - link "Exams" [ref=e58] [cursor=pointer]:
+            - /url: /courses/6-002-circuits-and-electronics-spring-2007/pages/exams/
+        - listitem [ref=e59]:
+          - link "Tools" [ref=e62] [cursor=pointer]:
+            - /url: /courses/6-002-circuits-and-electronics-spring-2007/pages/tools/
+        - listitem [ref=e63]:
+          - link "Video Lectures" [ref=e66] [cursor=pointer]:
+            - /url: /courses/6-002-circuits-and-electronics-spring-2007/video_galleries/video-lectures/
+    - generic [ref=e69]:
+      - generic [ref=e71]:
+        - heading "Course Description" [level=4] [ref=e72]
+        - generic [ref=e73]:
+          - paragraph [ref=e74]: 6.002 is designed to serve as a first course in an undergraduate electrical engineering (EE), or electrical engineering and computer science (EECS) curriculum. At MIT, 6.002 is in the core of department subjects required for all undergraduates in EECS.
+          - paragraph [ref=e75]: The course introduces the fundamentals of the lumped circuit …
+          - button "Show more" [ref=e76] [cursor=pointer]
+      - generic [ref=e78]:
+        - heading "Course Info" [level=2] [ref=e80]
+        - generic [ref=e82]:
+          - generic [ref=e83]:
+            - generic [ref=e84]:
+              - heading "Instructor" [level=5] [ref=e85]
+              - list [ref=e87]:
+                - listitem [ref=e88]:
+                  - link "Prof. Anant Agarwal" [ref=e89] [cursor=pointer]:
+                    - /url: /search/?q=Prof.+Anant+Agarwal
+            - generic [ref=e90]:
+              - heading "Departments" [level=5] [ref=e91]
+              - list [ref=e93]:
+                - listitem [ref=e94]:
+                  - link "Electrical Engineering and Computer Science" [ref=e95] [cursor=pointer]:
+                    - /url: /search/?d=Electrical+Engineering+and+Computer+Science
+          - generic [ref=e98]:
+            - heading "Topics" [level=5] [ref=e99]
+            - list [ref=e100]:
+              - listitem [ref=e101]:
+                - generic [ref=e102]:
+                  - button "Engineering subtopics" [expanded] [ref=e103] [cursor=pointer]:
+                    - generic [ref=e104]: expand_more
+                  - link "Engineering" [ref=e106] [cursor=pointer]:
+                    - /url: /search/?t=Engineering
+                - list "Subtopics" [ref=e107]:
+                  - listitem [ref=e108]:
+                    - generic [ref=e109]:
+                      - button "Electrical Engineering specialties" [expanded] [ref=e110] [cursor=pointer]:
+                        - generic [ref=e111]: expand_more
+                      - link "Electrical Engineering" [ref=e113] [cursor=pointer]:
+                        - /url: /search/?t=Electrical+Engineering
+                    - list "Specialties" [ref=e114]:
+                      - listitem [ref=e115]:
+                        - link "Electronics" [ref=e117] [cursor=pointer]:
+                          - /url: /search/?t=Electronics
+      - generic [ref=e119]:
+        - heading "Learning Resource Types" [level=5] [ref=e120]
+        - generic [ref=e122]:
+          - generic [ref=e125]:
+            - generic [ref=e126]: grading
+            - generic [ref=e127]: Exams
+          - generic [ref=e130]:
+            - generic [ref=e131]: theaters
+            - generic [ref=e132]: Lecture Videos
+          - generic [ref=e135]:
+            - generic [ref=e136]: assignment
+            - generic [ref=e137]: Problem Sets
+    - generic [ref=e141]:
+      - generic [ref=e142]:
+        - img "A mixed-signal printed circuit board containing both analog and digital components." [ref=e144]
+        - generic [ref=e145]: A mixed-signal printed circuit board containing both analog and digital components. The board is one component of a 1000-node acoustic beamformer being developed at MIT’s Computer Science and Artificial Intelligence Laboratory. The board contains a pair of microphones, several resistors, capacitors, and digital integrated circuit chips. (Image courtesy of Ken Steele and Anant Agarwal.)
+      - generic [ref=e146]:
+        - separator [ref=e147]
+        - button "Download Course" [ref=e149] [cursor=pointer]:
+          - generic [ref=e150]: Download Course
+  - generic [ref=e152]:
+    - generic [ref=e154]:
+      - generic [ref=e156]:
+        - link "MIT Open Learning" [ref=e157] [cursor=pointer]:
+          - /url: https://openlearning.mit.edu/
+          - img "MIT Open Learning" [ref=e158]
+        - generic [ref=e159]:
+          - generic [ref=e160]: Over 2,500 courses & materials
+          - generic [ref=e161]:
+            - text: Freely sharing knowledge with learners and educators around the world.
+            - link "Learn more" [ref=e162] [cursor=pointer]:
+              - /url: /about
+      - generic [ref=e164]:
+        - link "facebook" [ref=e166] [cursor=pointer]:
+          - /url: https://www.facebook.com/MITOCW
+          - img "facebook" [ref=e167]
+        - link "instagram" [ref=e169] [cursor=pointer]:
+          - /url: https://www.instagram.com/mitocw
+          - img "instagram" [ref=e170]
+        - link "x (formerly twitter)" [ref=e172] [cursor=pointer]:
+          - /url: https://twitter.com/MITOCW
+          - img "x (formerly twitter)" [ref=e173]
+        - link "youtube" [ref=e175] [cursor=pointer]:
+          - /url: https://www.youtube.com/mitocw
+          - img "youtube" [ref=e176]
+        - link "linkedin" [ref=e178] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/mit-opencourseware/
+          - img "linkedin" [ref=e179]
+        - link "bluesky" [ref=e181] [cursor=pointer]:
+          - /url: https://bsky.app/profile/mitocw.bsky.social
+          - img "bluesky" [ref=e182]
+        - link "mastodon" [ref=e184] [cursor=pointer]:
+          - /url: https://mastodon.social/@mitocw
+          - img "mastodon" [ref=e185]
+    - generic [ref=e187]:
+      - generic [ref=e189]:
+        - generic [ref=e190]: © 2001–2026 Massachusetts Institute of Technology
+        - link "Accessibility" [ref=e192] [cursor=pointer]:
+          - /url: https://accessibility.mit.edu
+        - link "Creative Commons License" [ref=e194] [cursor=pointer]:
+          - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+        - link "Terms and Conditions" [ref=e196] [cursor=pointer]:
+          - /url: /pages/privacy-and-terms-of-use/
+      - generic [ref=e199]:
+        - text: "Proud member of:"
+        - link "Open Education Global" [ref=e200] [cursor=pointer]:
+          - /url: https://www.oeglobal.org/
+          - img "Open Education Global" [ref=e201]

@@ -1,0 +1,484 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=e3]:
+    - link "NCTE Books Essential Reading" [ref=e10] [cursor=pointer]:
+      - /url: https://servedbyadbutler.com/redirect.spark?MID=184280&plid=1860879&setID=578797&channelID=0&CID=0&banID=520744261&PID=0&textadID=0&tc=1&rnd=7941756&scheduleID=1792127&placementScheduleId=1792127&adItemScheduleId=0&adSize=728x90&metadata=%5B%5D&mt=1776867979104812&sw=1280&sh=720&spr=1&referrer=https%3A%2F%2Fwww.readwritethink.org%2Fgrades%2F9-10&request_uuid=a19dca8a-7ed0-4507-a17e-53a6e8d4c7e3&hc=0b84b4dd520cc8aaadbe8a484035c9449bed4680&location=
+      - img "NCTE Books Essential Reading" [ref=e11]
+    - banner [ref=e12]:
+      - generic [ref=e13]:
+        - link "ReadWriteThink - Powered by NCTE" [ref=e15] [cursor=pointer]:
+          - /url: https://www.readwritethink.org/
+          - generic [ref=e16]: ReadWriteThink - Powered by NCTE
+        - navigation [ref=e17]:
+          - list [ref=e18]:
+            - listitem [ref=e19]:
+              - link "About" [ref=e20] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e21]:
+              - link "Classroom Resources" [ref=e22] [cursor=pointer]:
+                - /url: /classroom-resources
+            - listitem [ref=e23]:
+              - link "Collections" [ref=e24] [cursor=pointer]:
+                - /url: /collections
+            - listitem [ref=e25]:
+              - link "Professional Development" [ref=e26] [cursor=pointer]:
+                - /url: /professional-development
+            - listitem [ref=e27]:
+              - link "Join NCTE(link is external)" [ref=e28] [cursor=pointer]:
+                - /url: https://ncte.org/membership/
+                - text: Join
+                - generic [ref=e29]:
+                  - text: NCTE
+                  - img "(link is external)" [ref=e30]
+            - listitem [ref=e33]:
+              - link "Contact Us" [ref=e34] [cursor=pointer]:
+                - /url: /contact
+      - text:     
+    - main [ref=e35]:
+      - generic [ref=e36]:
+        - navigation "Breadcrumb" [ref=e40]:
+          - heading "Breadcrumb" [level=2] [ref=e41]
+          - list [ref=e42]:
+            - listitem [ref=e43]:
+              - link "Home" [ref=e44] [cursor=pointer]:
+                - /url: /
+        - generic [ref=e47]:
+          - generic [ref=e48]:
+            - generic [ref=e49] [cursor=pointer]: Search
+            - textbox "Search" [ref=e50]:
+              - /placeholder: Start searching now
+          - button "" [ref=e52] [cursor=pointer]
+        - generic [ref=e53]:
+          - checkbox [ref=e54]
+          - generic [ref=e58]:
+            - heading "9-10" [level=1] [ref=e60]
+            - article [ref=e62]:
+              - generic [ref=e64]:
+                - generic [ref=e67]:
+                  - heading "Grade Level Resources" [level=1] [ref=e68]
+                  - paragraph [ref=e69]: Discover ideas and strategies that support literacy learning, specially curated for this grade band.
+                - generic [ref=e76]:
+                  - heading "Select Grade" [level=2] [ref=e77]
+                  - list [ref=e78]:
+                    - listitem [ref=e79]:
+                      - link "K" [ref=e80] [cursor=pointer]:
+                        - /url: /grades/k
+                        - generic [ref=e81]: K
+                    - listitem [ref=e82]:
+                      - link "1-2" [ref=e83] [cursor=pointer]:
+                        - /url: /grades/1-2
+                    - listitem [ref=e84]:
+                      - link "3-4" [ref=e85] [cursor=pointer]:
+                        - /url: /grades/3-4
+                    - listitem [ref=e86]:
+                      - link "5-6" [ref=e87] [cursor=pointer]:
+                        - /url: /grades/5-6
+                    - listitem [ref=e88]:
+                      - link "7-8" [ref=e89] [cursor=pointer]:
+                        - /url: /grades/7-8
+                    - listitem [ref=e90]:
+                      - link "9-10" [ref=e91] [cursor=pointer]:
+                        - /url: /grades/9-10
+                    - listitem [ref=e92]:
+                      - link "11-12" [ref=e93] [cursor=pointer]:
+                        - /url: /grades/11-12
+                - generic [ref=e99]:
+                  - heading "Featured Resources, Grades 9-10 ................................................................................................................................................" [level=2] [ref=e100]:
+                    - generic [ref=e101]: Featured Resources, Grades 9-10 ................................................................................................................................................
+                  - generic [ref=e102]:
+                    - 'link "Tell Me Your Story: Video-Inspired Vocabulary Writing Grades 9 - 12 Lesson Plan Type: Recurring Lesson Tell Me Your Story: Video-Inspired Vocabulary Writing Read More" [ref=e105] [cursor=pointer]':
+                      - /url: /classroom-resources/lesson-plans/tell-your-story-video
+                      - 'img "Tell Me Your Story: Video-Inspired Vocabulary Writing" [ref=e108]'
+                      - generic [ref=e109]:
+                        - paragraph [ref=e110]: Grades 9 - 12
+                        - paragraph [ref=e111]: "Lesson Plan Type: Recurring Lesson"
+                        - 'heading "Tell Me Your Story: Video-Inspired Vocabulary Writing" [level=3] [ref=e112]':
+                          - generic [ref=e113]: "Tell Me Your Story: Video-Inspired Vocabulary Writing"
+                        - paragraph [ref=e114]: Read More
+                    - 'link "Grades 9 - 12 Lesson Plan Type: Standard Lesson I Remember That Book: Rereading as a Critical Investigation Read More" [ref=e118] [cursor=pointer]':
+                      - /url: /classroom-resources/lesson-plans/remember-book-rereading
+                      - img [ref=e121]
+                      - generic [ref=e122]:
+                        - paragraph [ref=e123]: Grades 9 - 12
+                        - paragraph [ref=e124]: "Lesson Plan Type: Standard Lesson"
+                        - 'heading "I Remember That Book: Rereading as a Critical Investigation" [level=3] [ref=e125]':
+                          - generic [ref=e126]: "I Remember That Book: Rereading as a Critical Investigation"
+                        - paragraph [ref=e127]: Read More
+                - generic [ref=e132]:
+                  - heading "Most Popular for Grades 9-10 ................................................................................................................................................" [level=2] [ref=e133]:
+                    - generic [ref=e134]: Most Popular for Grades 9-10 ................................................................................................................................................
+                  - list [ref=e135]:
+                    - listitem [ref=e136] [cursor=pointer]: Most Emailed
+                    - text: "|"
+                    - listitem [ref=e137] [cursor=pointer]: Most Viewed
+                    - text: "|"
+                    - listitem [ref=e138] [cursor=pointer]: Most Shared
+                  - generic [ref=e139]:
+                    - generic [ref=e144]:
+                      - heading [level=2]
+                      - generic [ref=e145]:
+                        - link "Grades K - 12 Story Map Student Interactive Read More" [ref=e148] [cursor=pointer]:
+                          - /url: /classroom-resources/student-interactives/story
+                          - img [ref=e151]
+                          - generic [ref=e152]:
+                            - paragraph [ref=e153]: Grades K - 12
+                            - heading "Story Map" [level=3] [ref=e154]:
+                              - generic [ref=e155]: Story Map
+                            - paragraph [ref=e156]: Student Interactive
+                            - paragraph [ref=e157]: Read More
+                        - link "Plot Diagram Grades 1 - 12 Plot Diagram Student Interactive Read More" [ref=e161] [cursor=pointer]:
+                          - /url: /classroom-resources/student-interactives/plot-diagram
+                          - img "Plot Diagram" [ref=e164]
+                          - generic [ref=e165]:
+                            - paragraph [ref=e166]: Grades 1 - 12
+                            - heading "Plot Diagram" [level=3] [ref=e167]:
+                              - generic [ref=e168]: Plot Diagram
+                            - paragraph [ref=e169]: Student Interactive
+                            - paragraph [ref=e170]: Read More
+                        - link "Trading Card Creator Grades 3 - 12 Trading Card Creator Student Interactive Read More" [ref=e174] [cursor=pointer]:
+                          - /url: /classroom-resources/student-interactives/trading-card-creator
+                          - img "Trading Card Creator" [ref=e177]
+                          - generic [ref=e178]:
+                            - paragraph [ref=e179]: Grades 3 - 12
+                            - heading "Trading Card Creator" [level=3] [ref=e180]:
+                              - generic [ref=e181]: Trading Card Creator
+                            - paragraph [ref=e182]: Student Interactive
+                            - paragraph [ref=e183]: Read More
+                        - link "Socratic Seminars Grades 6 - 12 Socratic Seminars Strategy Guide Read More" [ref=e187] [cursor=pointer]:
+                          - /url: /professional-development/strategy-guides/socratic-seminars
+                          - img "Socratic Seminars" [ref=e190]
+                          - generic [ref=e191]:
+                            - paragraph [ref=e192]: Grades 6 - 12
+                            - heading "Socratic Seminars" [level=3] [ref=e193]:
+                              - generic [ref=e194]: Socratic Seminars
+                            - paragraph [ref=e195]: Strategy Guide
+                            - paragraph [ref=e196]: Read More
+                        - link "Introducing New Content with Seed Discussions Grades 5 - 12 Introducing New Content with Seed Discussions Strategy Guide Read More" [ref=e200] [cursor=pointer]:
+                          - /url: /professional-development/strategy-guides/introducing-content-seed
+                          - img "Introducing New Content with Seed Discussions" [ref=e203]
+                          - generic [ref=e204]:
+                            - paragraph [ref=e205]: Grades 5 - 12
+                            - heading "Introducing New Content with Seed Discussions" [level=3] [ref=e206]:
+                              - generic [ref=e207]: Introducing New Content with Seed Discussions
+                            - paragraph [ref=e208]: Strategy Guide
+                            - paragraph [ref=e209]: Read More
+                    - generic [ref=e215]:
+                      - heading [level=2]
+                      - generic [ref=e216]:
+                        - link "Printing Press Grades K - 12 Printing Press Student Interactive Read More" [ref=e219] [cursor=pointer]:
+                          - /url: /classroom-resources/student-interactives/printing-press
+                          - img "Printing Press" [ref=e222]
+                          - generic [ref=e223]:
+                            - paragraph [ref=e224]: Grades K - 12
+                            - heading "Printing Press" [level=3] [ref=e225]:
+                              - generic [ref=e226]: Printing Press
+                            - paragraph [ref=e227]: Student Interactive
+                            - paragraph [ref=e228]: Read More
+                        - link "Trading Card Creator Grades 3 - 12 Trading Card Creator Student Interactive Read More" [ref=e232] [cursor=pointer]:
+                          - /url: /classroom-resources/student-interactives/trading-card-creator
+                          - img "Trading Card Creator" [ref=e235]
+                          - generic [ref=e236]:
+                            - paragraph [ref=e237]: Grades 3 - 12
+                            - heading "Trading Card Creator" [level=3] [ref=e238]:
+                              - generic [ref=e239]: Trading Card Creator
+                            - paragraph [ref=e240]: Student Interactive
+                            - paragraph [ref=e241]: Read More
+                        - link "Timeline Grades K - 12 Timeline Student Interactive Read More" [ref=e245] [cursor=pointer]:
+                          - /url: /classroom-resources/student-interactives/timeline
+                          - img "Timeline" [ref=e248]
+                          - generic [ref=e249]:
+                            - paragraph [ref=e250]: Grades K - 12
+                            - heading "Timeline" [level=3] [ref=e251]:
+                              - generic [ref=e252]: Timeline
+                            - paragraph [ref=e253]: Student Interactive
+                            - paragraph [ref=e254]: Read More
+                        - link "Diamante Poems Grades K - 12 Diamante Poems Student Interactive Read More" [ref=e258] [cursor=pointer]:
+                          - /url: /classroom-resources/student-interactives/diamante-poems
+                          - img "Diamante Poems" [ref=e261]
+                          - generic [ref=e262]:
+                            - paragraph [ref=e263]: Grades K - 12
+                            - heading "Diamante Poems" [level=3] [ref=e264]:
+                              - generic [ref=e265]: Diamante Poems
+                            - paragraph [ref=e266]: Student Interactive
+                            - paragraph [ref=e267]: Read More
+                    - generic [ref=e274]:
+                      - heading [level=2]
+                      - generic [ref=e275]:
+                        - link "Timeline Grades K - 12 Timeline Student Interactive Read More" [ref=e278] [cursor=pointer]:
+                          - /url: /classroom-resources/student-interactives/timeline
+                          - img "Timeline" [ref=e281]
+                          - generic [ref=e282]:
+                            - paragraph [ref=e283]: Grades K - 12
+                            - heading "Timeline" [level=3] [ref=e284]:
+                              - generic [ref=e285]: Timeline
+                            - paragraph [ref=e286]: Student Interactive
+                            - paragraph [ref=e287]: Read More
+                        - link "Trading Card Creator Grades 3 - 12 Trading Card Creator Student Interactive Read More" [ref=e291] [cursor=pointer]:
+                          - /url: /classroom-resources/student-interactives/trading-card-creator
+                          - img "Trading Card Creator" [ref=e294]
+                          - generic [ref=e295]:
+                            - paragraph [ref=e296]: Grades 3 - 12
+                            - heading "Trading Card Creator" [level=3] [ref=e297]:
+                              - generic [ref=e298]: Trading Card Creator
+                            - paragraph [ref=e299]: Student Interactive
+                            - paragraph [ref=e300]: Read More
+                        - link "Comic Creator Grades K - 12 Comic Creator Student Interactive Read More" [ref=e304] [cursor=pointer]:
+                          - /url: /classroom-resources/student-interactives/comic-creator
+                          - img "Comic Creator" [ref=e307]
+                          - generic [ref=e308]:
+                            - paragraph [ref=e309]: Grades K - 12
+                            - heading "Comic Creator" [level=3] [ref=e310]:
+                              - generic [ref=e311]: Comic Creator
+                            - paragraph [ref=e312]: Student Interactive
+                            - paragraph [ref=e313]: Read More
+                        - link "Plot Diagram Grades 1 - 12 Plot Diagram Student Interactive Read More" [ref=e317] [cursor=pointer]:
+                          - /url: /classroom-resources/student-interactives/plot-diagram
+                          - img "Plot Diagram" [ref=e320]
+                          - generic [ref=e321]:
+                            - paragraph [ref=e322]: Grades 1 - 12
+                            - heading "Plot Diagram" [level=3] [ref=e323]:
+                              - generic [ref=e324]: Plot Diagram
+                            - paragraph [ref=e325]: Student Interactive
+                            - paragraph [ref=e326]: Read More
+                - generic [ref=e334]:
+                  - heading "Lesson Plans ................................................................................................................................................" [level=2] [ref=e335]:
+                    - generic [ref=e336]: Lesson Plans ................................................................................................................................................
+                  - paragraph [ref=e338]: We have hundreds of standards-based lesson plans written and reviewed by educators using current research and the best instructional practices. Find the perfect one for your grade band.
+                  - generic [ref=e339]:
+                    - link "That's Not Fair! Examining Civil Liberties With the U.S. Supreme Court In this lesson, high school students work in groups to explore the issue of civil liberties by conducting Internet research on related court cases Read More" [ref=e342] [cursor=pointer]:
+                      - /url: /classroom-resources/lesson-plans/fair-examining-civil
+                      - generic [ref=e343]:
+                        - img [ref=e346]
+                        - generic [ref=e347]:
+                          - heading "That's Not Fair! Examining Civil Liberties With the U.S. Supreme Court" [level=3] [ref=e348]:
+                            - generic [ref=e349]: That's Not Fair! Examining Civil Liberties With the U.S. Supreme Court
+                          - paragraph [ref=e351]: In this lesson, high school students work in groups to explore the issue of civil liberties by conducting Internet research on related court cases
+                          - paragraph [ref=e352]: Read More
+                    - link "Engineering the Perfect Poem by Using the Vocabulary of STEM Engineering the Perfect Poem by Using the Vocabulary of STEM Engineering is the “silent E” in STEM subject areas. Read More" [ref=e356] [cursor=pointer]:
+                      - /url: /classroom-resources/lesson-plans/engineering-perfect-poem-using
+                      - generic [ref=e357]:
+                        - img "Engineering the Perfect Poem by Using the Vocabulary of STEM" [ref=e360]
+                        - generic [ref=e361]:
+                          - heading "Engineering the Perfect Poem by Using the Vocabulary of STEM" [level=3] [ref=e362]:
+                            - generic [ref=e363]: Engineering the Perfect Poem by Using the Vocabulary of STEM
+                          - paragraph [ref=e365]: Engineering is the “silent E” in STEM subject areas.
+                          - paragraph [ref=e366]: Read More
+                    - 'link "Finding Poetry in Prose: Reading and Writing Love Poems Finding Poetry in Prose: Reading and Writing Love Poems When students think of love poetry, they almost invariably think of poetry about romantic love. Read More" [ref=e370] [cursor=pointer]':
+                      - /url: /classroom-resources/lesson-plans/finding-poetry-prose-reading
+                      - generic [ref=e371]:
+                        - 'img "Finding Poetry in Prose: Reading and Writing Love Poems" [ref=e374]'
+                        - generic [ref=e375]:
+                          - 'heading "Finding Poetry in Prose: Reading and Writing Love Poems" [level=3] [ref=e376]':
+                            - generic [ref=e377]: "Finding Poetry in Prose: Reading and Writing Love Poems"
+                          - paragraph [ref=e379]: When students think of love poetry, they almost invariably think of poetry about romantic love.
+                          - paragraph [ref=e380]: Read More
+                    - 'link "Many Years Later: Responding to Gwendolyn Brooks'' \"We Real Cool\" Students analyze the literary features of Gwendolyn Brooks'' “We Real Cool” and then imagine themselves as one of the characters in the poem many ye Read More" [ref=e384] [cursor=pointer]':
+                      - /url: /classroom-resources/lesson-plans/many-years-later-responding
+                      - generic [ref=e385]:
+                        - img [ref=e388]
+                        - generic [ref=e389]:
+                          - 'heading "Many Years Later: Responding to Gwendolyn Brooks'' \"We Real Cool\"" [level=3] [ref=e390]':
+                            - generic [ref=e391]: "Many Years Later: Responding to Gwendolyn Brooks' \"We Real Cool\""
+                          - paragraph [ref=e393]: Students analyze the literary features of Gwendolyn Brooks' “We Real Cool” and then imagine themselves as one of the characters in the poem many ye
+                          - paragraph [ref=e394]: Read More
+                  - link "Explore More" [ref=e397] [cursor=pointer]:
+                    - /url: /classroom-resources/lesson-plans
+                - generic [ref=e399]:
+                  - heading "Student Interactives ................................................................................................................................................" [level=2] [ref=e400]:
+                    - generic [ref=e401]: Student Interactives ................................................................................................................................................
+                  - paragraph [ref=e403]: Engage your students in online literacy learning with these interactive tools that help them accomplish a variety of goals—from organizing their thoughts to learning about language—all while having fun.
+                  - generic [ref=e404]:
+                    - link "Letter Generator Letter Generator The Letter Generator tool is designed to help students learn to identify all the essential parts of a business or friendly letter, and then generat Read More Grades K - 12 | Student Interactive" [ref=e407] [cursor=pointer]:
+                      - /url: /classroom-resources/student-interactives/letter-generator
+                      - generic [ref=e408]:
+                        - img "Letter Generator" [ref=e411]
+                        - generic [ref=e412]:
+                          - heading "Letter Generator" [level=3] [ref=e413]:
+                            - generic [ref=e414]: Letter Generator
+                          - paragraph [ref=e416]: The Letter Generator tool is designed to help students learn to identify all the essential parts of a business or friendly letter, and then generat
+                          - paragraph [ref=e417]: Read More
+                          - paragraph [ref=e419]: Grades K - 12 | Student Interactive
+                    - link "ReadWriteThink Notetaker ReadWriteThink Notetaker This hierarchical outlining tool allows students to organize up to five levels of information for reading and writing activities. Read More Grades 3 - 12 | Student Interactive" [ref=e422] [cursor=pointer]:
+                      - /url: /classroom-resources/student-interactives/readwritethink-notetaker
+                      - generic [ref=e423]:
+                        - img "ReadWriteThink Notetaker" [ref=e426]
+                        - generic [ref=e427]:
+                          - heading "ReadWriteThink Notetaker" [level=3] [ref=e428]:
+                            - generic [ref=e429]: ReadWriteThink Notetaker
+                          - paragraph [ref=e431]: This hierarchical outlining tool allows students to organize up to five levels of information for reading and writing activities.
+                          - paragraph [ref=e432]: Read More
+                          - paragraph [ref=e434]: Grades 3 - 12 | Student Interactive
+                    - link "Trading Card Creator Trading Card Creator The Trading Card tool gives students an alternative way to demonstrate their literacy knowledge and skill when writing about popular culture texts Read More Grades 3 - 12 | Student Interactive" [ref=e437] [cursor=pointer]:
+                      - /url: /classroom-resources/student-interactives/trading-card-creator
+                      - generic [ref=e438]:
+                        - img "Trading Card Creator" [ref=e441]
+                        - generic [ref=e442]:
+                          - heading "Trading Card Creator" [level=3] [ref=e443]:
+                            - generic [ref=e444]: Trading Card Creator
+                          - paragraph [ref=e446]: The Trading Card tool gives students an alternative way to demonstrate their literacy knowledge and skill when writing about popular culture texts
+                          - paragraph [ref=e447]: Read More
+                          - paragraph [ref=e449]: Grades 3 - 12 | Student Interactive
+                    - link "Printing Press Printing Press The interactive Printing Press is designed to assist students in creating newspapers, brochures, and flyers. Read More Grades K - 12 | Student Interactive" [ref=e452] [cursor=pointer]:
+                      - /url: /classroom-resources/student-interactives/printing-press
+                      - generic [ref=e453]:
+                        - img "Printing Press" [ref=e456]
+                        - generic [ref=e457]:
+                          - heading "Printing Press" [level=3] [ref=e458]:
+                            - generic [ref=e459]: Printing Press
+                          - paragraph [ref=e461]: The interactive Printing Press is designed to assist students in creating newspapers, brochures, and flyers.
+                          - paragraph [ref=e462]: Read More
+                          - paragraph [ref=e464]: Grades K - 12 | Student Interactive
+                  - link "Explore More" [ref=e466] [cursor=pointer]:
+                    - /url: /classroom-resources/student-interactives
+                - generic [ref=e472]:
+                  - heading "Professional Development ................................................................................................................................................" [level=2] [ref=e473]:
+                    - generic [ref=e474]: Professional Development ................................................................................................................................................
+                  - generic [ref=e475]:
+                    - link "Socratic Seminars Socratic Seminars This strategy guide explains Socratic seminars and offers practical methods for applying the approach in your classroom to help s Read More" [ref=e478] [cursor=pointer]:
+                      - /url: /professional-development/strategy-guides/socratic-seminars
+                      - generic [ref=e479]:
+                        - img "Socratic Seminars" [ref=e482]
+                        - generic [ref=e483]:
+                          - heading "Socratic Seminars" [level=3] [ref=e484]:
+                            - generic [ref=e485]: Socratic Seminars
+                          - paragraph [ref=e487]: This strategy guide explains Socratic seminars and offers practical methods for applying the approach in your classroom to help s
+                          - paragraph [ref=e488]: Read More
+                    - 'link "Judith Ortiz Cofer in the Classroom: A Woman in Front of the Sun Judith Ortiz Cofer in the Classroom: A Woman in Front of the Sun In an era of increasing emphasis on standardized testing, it can be difficult to add the works of new authors to the high school English curriculum Read More" [ref=e492] [cursor=pointer]':
+                      - /url: /professional-development/professional-library/judith-ortiz-cofer-classroom
+                      - generic [ref=e493]:
+                        - 'img "Judith Ortiz Cofer in the Classroom: A Woman in Front of the Sun" [ref=e496]'
+                        - generic [ref=e497]:
+                          - 'heading "Judith Ortiz Cofer in the Classroom: A Woman in Front of the Sun" [level=3] [ref=e498]':
+                            - generic [ref=e499]: "Judith Ortiz Cofer in the Classroom: A Woman in Front of the Sun"
+                          - paragraph [ref=e501]: In an era of increasing emphasis on standardized testing, it can be difficult to add the works of new authors to the high school English curriculum
+                          - paragraph [ref=e502]: Read More
+                  - link "Explore More" [ref=e505] [cursor=pointer]:
+                    - /url: /professional-development
+    - generic [ref=e511]:
+      - heading "Explore Resources by Grade" [level=2] [ref=e512]
+      - list [ref=e513]:
+        - listitem [ref=e514]:
+          - link "K" [ref=e515] [cursor=pointer]:
+            - /url: /grades/k
+            - generic [ref=e516]: K
+        - listitem [ref=e517]:
+          - link "1-2" [ref=e518] [cursor=pointer]:
+            - /url: /grades/1-2
+        - listitem [ref=e519]:
+          - link "3-4" [ref=e520] [cursor=pointer]:
+            - /url: /grades/3-4
+        - listitem [ref=e521]:
+          - link "5-6" [ref=e522] [cursor=pointer]:
+            - /url: /grades/5-6
+        - listitem [ref=e523]:
+          - link "7-8" [ref=e524] [cursor=pointer]:
+            - /url: /grades/7-8
+        - listitem [ref=e525]:
+          - link "9-10" [ref=e526] [cursor=pointer]:
+            - /url: /grades/9-10
+        - listitem [ref=e527]:
+          - link "11-12" [ref=e528] [cursor=pointer]:
+            - /url: /grades/11-12
+    - contentinfo [ref=e529]:
+      - generic [ref=e530]:
+        - generic [ref=e532]:
+          - generic [ref=e534]:
+            - paragraph [ref=e535]:
+              - img "RWT-logo" [ref=e536]
+            - paragraph [ref=e537]:
+              - img "Powered By NCTE" [ref=e538]
+          - navigation "Footer 1 Menu" [ref=e539]:
+            - heading "Footer 1 Menu" [level=2] [ref=e540]
+            - list [ref=e541]:
+              - listitem [ref=e542]:
+                - link "About" [ref=e543] [cursor=pointer]:
+                  - /url: /about
+              - listitem [ref=e544]:
+                - link "Classroom Resources" [ref=e545] [cursor=pointer]:
+                  - /url: /classroom-resources
+              - listitem [ref=e546]:
+                - link "Professional Development" [ref=e547] [cursor=pointer]:
+                  - /url: /professional-development
+              - listitem [ref=e548]:
+                - link "Collections" [ref=e549] [cursor=pointer]:
+                  - /url: /collections
+              - listitem [ref=e550]:
+                - link "Contact Us" [ref=e551] [cursor=pointer]:
+                  - /url: /contact
+          - navigation "Footer 2 Menu" [ref=e552]:
+            - heading "Footer 2 Menu" [level=2] [ref=e553]
+            - list [ref=e554]:
+              - listitem [ref=e555]:
+                - link "National Council of Teachers of English(link is external)" [ref=e556] [cursor=pointer]:
+                  - /url: https://ncte.org
+                  - text: National Council of Teachers of
+                  - generic [ref=e557]:
+                    - text: English
+                    - img "(link is external)" [ref=e558]
+              - listitem [ref=e561]:
+                - link "Contribute to RWT" [ref=e562] [cursor=pointer]:
+                  - /url: /contribute-to-readwritethink
+              - listitem [ref=e563]:
+                - link "FAQs" [ref=e564] [cursor=pointer]:
+                  - /url: /faq
+              - listitem [ref=e565]:
+                - link "Join NCTE(link is external)" [ref=e566] [cursor=pointer]:
+                  - /url: https://checkout.ncte.org/join
+                  - text: Join
+                  - generic [ref=e567]:
+                    - text: NCTE
+                    - img "(link is external)" [ref=e568]
+          - navigation "Footer 3 Menu" [ref=e571]:
+            - heading "Footer 3 Menu" [level=2] [ref=e572]
+            - list [ref=e573]:
+              - listitem [ref=e574]:
+                - link "Legal Notices" [ref=e575] [cursor=pointer]:
+                  - /url: /legal-notices
+              - listitem [ref=e576]:
+                - link "Privacy Policy" [ref=e577] [cursor=pointer]:
+                  - /url: /legal-notices#privacy
+              - listitem [ref=e578]:
+                - link "Promotional Materials" [ref=e579] [cursor=pointer]:
+                  - /url: /promotional-materials
+              - listitem [ref=e580]:
+                - link "Site Demonstrations" [ref=e581] [cursor=pointer]:
+                  - /url: /site-demonstrations
+        - generic [ref=e582]:
+          - list [ref=e584]:
+            - listitem [ref=e585]:
+              - link " Facebook(link is external)" [ref=e586] [cursor=pointer]:
+                - /url: http://www.facebook.com/ReadWriteThink.org
+                - text: 
+                - generic [ref=e588]:
+                  - text: Facebook
+                  - img "(link is external)" [ref=e589]
+            - listitem [ref=e592]:
+              - link " Twitter(link is external)" [ref=e593] [cursor=pointer]:
+                - /url: https://twitter.com/RWTnow
+                - text: 
+                - generic [ref=e595]:
+                  - text: Twitter
+                  - img "(link is external)" [ref=e596]
+            - listitem [ref=e599]:
+              - link " Instagram(link is external)" [ref=e600] [cursor=pointer]:
+                - /url: https://www.instagram.com/rwt_ncte/
+                - text: 
+                - generic [ref=e602]:
+                  - text: Instagram
+                  - img "(link is external)" [ref=e603]
+            - listitem [ref=e606]:
+              - link " Pinterest(link is external)" [ref=e607] [cursor=pointer]:
+                - /url: https://www.pinterest.com/rwtnow/
+                - text: 
+                - generic [ref=e609]:
+                  - text: Pinterest
+                  - img "(link is external)" [ref=e610]
+            - listitem [ref=e613]:
+              - link " YouTube(link is external)" [ref=e614] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UCGn872Q9PiqLAAYpEdG7xHw
+                - text: 
+                - generic [ref=e616]:
+                  - text: YouTube
+                  - img "(link is external)" [ref=e617]
+          - paragraph [ref=e620]: © NCTE 2026. All rights reserved

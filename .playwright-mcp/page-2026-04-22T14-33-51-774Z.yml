@@ -1,0 +1,94 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=e4]:
+    - banner [ref=e5]:
+      - generic [ref=e7]:
+        - link "Yale University" [ref=e10] [cursor=pointer]:
+          - /url: http://www.yale.edu
+        - generic [ref=e12]:
+          - navigation "Secondary navigation" [ref=e13]:
+            - heading "Secondary navigation" [level=2] [ref=e14]
+            - list [ref=e15]:
+              - listitem [ref=e16]:
+                - link "Help" [ref=e17] [cursor=pointer]:
+                  - /url: /help
+          - search [ref=e18] [cursor=pointer]:
+            - generic [ref=e20]:
+              - generic [ref=e21]: "Search:"
+              - searchbox "Search:" [ref=e22]
+      - generic [ref=e23]:
+        - link "Open Yale Courses" [ref=e28] [cursor=pointer]:
+          - /url: /
+        - navigation "Main navigation" [ref=e30]:
+          - heading "Main navigation" [level=2] [ref=e31]
+          - list [ref=e32]:
+            - listitem [ref=e33]:
+              - link "Courses" [ref=e34] [cursor=pointer]:
+                - /url: /courses
+            - listitem [ref=e35]:
+              - link "About" [ref=e36] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e37]:
+              - link "Terms of Use" [ref=e38] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=e39]:
+              - link "Support OYC" [ref=e40] [cursor=pointer]:
+                - /url: /support-oyc
+    - main [ref=e41]:
+      - navigation "Breadcrumb" [ref=e45]:
+        - heading "Breadcrumb" [level=2] [ref=e46]
+        - list [ref=e47]:
+          - listitem [ref=e48]:
+            - link "Home" [ref=e49] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e50]:
+            - text: »
+            - link "History" [ref=e51] [cursor=pointer]:
+              - /url: /history
+          - listitem [ref=e52]:
+            - text: »
+            - link "The American Revolution" [ref=e53] [cursor=pointer]:
+              - /url: /history/hist-116
+      - generic [ref=e58]: The requested page could not be found.
+    - contentinfo [ref=e59]:
+      - generic [ref=e60]:
+        - link "Yale" [ref=e63] [cursor=pointer]:
+          - /url: http://www.yale.edu
+        - generic [ref=e64]:
+          - navigation "Footer" [ref=e66]:
+            - heading "Footer" [level=2] [ref=e67]
+            - list [ref=e68]:
+              - listitem [ref=e69]:
+                - link "Accessibility at Yale" [ref=e70] [cursor=pointer]:
+                  - /url: https://usability.yale.edu/web-accessibility/accessibility-yale
+              - listitem [ref=e71]:
+                - link "Privacy policy" [ref=e72] [cursor=pointer]:
+                  - /url: https://privacy.yale.edu/resources/privacy-statement
+          - generic [ref=e73]: Copyright © 2026 Yale University · All rights reserved
+          - paragraph [ref=e75]: Most of the lectures and course material within Open Yale Courses are licensed under a Creative Commons Attribution-Noncommercial-Share Alike 3.0 license. Unless explicitly set forth in the applicable Credits section of a lecture, third-party content is not covered under the Creative Commons license. Please consult the Open Yale Courses Terms of Use for limitations and further explanations on the application of the Creative Commons license.
+        - list [ref=e77]:
+          - listitem [ref=e78]:
+            - link "facebook" [ref=e79] [cursor=pointer]:
+              - /url: https://www.facebook.com/YaleUniversity
+              - generic [ref=e80]: facebook
+          - listitem [ref=e81]:
+            - link "twitter" [ref=e82] [cursor=pointer]:
+              - /url: http://www.twitter.com/yale
+              - generic [ref=e83]: twitter
+          - listitem [ref=e84]:
+            - link "itunes" [ref=e85] [cursor=pointer]:
+              - /url: http://itunes.yale.edu/
+              - generic [ref=e86]: itunes
+          - listitem [ref=e87]:
+            - link "youtube" [ref=e88] [cursor=pointer]:
+              - /url: http://www.youtube.com/yale
+              - generic [ref=e89]: youtube
+          - listitem [ref=e90]:
+            - link "weibo" [ref=e91] [cursor=pointer]:
+              - /url: http://weibo.com/yaleuniversity
+              - generic [ref=e92]: weibo
+          - listitem [ref=e93]:
+            - link "tumblr" [ref=e94] [cursor=pointer]:
+              - /url: http://yaleuniversity.tumblr.com/
+              - generic [ref=e95]: tumblr

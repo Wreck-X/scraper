@@ -1,0 +1,313 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: keyboard_arrow_up keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down keyboard_arrow_down expand_more expand_more
+    - generic [ref=e5]:
+      - link "MIT OpenCourseWare" [ref=e8] [cursor=pointer]:
+        - /url: /
+        - img "MIT OpenCourseWare" [ref=e9]
+      - generic [ref=e10]:
+        - link "search" [ref=e11] [cursor=pointer]:
+          - /url: /search/
+          - generic [ref=e12]: search
+        - link "Give Now - Donate to MIT OpenCourseWare" [ref=e13] [cursor=pointer]:
+          - /url: https://giving.mit.edu/give/to/ocw/?utm_source=ocw&utm_medium=homepage_banner&utm_campaign=nextgen_home
+          - generic [ref=e14]: GIVE NOW
+        - link "about ocw" [ref=e15] [cursor=pointer]:
+          - /url: /about
+        - link "help & faqs" [ref=e16] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us
+        - link "contact us" [ref=e17] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us/requests/new
+  - generic [ref=e21]:
+    - text: 7.01SC | Fall 2011 | Undergraduate
+    - heading "Fundamentals of Biology" [level=1] [ref=e22]:
+      - link "Fundamentals of Biology" [ref=e23] [cursor=pointer]:
+        - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/
+  - generic [ref=e25]:
+    - navigation "Course materials" [ref=e29]:
+      - list [ref=e30]:
+        - listitem [ref=e31]:
+          - generic [ref=e32]:
+            - link "Syllabus" [ref=e34] [cursor=pointer]:
+              - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/syllabus/
+            - button "Subsections for Syllabus" [expanded] [ref=e35] [cursor=pointer]:
+              - generic [ref=e36]: keyboard_arrow_up
+          - list "Subsections for Syllabus" [ref=e37]:
+            - listitem [ref=e38]:
+              - link "Meet the Instructors" [ref=e41] [cursor=pointer]:
+                - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/syllabus/meet-the-instructors/
+            - listitem [ref=e42]:
+              - link "Meet the TAs" [ref=e45] [cursor=pointer]:
+                - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/syllabus/meet-the-tas/
+        - listitem [ref=e46]:
+          - generic [ref=e47]:
+            - link "Biochemistry" [ref=e49] [cursor=pointer]:
+              - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/biochemistry/
+            - button "Subsections for Biochemistry" [ref=e50] [cursor=pointer]:
+              - generic [ref=e51]: keyboard_arrow_down
+        - listitem [ref=e52]:
+          - generic [ref=e53]:
+            - link "Molecular Biology" [ref=e55] [cursor=pointer]:
+              - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/molecular-biology/
+            - button "Subsections for Molecular Biology" [ref=e56] [cursor=pointer]:
+              - generic [ref=e57]: keyboard_arrow_down
+        - listitem [ref=e58]:
+          - generic [ref=e59]:
+            - link "Genetics" [ref=e61] [cursor=pointer]:
+              - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/genetics/
+            - button "Subsections for Genetics" [ref=e62] [cursor=pointer]:
+              - generic [ref=e63]: keyboard_arrow_down
+        - listitem [ref=e64]:
+          - generic [ref=e65]:
+            - link "Recombinant DNA" [ref=e67] [cursor=pointer]:
+              - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/recombinant-dna/
+            - button "Subsections for Recombinant DNA" [ref=e68] [cursor=pointer]:
+              - generic [ref=e69]: keyboard_arrow_down
+        - listitem [ref=e70]:
+          - link "Resource Index" [ref=e73] [cursor=pointer]:
+            - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/resource-index/
+    - generic [ref=e77]:
+      - generic [ref=e80]:
+        - banner [ref=e81]:
+          - heading "Syllabus" [level=2] [ref=e84]
+        - article [ref=e85]:
+          - main [ref=e86]:
+            - paragraph [ref=e87]:
+              - text: «
+              - link "Previous" [ref=e88] [cursor=pointer]:
+                - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/
+              - text: "|"
+              - link "Next" [ref=e89] [cursor=pointer]:
+                - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/syllabus/meet-the-instructors/
+              - text: »
+            - heading "Course Overview" [level=3] [ref=e90]
+            - paragraph [ref=e91]: "This course focuses on the basic principles of biochemistry, genetics, molecular biology, and recombinant DNA technologies. The material presented introduces modern biology at the molecular level: the structure and function of biological macromolecules, the basics of cellular metabolism, meiosis and inheritance, DNA replication, the basics of gene expression, and general recombinant DNA techniques."
+            - heading "Prerequisites" [level=3] [ref=e92]
+            - paragraph [ref=e93]: There are no formal prerequisites for this course. At MIT, it is usually taken during the freshman (first) year.
+            - paragraph [ref=e94]:
+              - text: Prior to taking this course, you may want to review
+              - link "Pre-7.01 Getting up to Speed in Biology" [ref=e95] [cursor=pointer]:
+                - /url: /courses/res-7-001-pre-7-01-getting-up-to-speed-in-biology-summer-2019
+                - emphasis [ref=e96]: Pre-7.01 Getting up to Speed in Biology
+              - text: ", a self-paced course designed to help prepare students for their first college-level biology class."
+            - heading "Course Goals" [level=3] [ref=e97]
+            - paragraph [ref=e98]: "After completing the four units of this course, you should be able to:"
+            - list [ref=e99]:
+              - listitem [ref=e100]: Identify the general structure and function of carbohydrates, phospholipds, proteins, enzymes and nucleic acids.
+              - listitem [ref=e101]: Outline the general processes used by the cell to generate cellular energy from sugar and to generate the energy and reducing agent needed for the Calvin cycle.
+              - listitem [ref=e102]: Describe how DNA was shown to be the genetic material and how DNA is copied.
+              - listitem [ref=e103]: Describe the structure and regulation of genes, and the structure and synthesis of proteins.
+              - listitem [ref=e104]: Understand the inheritance of two or more traits based upon Mendelian genetics. Apply this knowledge to drawing and decoding human pedigrees.
+              - listitem [ref=e105]: Understand the inheritance of traits when the genes involved are linked.
+              - listitem [ref=e106]: Predict the results of genetic crosses involving two or more traits when the genes involved are linked or unlinked.
+              - listitem [ref=e107]: Understand the general tools and reagents used in recombinant DNA technologies.
+              - listitem [ref=e108]: Outline a general strategy for making a recombinant DNA library, screening a recombinant DNA library, and analyzing the DNA fragment identified.
+              - listitem [ref=e109]: Design a general strategy for identifying a gene of interest using recombinant DNA techniques.
+            - heading "Format" [level=3] [ref=e110]
+            - paragraph [ref=e111]:
+              - emphasis [ref=e112]: Fundamentals of Biology
+              - text: was designed specifically for independent study. It draws upon material developed for the three versions of MIT’s Introductory Biology classes known as
+              - emphasis [ref=e113]: "7.012"
+              - text: ","
+              - emphasis [ref=e114]: "7.013"
+              - text: ", and"
+              - emphasis [ref=e115]: "7.014"
+              - text: . All three classes cover the same core material, which includes the fundamental principles of biochemistry, genetics, molecular biology, and cell biology. In addition, each version of the subject has its own distinctive material.
+            - list [ref=e116]:
+              - listitem [ref=e117]: 7.012, with Professors Eric Lander and Robert Weinberg, focuses on genomics, neurobiology, and cancer cell biology.
+              - listitem [ref=e118]: 7.013, with Professors Hazel Sive and Tyler Jacks, focuses on development and cancer cell biology.
+              - listitem [ref=e119]: 7.014, with Professors Graham Walker and Penny Chisholm, focuses on ecology and environment.
+            - paragraph [ref=e120]: "The content of this Fundamentals of Biology OCW Scholar course is organized into four major units:"
+            - list [ref=e121]:
+              - listitem [ref=e122]: Biochemistry
+              - listitem [ref=e123]: Molecular Biology
+              - listitem [ref=e124]: Genetics
+              - listitem [ref=e125]: Recombinant DNA
+            - paragraph [ref=e126]: "Each unit has been further divided into a sequence of sessions that cover an amount you might expect to complete in one sitting. Most sessions include:"
+            - list [ref=e127]:
+              - listitem [ref=e128]: One or more lecture video excerpts by MIT faculty explaining a key concept in biology.
+              - listitem [ref=e129]: Problems (with solutions) and interactive concept quizzes.
+              - listitem [ref=e130]: Brief help session videos by experienced MIT Teaching Assistants.
+              - listitem [ref=e131]: Lists of important terms and definitions.
+              - listitem [ref=e132]: Suggested topics and links for further study.
+            - paragraph [ref=e133]: "The following textbook was used when this course was taught on the MIT campus:"
+            - paragraph [ref=e134]:
+              - text: Campbell, N. A., J.B. Reece, et al.
+              - emphasis [ref=e135]: Biology
+              - text: ". 8th ed. Pearson Benjamin Cummings, 2008. ISBN: 9780805368444."
+            - paragraph [ref=e136]: OCW users will find equal value in most standard introductory biology textbooks. Throughout the course, we suggest topics of study that can be found in any standard textbook.
+            - paragraph [ref=e137]: MIT expects its students to spend about 150 hours on this course. More than half of that time is spent preparing for class and doing assignments. It’s difficult to estimate how long it will take you to complete the course, but you can probably expect to spend an hour or more working through each individual session.
+            - heading "Meet the Team" [level=3] [ref=e138]
+            - paragraph [ref=e139]: "This OCW Scholar course was developed by the following MIT Faculty and Teaching Staff:"
+            - list [ref=e140]:
+              - listitem [ref=e141]: Prof. Eric Lander
+              - listitem [ref=e142]: Prof. Robert Weinberg
+              - listitem [ref=e143]: Prof. Tyler Jacks
+              - listitem [ref=e144]: Prof. Hazel Sive
+              - listitem [ref=e145]: Prof. Graham Walker
+              - listitem [ref=e146]: Prof. Penny Chisholm
+              - listitem [ref=e147]: Dr. Michelle Mischke
+            - paragraph [ref=e148]:
+              - emphasis [ref=e149]: To learn more about the Faculty and Teaching Staff, visit the
+              - link "Meet the Instructors" [ref=e150] [cursor=pointer]:
+                - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/syllabus/meet-the-instructors/
+                - emphasis [ref=e151]: Meet the Instructors
+              - emphasis [ref=e152]: page.
+            - paragraph [ref=e153]: "The Help Session Videos were developed by the following MIT Teaching Assistants:"
+            - list [ref=e154]:
+              - listitem [ref=e155]: Joseph Robert Dorkin
+              - listitem [ref=e156]: Sera Thornton
+              - listitem [ref=e157]: Genevieve Michelle Gould
+              - listitem [ref=e158]: Nicole De Nisco
+            - paragraph [ref=e159]:
+              - emphasis [ref=e160]: To learn more about the
+              - emphasis [ref=e161]: Teaching Assistants
+              - text: ", visit the"
+              - link "Meet the TAs" [ref=e162] [cursor=pointer]:
+                - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/syllabus/meet-the-tas/
+                - emphasis [ref=e163]: Meet the TAs
+              - text: page.
+            - paragraph [ref=e164]:
+              - text: «
+              - link "Previous" [ref=e165] [cursor=pointer]:
+                - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/
+              - text: "|"
+              - link "Next" [ref=e166] [cursor=pointer]:
+                - /url: /courses/7-01sc-fundamentals-of-biology-fall-2011/pages/syllabus/meet-the-instructors/
+              - text: »
+      - button "Course Info" [expanded] [ref=e167] [cursor=pointer]
+      - generic [ref=e168]:
+        - generic [ref=e169]:
+          - heading "Course Info" [level=2] [ref=e171]
+          - generic [ref=e174]:
+            - generic [ref=e175]:
+              - heading "Instructors" [level=5] [ref=e176]
+              - generic [ref=e178]:
+                - link "expand_more" [ref=e179] [cursor=pointer]:
+                  - /url: "#partial-collapse-container_instructors"
+                  - generic [ref=e181]: expand_more
+                - list [ref=e183]:
+                  - listitem [ref=e184]:
+                    - link "Prof. Eric Lander" [ref=e185] [cursor=pointer]:
+                      - /url: /search/?q=Prof.+Eric+Lander
+                  - listitem [ref=e186]:
+                    - link "Prof. Robert Weinberg" [ref=e187] [cursor=pointer]:
+                      - /url: /search/?q=Prof.+Robert+Weinberg
+                  - listitem [ref=e188]:
+                    - link "Prof. Tyler Jacks" [ref=e189] [cursor=pointer]:
+                      - /url: /search/?q=Prof.+Tyler+Jacks
+                  - listitem [ref=e190]:
+                    - link "Prof. Hazel Sive" [ref=e191] [cursor=pointer]:
+                      - /url: /search/?q=Prof.+Hazel+Sive
+                  - listitem [ref=e192]:
+                    - link "Prof. Graham Walker" [ref=e193] [cursor=pointer]:
+                      - /url: /search/?q=Prof.+Graham+Walker
+                  - listitem [ref=e194]:
+                    - link "Prof. Sallie Chisholm" [ref=e195] [cursor=pointer]:
+                      - /url: /search/?q=Prof.+Sallie+Chisholm
+                  - listitem [ref=e196]:
+                    - link "Dr. Michelle Mischke" [ref=e197] [cursor=pointer]:
+                      - /url: /search/?q=Dr.+Michelle+Mischke
+            - generic [ref=e199]:
+              - heading "Departments" [level=5] [ref=e200]
+              - list [ref=e202]:
+                - listitem [ref=e203]:
+                  - link "Biology" [ref=e204] [cursor=pointer]:
+                    - /url: /search/?d=Biology
+            - generic [ref=e205]:
+              - heading "As Taught In" [level=5] [ref=e206]
+              - generic [ref=e207]: Fall 2011
+            - generic [ref=e208]:
+              - heading "Level" [level=5] [ref=e209]
+              - link "Undergraduate" [ref=e211] [cursor=pointer]:
+                - /url: /search/?l=Undergraduate
+        - generic [ref=e212]:
+          - generic [ref=e213]:
+            - heading "Topics" [level=5] [ref=e214]
+            - list [ref=e215]:
+              - listitem [ref=e216]:
+                - generic [ref=e217]:
+                  - button "Science subtopics" [expanded] [ref=e218] [cursor=pointer]:
+                    - generic [ref=e219]: expand_more
+                  - link "Science" [ref=e221] [cursor=pointer]:
+                    - /url: /search/?t=Science
+                - list "Subtopics" [ref=e222]:
+                  - listitem [ref=e223]:
+                    - link "Biology" [ref=e226] [cursor=pointer]:
+                      - /url: /search/?t=Biology
+                    - list "Specialties"
+          - generic [ref=e227]:
+            - heading "Learning Resource Types" [level=5] [ref=e228]
+            - generic [ref=e230]:
+              - generic [ref=e233]:
+                - generic [ref=e234]: grading
+                - generic [ref=e235]: Exam Solutions
+              - generic [ref=e238]:
+                - generic [ref=e239]: grading
+                - generic [ref=e240]: Exams
+              - generic [ref=e243]:
+                - generic [ref=e244]: notes
+                - generic [ref=e245]: Lecture Notes
+              - generic [ref=e248]:
+                - generic [ref=e249]: theaters
+                - generic [ref=e250]: Lecture Videos
+              - generic [ref=e253]:
+                - generic [ref=e254]: assignment_turned_in
+                - generic [ref=e255]: Problem Set Solutions
+              - generic [ref=e258]:
+                - generic [ref=e259]: assignment
+                - generic [ref=e260]: Problem Sets
+              - generic [ref=e263]:
+                - generic [ref=e264]: theaters
+                - generic [ref=e265]: Tutorial Videos
+          - separator [ref=e266]
+          - button "Download Course" [ref=e268] [cursor=pointer]:
+            - generic [ref=e269]: Download Course
+  - generic [ref=e271]:
+    - generic [ref=e273]:
+      - generic [ref=e275]:
+        - link "MIT Open Learning" [ref=e276] [cursor=pointer]:
+          - /url: https://openlearning.mit.edu/
+          - img "MIT Open Learning" [ref=e277]
+        - generic [ref=e278]:
+          - generic [ref=e279]: Over 2,500 courses & materials
+          - generic [ref=e280]:
+            - text: Freely sharing knowledge with learners and educators around the world.
+            - link "Learn more" [ref=e281] [cursor=pointer]:
+              - /url: /about
+      - generic [ref=e283]:
+        - link "facebook" [ref=e285] [cursor=pointer]:
+          - /url: https://www.facebook.com/MITOCW
+          - img "facebook" [ref=e286]
+        - link "instagram" [ref=e288] [cursor=pointer]:
+          - /url: https://www.instagram.com/mitocw
+          - img "instagram" [ref=e289]
+        - link "x (formerly twitter)" [ref=e291] [cursor=pointer]:
+          - /url: https://twitter.com/MITOCW
+          - img "x (formerly twitter)" [ref=e292]
+        - link "youtube" [ref=e294] [cursor=pointer]:
+          - /url: https://www.youtube.com/mitocw
+          - img "youtube" [ref=e295]
+        - link "linkedin" [ref=e297] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/mit-opencourseware/
+          - img "linkedin" [ref=e298]
+        - link "bluesky" [ref=e300] [cursor=pointer]:
+          - /url: https://bsky.app/profile/mitocw.bsky.social
+          - img "bluesky" [ref=e301]
+        - link "mastodon" [ref=e303] [cursor=pointer]:
+          - /url: https://mastodon.social/@mitocw
+          - img "mastodon" [ref=e304]
+    - generic [ref=e306]:
+      - generic [ref=e308]:
+        - generic [ref=e309]: © 2001–2026 Massachusetts Institute of Technology
+        - link "Accessibility" [ref=e311] [cursor=pointer]:
+          - /url: https://accessibility.mit.edu
+        - link "Creative Commons License" [ref=e313] [cursor=pointer]:
+          - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+        - link "Terms and Conditions" [ref=e315] [cursor=pointer]:
+          - /url: /pages/privacy-and-terms-of-use/
+      - generic [ref=e318]:
+        - text: "Proud member of:"
+        - link "Open Education Global" [ref=e319] [cursor=pointer]:
+          - /url: https://www.oeglobal.org/
+          - img "Open Education Global" [ref=e320]

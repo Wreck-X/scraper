@@ -1,0 +1,384 @@
+- generic [active] [ref=e1]:
+  - alertdialog "Cookie Consent Prompt" [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - text: We use essential cookies to make our site work. With your consent, we may also use non-essential cookies to improve user experience and analyze website traffic. By clicking “Accept,” you agree to our website's cookie use as described in our
+        - button "Cookie Policy" [ref=e6] [cursor=pointer]
+        - text: . You can change your cookie settings at any time by clicking “
+        - button "Preferences" [ref=e7] [cursor=pointer]
+        - text: .”
+      - generic [ref=e8]:
+        - button "Preferences" [ref=e9] [cursor=pointer]
+        - button "Decline" [ref=e10] [cursor=pointer]
+        - button "Accept" [ref=e11] [cursor=pointer]
+  - generic [ref=e13]:
+    - banner [ref=e14]:
+      - generic [ref=e15]:
+        - link "Illustrative Mathematics K–12 Math" [ref=e17] [cursor=pointer]:
+          - /url: https://illustrativemathematics.org/
+          - img "Illustrative Mathematics K–12 Math" [ref=e18]
+        - generic [ref=e19]:
+          - navigation [ref=e20]:
+            - list [ref=e21]:
+              - listitem [ref=e22]:
+                - link "Curriculum 3" [ref=e23] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/math-curriculum/
+              - listitem [ref=e24]:
+                - link "Professional Learning 3" [ref=e25] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/professional-learning/
+              - listitem [ref=e26]:
+                - link "IM Experience 3" [ref=e27] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/im-experience/
+              - listitem [ref=e28]:
+                - link "Resources" [ref=e29] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/resource-hub/
+              - listitem [ref=e30]:
+                - link "Blog 3" [ref=e31] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.blog/
+              - listitem [ref=e32]:
+                - link "Schedule a Call" [ref=e33] [cursor=pointer]:
+                  - /url: https://calendly.com/product-support-2/schedule-a-call-with-illustrative-mathematics-team
+          - text: a
+    - generic [ref=e34]:
+      - article [ref=e36]:
+        - generic [ref=e39]:
+          - generic [ref=e43]:
+            - heading "Every Grade. Every Gateway. All-Green. IM® Math v.360 earns top EdReports scores for K–12!" [level=2] [ref=e46]:
+              - text: Every Grade. Every Gateway.
+              - text: All-Green.
+              - text: IM® Math v.360 earns top EdReports scores for K–12!
+            - link "ACCESS FREE VERSION OF IM v.360" [ref=e48] [cursor=pointer]:
+              - /url: https://accessim.org/
+            - link "LEARN MORE ABOUT IM v.360" [ref=e50] [cursor=pointer]:
+              - /url: https://illustrativemathematics.org/math-curriculum/
+            - paragraph [ref=e53] [cursor=pointer]:
+              - link "Explore EdReports Reviews" [ref=e54]:
+                - /url: https://knowim.org/edreportsIM
+          - generic [ref=e57]:
+            - heading "The IM Certified® Experience" [level=1] [ref=e60]
+            - generic [ref=e62]:
+              - paragraph [ref=e63]: Integrating curriculum, professional learning, and community
+              - heading [level=5] [ref=e64]
+            - generic [ref=e66]:
+              - paragraph [ref=e67]:
+                - text: Illustrative Mathematics is a nonprofit organization founded on the belief that all students are capable of learning grade-level mathematics. Our innovative problem-based K–12 curriculum is designed to energize math classrooms and equip students with critical skills, understandings, and practices that can benefit them for a lifetime. The IM Certified
+                - superscript [ref=e68]: ®
+                - text: Experience leads students to this enduring math proficiency by giving educators exclusive access to engaging content, comprehensive professional learning, and an inclusive community of scholars working together to build a world where all learners know, use, and enjoy mathematics.
+              - paragraph [ref=e69]:
+                - text: Help students become lifelong math learners.
+                - link "Preview IM K–12 Math" [ref=e70] [cursor=pointer]:
+                  - /url: /math-curriculum/
+                - text: .
+          - generic [ref=e72]:
+            - generic [ref=e73]:
+              - paragraph [ref=e76]: ~89,000
+              - paragraph [ref=e79]: teachers with access to IM Certified® curricula
+            - generic [ref=e80]:
+              - paragraph [ref=e83]: 2,313
+              - paragraph [ref=e86]: districts with access to curricula from an IM Certified® partner
+            - generic [ref=e87]:
+              - paragraph [ref=e90]: ~3.6 million
+              - paragraph [ref=e93]: students with access to IM Certified® curricula
+            - generic [ref=e94]:
+              - paragraph [ref=e97]: 44,700
+              - paragraph [ref=e100]: IM Certified® Professional Learning attendees
+          - generic [ref=e101]:
+            - generic [ref=e103]:
+              - img "Illustrative Mathematics Certified" [ref=e106]
+              - heading "Ready to Get Started with the IM Certified Experience?" [level=2] [ref=e109]
+            - generic [ref=e110]:
+              - generic [ref=e111]:
+                - heading "Explore IM’s K–12 Math Curriculum" [level=3] [ref=e116]
+                - paragraph [ref=e119]:
+                  - strong [ref=e120]: IM® K–12 Math is a free, open educational resource (OER)
+                  - text: built to help students learn math by doing math. Access complete lessons online and download printable PDFs at no cost through
+                  - link "AccessIM.org" [ref=e121] [cursor=pointer]:
+                    - /url: https://accessim.org/
+                  - text: .
+              - generic [ref=e122]:
+                - heading "Connect with an IM Certified® Partner" [level=3] [ref=e127]
+                - paragraph [ref=e130]:
+                  - text: Looking for printed materials or enhanced digital platform access? Explore options through our
+                  - link "IM Certified® Curriculum Distribution Partners" [ref=e131] [cursor=pointer]:
+                    - /url: https://illustrativemathematics.org/partners/
+                  - text: to request samples or purchase materials tailored to your school or district’s needs.
+              - generic [ref=e132]:
+                - heading "Engage in Professional Learning" [level=3] [ref=e137]
+                - paragraph [ref=e140]:
+                  - text: Strong implementation starts with strong support. Educators and schools can schedule
+                  - link "IM Certified® Professional Learning" [ref=e141] [cursor=pointer]:
+                    - /url: https://illustrativemathematics.org/professional-learning/
+                  - text: through an IM Certified partner or
+                  - link "request professional learning directly from IM" [ref=e142] [cursor=pointer]:
+                    - /url: https://form.asana.com/?k=Dan95rlSOO1fT_VWYvLYVg&d=487047266968336
+                  - text: .
+              - generic [ref=e143]:
+                - heading "Implement with Confidence" [level=3] [ref=e148]
+                - paragraph [ref=e151]:
+                  - text: Bring IM’s research-backed, standards-aligned curriculum to life in your classrooms. Whether you dive in on your own or with support, our
+                  - link "Quick Start Guide" [ref=e152] [cursor=pointer]:
+                    - /url: https://accessim.org/implementation/quick-start-guide
+                  - text: gives you clear steps, tips, and resources to get up and running.
+            - generic [ref=e153]:
+              - generic [ref=e154]:
+                - heading "Have clarifying questions?" [level=3] [ref=e159]
+                - link "Contact Us" [ref=e161] [cursor=pointer]:
+                  - /url: https://illustrativemathematics.org/contact-us/
+              - paragraph [ref=e165]:
+                - text: Want a more in-depth conversation about curriculum access, digital platforms, or professional learning options?
+                - link "Schedule a conversation" [ref=e166] [cursor=pointer]:
+                  - /url: https://calendly.com/product-support-2/schedule-a-call-with-illustrative-mathematics-team
+                - text: with our team.
+          - generic [ref=e168]:
+            - img "California IM v.360" [ref=e172]
+            - generic [ref=e173]:
+              - generic [ref=e175]:
+                - heading "Calling All California Educators" [level=3] [ref=e176]: Calling All California Educators
+                - paragraph [ref=e177]:
+                  - text: Discover the California edition of IM
+                  - superscript [ref=e178]: ®
+                  - text: Math v.360, fully aligned with the California Mathematics Framework and designed to support every learner.
+              - link "Explore California IM v.360" [ref=e180] [cursor=pointer]:
+                - /url: /ca-im-360/
+          - generic [ref=e181]:
+            - generic [ref=e182]:
+              - img "Steps-already" [ref=e186]
+              - heading "Already using IM Math, but want to learn more?" [level=2] [ref=e190]
+            - paragraph [ref=e195]:
+              - text: Explore IM’s
+              - link "professional learning" [ref=e197] [cursor=pointer]:
+                - /url: https://illustrativemathematics.org/professional-learning/
+              - text: opportunities, or connect with an
+              - link "IM Certified partner" [ref=e199] [cursor=pointer]:
+                - /url: https://illustrativemathematics.org/partners/
+              - text: to order print materials or purchase digital subscriptions.
+          - generic [ref=e200]:
+            - heading "The IM Certified Difference" [level=2] [ref=e205]
+            - generic [ref=e206]:
+              - list [ref=e210]:
+                - listitem [ref=e211]:
+                  - strong [ref=e212]: "Problem-based with real-world connections:"
+                  - text: Students discover, understand, and internalize key math concepts and apply their learning to various real-world problems and scenarios, simultaneously building procedural fluency and conceptual understanding.
+                - listitem [ref=e213]:
+                  - strong [ref=e214]: "Diverse representations: With images and scenarios that reflect a diverse society, students can see themselves and their experiences represented in the problems they’re solving, creating more meaningful connections with new concepts."
+                - listitem [ref=e215]:
+                  - strong [ref=e216]: Designed by experts
+                  - text: "and grounded in best practices for effective math instruction, IM’s K–12 math curricula are standards-aligned and have received the highest possible ratings from EdReports—meeting expectations across all three gateways: focus and coherence, rigor and mathematical practices, and teacher and student supports. Our latest release, IM Math v.360, has also earned all-green ratings—the top scores available from EdReports."
+                - listitem [ref=e217]:
+                  - strong [ref=e218]: "Full-service experience:"
+                  - text: Professional learning led by IM Certified® facilitators and an active online community give educators the support needed at every level to create effective classrooms and ensure all students are given equity and access to grade-level mathematics.
+              - generic [ref=e219]:
+                - link "Edreports Badge" [ref=e221] [cursor=pointer]:
+                  - /url: https://knowim.org/edreportsIM
+                  - img "Edreports Badge" [ref=e223]
+                - link "View EdReports" [ref=e225] [cursor=pointer]:
+                  - /url: https://knowim.org/edreportsIM
+          - generic [ref=e229]:
+            - generic [ref=e230]:
+              - generic [ref=e235]:
+                - blockquote [ref=e236]:
+                  - text: “
+                  - paragraph [ref=e237]: My students’ mathematical thinking blows my mind! Each and every student in my classroom can explain their answer. Their strategies look different because they all approach and solve problems in different ways, but they can use words, diagrams, and equations to explain their answer.
+                  - text: ”
+                - paragraph [ref=e238]:
+                  - emphasis [ref=e239]:
+                    - generic [ref=e240]: —Tabitha E. Grade 3 Teacher, MO
+              - text: “ ” — “ ” — “ ” —
+            - generic:
+              - link "4" [ref=e241] [cursor=pointer]:
+                - /url: "#"
+              - link "5" [ref=e242] [cursor=pointer]:
+                - /url: "#"
+            - generic [ref=e243]:
+              - link "1" [ref=e244] [cursor=pointer]:
+                - /url: "#"
+              - link "2" [ref=e245] [cursor=pointer]:
+                - /url: "#"
+              - link "3" [ref=e246] [cursor=pointer]:
+                - /url: "#"
+              - link "4" [ref=e247] [cursor=pointer]:
+                - /url: "#"
+          - generic [ref=e248]:
+            - heading "IM Certified Partners" [level=2] [ref=e253]
+            - generic [ref=e255]:
+              - link "imagine learning" [ref=e257] [cursor=pointer]:
+                - /url: https://www.imaginelearning.com/products/math/imagine-im/
+                - img "imagine learning" [ref=e259]
+              - link "KendallHunt" [ref=e261] [cursor=pointer]:
+                - /url: https://k12.kendallhunt.com/program/im-v360
+                - img "KendallHunt" [ref=e263]
+              - link "Kiddom" [ref=e265] [cursor=pointer]:
+                - /url: https://www.kiddom.co/digital-curriculum/kiddom-im/
+                - img "Kiddom" [ref=e267]
+              - link "Mathematics Institute of Wisconsin" [ref=e269] [cursor=pointer]:
+                - /url: https://mathinstitutewi.org/professional-learning/illustrative-mathematics/
+                - img "Mathematics Institute of Wisconsin" [ref=e271]
+              - link "MMSLN | Michigan Math and Science Leadership Network" [ref=e273] [cursor=pointer]:
+                - /url: https://mmsln.org/programs/illustrative-mathematics-pl/
+                - img "MMSLN | Michigan Math and Science Leadership Network" [ref=e275]
+              - link "New Visions for Public Schools" [ref=e277] [cursor=pointer]:
+                - /url: https://www.newvisions.org/program/illustrative-mathematics-landing-page
+                - img "New Visions for Public Schools" [ref=e279]
+              - link "BetterLesson" [ref=e281] [cursor=pointer]:
+                - /url: https://betterlesson.com/professional-development/curriculum-and-academic-content/im-math-curriculum
+                - img "BetterLesson" [ref=e283]
+              - link "Snorkl" [ref=e285] [cursor=pointer]:
+                - /url: https://snorkl.app/
+                - img "Snorkl" [ref=e287]
+              - link "Teaching Lab" [ref=e289] [cursor=pointer]:
+                - /url: https://teachinglab.org/
+                - img "Teaching Lab" [ref=e291]
+              - link "hand2mind" [ref=e293] [cursor=pointer]:
+                - /url: https://www.hand2mind.com/kits/publisher-aligned-kits/illustrative-math
+                - img "hand2mind" [ref=e295]
+              - link "The Young People's Project" [ref=e297] [cursor=pointer]:
+                - /url: https://www.typp.org/
+                - img "The Young People's Project" [ref=e299]
+              - link "Coteach AI" [ref=e301] [cursor=pointer]:
+                - /url: https://coteach.ai/
+                - img "Coteach AI" [ref=e303]
+              - link "TalkingPoints" [ref=e305] [cursor=pointer]:
+                - /url: https://talkingpts.org/academic-improvement/
+                - img "TalkingPoints" [ref=e307]
+              - link "MathTalk" [ref=e309] [cursor=pointer]:
+                - /url: https://math-talk.com
+                - img "MathTalk" [ref=e311]
+      - contentinfo [ref=e312]:
+        - generic [ref=e313]:
+          - generic [ref=e315]:
+            - generic [ref=e316]:
+              - img "Illustrative Mathematics" [ref=e319]
+              - list [ref=e320]:
+                - listitem [ref=e321]:
+                  - link "" [ref=e322] [cursor=pointer]:
+                    - /url: https://www.facebook.com/illustratemath
+                - listitem [ref=e323]:
+                  - link "" [ref=e324] [cursor=pointer]:
+                    - /url: https://twitter.com/IllustrateMath
+                - listitem [ref=e325]:
+                  - link "" [ref=e326] [cursor=pointer]:
+                    - /url: https://www.pinterest.com/illustrativemathematics/pins/
+                - listitem [ref=e327]:
+                  - link "" [ref=e328] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/illustrative-mathematics/
+                - listitem [ref=e329]:
+                  - link "" [ref=e330] [cursor=pointer]:
+                    - /url: https://www.instagram.com/illustrativemathematics/
+                - listitem [ref=e331]:
+                  - link "" [ref=e332] [cursor=pointer]:
+                    - /url: https://illustrativemathematics.blog/
+              - link "Subscribe" [ref=e334] [cursor=pointer]:
+                - /url: https://illustrativemathematics.org/subscribe/
+              - paragraph [ref=e337]:
+                - emphasis [ref=e338]: to the IM blog and newsletter
+            - generic [ref=e339]:
+              - heading "Contact Us" [level=3] [ref=e342]
+              - generic [ref=e344]:
+                - generic [ref=e347]: 
+                - generic [ref=e348]:
+                  - heading "Illustrative Mathematics" [level=4] [ref=e349]
+                  - paragraph [ref=e351]:
+                    - text: PO Box 69822
+                    - text: Oro Valley AZ 85737
+              - generic [ref=e353]:
+                - generic [ref=e356]: 
+                - heading "855.741.6284" [level=4] [ref=e358]
+              - generic [ref=e360]:
+                - link "" [ref=e362] [cursor=pointer]:
+                  - /url: mailto:email@illustrativemathematics.org
+                  - generic [ref=e364]: 
+                - heading "Email Us" [level=4] [ref=e366]:
+                  - link "Email Us" [ref=e367] [cursor=pointer]:
+                    - /url: mailto:email@illustrativemathematics.org
+              - generic [ref=e369]:
+                - link "h" [ref=e371] [cursor=pointer]:
+                  - /url: /contact-us
+                  - generic [ref=e373]: h
+                - heading "Contact Us" [level=4] [ref=e375]:
+                  - link "Contact Us" [ref=e376] [cursor=pointer]:
+                    - /url: /contact-us
+            - generic [ref=e377]:
+              - heading "IM TK-12 Math" [level=3] [ref=e380]
+              - list [ref=e384]:
+                - listitem [ref=e385]:
+                  - link "TK Math" [ref=e386] [cursor=pointer]:
+                    - /url: /math-curriculum/tk-math/
+                - listitem [ref=e387]:
+                  - link "K–5 Math" [ref=e388] [cursor=pointer]:
+                    - /url: /math-curriculum/k-5-math/
+                - listitem [ref=e389]:
+                  - link "6–8 Math" [ref=e390] [cursor=pointer]:
+                    - /url: /math-curriculum/6-8-math/
+                - listitem [ref=e391]:
+                  - link "9–12 Math" [ref=e392] [cursor=pointer]:
+                    - /url: /math-curriculum/9-12-math/
+                - listitem [ref=e393]:
+                  - link "Professional Learning" [ref=e394] [cursor=pointer]:
+                    - /url: /professional-learning/
+                - listitem [ref=e395]:
+                  - link "Resources" [ref=e396] [cursor=pointer]:
+                    - /url: https://illustrativemathematics.org/resource-hub/
+            - generic [ref=e397]:
+              - heading "Illustration of Standards" [level=3] [ref=e400]
+              - list [ref=e404]:
+                - listitem [ref=e405]:
+                  - link "Practice Standards" [ref=e406] [cursor=pointer]:
+                    - /url: https://tasks.illustrativemathematics.org/practice-standards/
+                - listitem [ref=e407]:
+                  - link "Content Standards/Tasks" [ref=e408] [cursor=pointer]:
+                    - /url: https://tasks.illustrativemathematics.org/content-standards
+            - generic [ref=e409]:
+              - heading "The IM Story" [level=3] [ref=e412]
+              - list [ref=e416]:
+                - listitem [ref=e417]:
+                  - link "Our Purpose" [ref=e418] [cursor=pointer]:
+                    - /url: /about/
+                - listitem [ref=e419]:
+                  - link "IM Certified Facilitators" [ref=e420] [cursor=pointer]:
+                    - /url: /facilitators/
+                - listitem [ref=e421]:
+                  - link "IM Certified Partners" [ref=e422] [cursor=pointer]:
+                    - /url: /partners/
+            - generic [ref=e423]:
+              - heading "Quick Links" [level=3] [ref=e426]
+              - list [ref=e430]:
+                - listitem [ref=e431]:
+                  - link "IMpact" [ref=e432] [cursor=pointer]:
+                    - /url: /impact/
+                - listitem [ref=e433]:
+                  - link "News" [ref=e434] [cursor=pointer]:
+                    - /url: /mathematic-news/
+                - listitem [ref=e435]:
+                  - link "FAQ" [ref=e436] [cursor=pointer]:
+                    - /url: /frequently-asked-questions/
+                - listitem [ref=e437]:
+                  - link "Careers" [ref=e438] [cursor=pointer]:
+                    - /url: /jobs/
+                - listitem [ref=e439]:
+                  - link "Verification of Employment" [ref=e440] [cursor=pointer]:
+                    - /url: https://illustrativemathematics.org/voe/
+                - listitem [ref=e441]:
+                  - link "Presentations" [ref=e442] [cursor=pointer]:
+                    - /url: /presentations/
+                - listitem [ref=e443]:
+                  - link "IM Swag Shop" [ref=e444] [cursor=pointer]:
+                    - /url: https://www.bystadium.com/us/en/stores/the-im-swag-shop-99709/S765906006
+                - listitem [ref=e445]:
+                  - link "Privacy Policy" [ref=e446] [cursor=pointer]:
+                    - /url: /privacy-policy/
+                - listitem [ref=e447]:
+                  - link "IM Trademark Usage Policy" [ref=e448] [cursor=pointer]:
+                    - /url: /im-trademark-usage-policy/
+                  - link:
+                    - /url: https://illustrativemathematics.org/voe/
+          - generic [ref=e449]:
+            - generic [ref=e450]:
+              - img "Giveing Tuedsday Heart" [ref=e451]
+              - generic [ref=e452]:
+                - heading "Support Free Math Instruction for All Learners" [level=2] [ref=e453]
+                - paragraph [ref=e454]: As a nonprofit, we rely on the support of our generous community. Each contribution allows us to reach more classrooms, develop new educational materials, and create opportunities that inspire curiosity and a love for learning.
+              - button "Learn More" [ref=e455] [cursor=pointer]
+            - button "Press to close this banner message" [ref=e456] [cursor=pointer]:
+              - img "Press to close this banner message" [ref=e457]
+          - generic [ref=e462]: All products and services are offered throughout the United States. Content on this page is licensed. © 2026, Illustrative Mathematics, all rights reserved.
+  - text: "2"

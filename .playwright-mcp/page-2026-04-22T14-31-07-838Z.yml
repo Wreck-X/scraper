@@ -1,0 +1,133 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=e4]:
+    - banner [ref=e5]:
+      - generic [ref=e7]:
+        - link "Yale University" [ref=e10] [cursor=pointer]:
+          - /url: http://www.yale.edu
+        - generic [ref=e12]:
+          - navigation "Secondary navigation" [ref=e13]:
+            - heading "Secondary navigation" [level=2] [ref=e14]
+            - list [ref=e15]:
+              - listitem [ref=e16]:
+                - link "Help" [ref=e17] [cursor=pointer]:
+                  - /url: /help
+          - search [ref=e18] [cursor=pointer]:
+            - generic [ref=e20]:
+              - generic [ref=e21]: "Search:"
+              - searchbox "Search:" [ref=e22]
+      - generic [ref=e23]:
+        - link "Open Yale Courses" [ref=e28] [cursor=pointer]:
+          - /url: /
+        - navigation "Main navigation" [ref=e30]:
+          - heading "Main navigation" [level=2] [ref=e31]
+          - list [ref=e32]:
+            - listitem [ref=e33]:
+              - link "Courses" [ref=e34] [cursor=pointer]:
+                - /url: /courses
+            - listitem [ref=e35]:
+              - link "About" [ref=e36] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e37]:
+              - link "Terms of Use" [ref=e38] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=e39]:
+              - link "Support OYC" [ref=e40] [cursor=pointer]:
+                - /url: /support-oyc
+    - main [ref=e41]:
+      - navigation "Breadcrumb" [ref=e45]:
+        - heading "Breadcrumb" [level=2] [ref=e46]
+        - list [ref=e47]:
+          - listitem [ref=e48]:
+            - link "Home" [ref=e49] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e50]:
+            - text: »
+            - link "Courses" [ref=e51] [cursor=pointer]:
+              - /url: /courses
+          - listitem [ref=e52]: » European Civilization, 1648-1945
+      - generic [ref=e53]:
+        - heading "European Civilization, 1648-1945" [level=1] [ref=e57]
+        - generic [ref=e61]:
+          - generic:
+            - article
+          - generic [ref=e63]:
+            - tablist [ref=e65]:
+              - tab "ABOUT" [selected] [ref=e66]:
+                - link "ABOUT" [ref=e67] [cursor=pointer]:
+                  - /url: /quicktabs/nojs/course_quicktabs/0
+              - tab "SYLLABUS" [ref=e68]:
+                - link "SYLLABUS" [ref=e69] [cursor=pointer]:
+                  - /url: /quicktabs/nojs/course_quicktabs/1
+              - tab "SESSIONS" [ref=e70]:
+                - link "SESSIONS" [ref=e71] [cursor=pointer]:
+                  - /url: /quicktabs/nojs/course_quicktabs/2
+            - tabpanel "ABOUT" [ref=e73]:
+              - generic [ref=e78]:
+                - article [ref=e81]:
+                  - generic [ref=e82]:
+                    - generic [ref=e83]: Image
+                    - img [ref=e85]
+                - generic [ref=e86]:
+                  - text: Course Number
+                  - generic [ref=e87]: HIST 202
+                - generic [ref=e88]:
+                  - text: About the Course
+                  - paragraph [ref=e90]: This course offers a broad survey of modern European history, from the end of the Thirty Years' War to the aftermath of World War II. Along with the consideration of major events and figures such as the French Revolution and Napoleon, attention will be paid to the experience of ordinary people in times of upheaval and transition. The period will thus be viewed neither in terms of historical inevitability nor as a procession of great men, but rather through the lens of the complex interrelations between demographic change, political revolution, and cultural development. Textbook accounts will be accompanied by the study of exemplary works of art, literature, and cinema.
+                - generic [ref=e91]:
+                  - text: Course Structure
+                  - paragraph [ref=e93]: This Yale College course, taught on campus twice per week for 50 minutes, was recorded for Open Yale Courses in Fall 2008.
+      - generic [ref=e102]:
+        - text: About Professor John Merriman
+        - paragraph [ref=e103]:
+          - text: John Merriman was Charles Seymour Professor of History at Yale University. Specializing in French and modern European history, he received his Ph.D. from the University of Michigan. His publications include
+          - emphasis [ref=e104]: "The Agony of the Republic: The Repression of the Left in Revolutionary France, 1848-1851"
+          - text: ","
+          - emphasis [ref=e105]: A History of Modern Europe Since the Renaissance
+          - text: ", and"
+          - emphasis [ref=e106]: "Police Stories: Making the French State, 1815-1851"
+          - text: . He is currently at work on
+          - emphasis [ref=e107]: "Dynamite: Emile Henry, the Café Terminus, and the Origins of Modern Terrorism in Fin-de-Siecle Paris"
+          - text: . In 2000, Professor Merriman was the recipient of the Yale University Byrnes-Sewall Teaching Prize.
+    - contentinfo [ref=e108]:
+      - generic [ref=e109]:
+        - link "Yale" [ref=e112] [cursor=pointer]:
+          - /url: http://www.yale.edu
+        - generic [ref=e113]:
+          - navigation "Footer" [ref=e115]:
+            - heading "Footer" [level=2] [ref=e116]
+            - list [ref=e117]:
+              - listitem [ref=e118]:
+                - link "Accessibility at Yale" [ref=e119] [cursor=pointer]:
+                  - /url: https://usability.yale.edu/web-accessibility/accessibility-yale
+              - listitem [ref=e120]:
+                - link "Privacy policy" [ref=e121] [cursor=pointer]:
+                  - /url: https://privacy.yale.edu/resources/privacy-statement
+          - generic [ref=e122]: Copyright © 2026 Yale University · All rights reserved
+          - paragraph [ref=e124]: Most of the lectures and course material within Open Yale Courses are licensed under a Creative Commons Attribution-Noncommercial-Share Alike 3.0 license. Unless explicitly set forth in the applicable Credits section of a lecture, third-party content is not covered under the Creative Commons license. Please consult the Open Yale Courses Terms of Use for limitations and further explanations on the application of the Creative Commons license.
+        - list [ref=e126]:
+          - listitem [ref=e127]:
+            - link "facebook" [ref=e128] [cursor=pointer]:
+              - /url: https://www.facebook.com/YaleUniversity
+              - generic [ref=e129]: facebook
+          - listitem [ref=e130]:
+            - link "twitter" [ref=e131] [cursor=pointer]:
+              - /url: http://www.twitter.com/yale
+              - generic [ref=e132]: twitter
+          - listitem [ref=e133]:
+            - link "itunes" [ref=e134] [cursor=pointer]:
+              - /url: http://itunes.yale.edu/
+              - generic [ref=e135]: itunes
+          - listitem [ref=e136]:
+            - link "youtube" [ref=e137] [cursor=pointer]:
+              - /url: http://www.youtube.com/yale
+              - generic [ref=e138]: youtube
+          - listitem [ref=e139]:
+            - link "weibo" [ref=e140] [cursor=pointer]:
+              - /url: http://weibo.com/yaleuniversity
+              - generic [ref=e141]: weibo
+          - listitem [ref=e142]:
+            - link "tumblr" [ref=e143] [cursor=pointer]:
+              - /url: http://yaleuniversity.tumblr.com/
+              - generic [ref=e144]: tumblr

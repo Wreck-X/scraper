@@ -1,0 +1,217 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: expand_more expand_more chevron_right chevron_right
+    - generic [ref=e5]:
+      - link "MIT OpenCourseWare" [ref=e8] [cursor=pointer]:
+        - /url: /
+        - img "MIT OpenCourseWare" [ref=e9]
+      - generic [ref=e10]:
+        - link "search" [ref=e11] [cursor=pointer]:
+          - /url: /search/
+          - generic [ref=e12]: search
+        - link "Give Now - Donate to MIT OpenCourseWare" [ref=e13] [cursor=pointer]:
+          - /url: https://giving.mit.edu/give/to/ocw/?utm_source=ocw&utm_medium=homepage_banner&utm_campaign=nextgen_home
+          - generic [ref=e14]: GIVE NOW
+        - link "about ocw" [ref=e15] [cursor=pointer]:
+          - /url: /about
+        - link "help & faqs" [ref=e16] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us
+        - link "contact us" [ref=e17] [cursor=pointer]:
+          - /url: https://mitocw.zendesk.com/hc/en-us/requests/new
+  - generic [ref=e21]:
+    - text: 21H.907 | Fall 2000 | Undergraduate
+    - heading "Trials in History" [level=1] [ref=e22]:
+      - link "Trials in History" [ref=e23] [cursor=pointer]:
+        - /url: /courses/21h-907-trials-in-history-fall-2000/
+  - generic [ref=e25]:
+    - navigation "Course materials" [ref=e29]:
+      - list [ref=e30]:
+        - listitem [ref=e31]:
+          - link "Syllabus" [ref=e34] [cursor=pointer]:
+            - /url: /courses/21h-907-trials-in-history-fall-2000/pages/syllabus/
+        - listitem [ref=e35]:
+          - link "Calendar" [ref=e38] [cursor=pointer]:
+            - /url: /courses/21h-907-trials-in-history-fall-2000/pages/calendar/
+        - listitem [ref=e39]:
+          - link "Readings" [ref=e42] [cursor=pointer]:
+            - /url: /courses/21h-907-trials-in-history-fall-2000/pages/readings/
+        - listitem [ref=e43]:
+          - link "Assignments" [ref=e46] [cursor=pointer]:
+            - /url: /courses/21h-907-trials-in-history-fall-2000/pages/assignments/
+    - generic [ref=e50]:
+      - generic [ref=e53]:
+        - banner [ref=e54]:
+          - heading "Assignments" [level=2] [ref=e57]
+        - article [ref=e58]:
+          - main [ref=e59]:
+            - paragraph [ref=e60]: All students will be responsible for each week’s reading and will write a weekly response paper of 2-3 pages. Students will also each co-lead one class, providing questions for discussion on that day.
+            - paragraph [ref=e61]: "There will be one final paper (15-20 pp.) which will be due on session 11. As part of writing your final paper, the following due dates will also apply: statement of paper topic, session 3; initial bibliography, session 4; annotated bibliography, session 6."
+            - heading "Final Paper Guide" [level=3] [ref=e62]
+            - paragraph [ref=e63]: 1. Sources
+            - list [ref=e64]:
+              - listitem [ref=e65]: what do historians have extant as sources in this case?
+              - listitem [ref=e66]: what are the strengths and weaknesses of those sources?
+              - listitem [ref=e67]:
+                - text: who are the authors of the sources?
+                - list [ref=e68]:
+                  - listitem [ref=e69]: do the sources represent both the defense and the prosecution?
+              - listitem [ref=e70]: what biases do the nature of the sources introduce into historians’ knowledge of the case?
+            - paragraph [ref=e71]: 2. Review of the literature
+            - list [ref=e72]:
+              - listitem [ref=e73]: how have historians used the sources available to them?
+              - listitem [ref=e74]: what arguments have they made?
+              - listitem [ref=e75]: what has been their focus or frame of reference?
+              - listitem [ref=e76]: how has the frame of reference affected their arguments?
+            - paragraph [ref=e77]: "3. Your argument about the case: some possible approaches"
+            - list [ref=e78]:
+              - listitem [ref=e79]: legal, philosophical, or ethical issues
+              - listitem [ref=e80]:
+                - text: issues of evidence
+                - list [ref=e81]:
+                  - listitem [ref=e82]: scientific evidence
+                  - listitem [ref=e83]: other kinds of material evidence
+                  - listitem [ref=e84]: interpersonal evidence and testimony
+              - listitem [ref=e85]: context - particular historical issues at work at the time
+              - listitem [ref=e86]:
+                - text: causality
+                - list [ref=e87]:
+                  - listitem [ref=e88]: what gave rise to the trial?
+                  - listitem [ref=e89]: what gave rise to the given outcome or outcomes?
+                  - listitem [ref=e90]: what was the role of particular personalities?
+                  - listitem [ref=e91]: what was the role of timing in the trial?
+              - listitem [ref=e92]:
+                - text: drama
+                - list [ref=e93]:
+                  - listitem [ref=e94]: if you were viewing the trial as a staged event, what would you notice about the ways it was conducted?
+              - listitem [ref=e95]:
+                - text: coverage in the press
+                - list [ref=e96]:
+                  - listitem [ref=e97]: who is covering this trial? Which authors and which periodicals?
+                  - listitem [ref=e98]:
+                    - text: what are their primary foci?
+                    - list [ref=e99]:
+                      - listitem [ref=e100]: legal issues, political, moral, human interest
+                  - listitem [ref=e101]: what kinds of language are the authors using?
+                  - listitem [ref=e102]: in what ways do different periodicals take different views of the trial?
+                  - listitem [ref=e103]: how fixed are the writers in their notions of guilt and innocence?
+                  - listitem [ref=e104]: how much are legal issues covered?
+              - listitem [ref=e105]:
+                - text: reception, i.e., how people after the trial have looked at it
+                - list [ref=e106]:
+                  - listitem [ref=e107]: e.g., canonization or demonization of the main figures
+            - paragraph [ref=e108]: "4. A caution or two:"
+            - list [ref=e109]:
+              - listitem [ref=e110]: try to stay focused on the trial itself without getting carried away by the events leading up to it
+              - listitem [ref=e111]: you may want some kind of background info in your paper on the technical issues of venue, etc.
+              - listitem [ref=e112]: citations
+      - button "Course Info" [expanded] [ref=e113] [cursor=pointer]
+      - generic [ref=e114]:
+        - generic [ref=e115]:
+          - heading "Course Info" [level=2] [ref=e117]
+          - generic [ref=e120]:
+            - generic [ref=e121]:
+              - heading "Instructor" [level=5] [ref=e122]
+              - list [ref=e124]:
+                - listitem [ref=e125]:
+                  - link "Prof. Elizabeth A. Wood" [ref=e126] [cursor=pointer]:
+                    - /url: /search/?q=Prof.+Elizabeth+A.+Wood
+            - generic [ref=e127]:
+              - heading "Departments" [level=5] [ref=e128]
+              - list [ref=e130]:
+                - listitem [ref=e131]:
+                  - link "History" [ref=e132] [cursor=pointer]:
+                    - /url: /search/?d=History
+            - generic [ref=e133]:
+              - heading "As Taught In" [level=5] [ref=e134]
+              - generic [ref=e135]: Fall 2000
+            - generic [ref=e136]:
+              - heading "Level" [level=5] [ref=e137]
+              - link "Undergraduate" [ref=e139] [cursor=pointer]:
+                - /url: /search/?l=Undergraduate
+        - generic [ref=e140]:
+          - generic [ref=e141]:
+            - heading "Topics" [level=5] [ref=e142]
+            - list [ref=e143]:
+              - listitem [ref=e144]:
+                - generic [ref=e145]:
+                  - button "Humanities subtopics" [expanded] [ref=e146] [cursor=pointer]:
+                    - generic [ref=e147]: expand_more
+                  - link "Humanities" [ref=e149] [cursor=pointer]:
+                    - /url: /search/?t=Humanities
+                - list "Subtopics" [ref=e150]:
+                  - listitem [ref=e151]:
+                    - generic [ref=e152]:
+                      - button "History specialties" [expanded] [ref=e153] [cursor=pointer]:
+                        - generic [ref=e154]: expand_more
+                      - link "History" [ref=e156] [cursor=pointer]:
+                        - /url: /search/?t=History
+                    - list "Specialties" [ref=e157]:
+                      - listitem [ref=e158]:
+                        - link "American History" [ref=e160] [cursor=pointer]:
+                          - /url: /search/?t=American+History
+                      - listitem [ref=e161]:
+                        - link "European History" [ref=e163] [cursor=pointer]:
+                          - /url: /search/?t=European+History
+              - listitem [ref=e164]:
+                - generic [ref=e165]:
+                  - button "Social Science subtopics" [ref=e166] [cursor=pointer]:
+                    - generic [ref=e167]: chevron_right
+                  - link "Social Science" [ref=e169] [cursor=pointer]:
+                    - /url: /search/?t=Social+Science
+                - text: chevron_right
+          - generic [ref=e170]:
+            - heading "Learning Resource Types" [level=5] [ref=e171]
+            - generic [ref=e176]:
+              - generic [ref=e177]: assignment
+              - generic [ref=e178]: Written Assignments
+          - separator [ref=e179]
+          - button "Download Course" [ref=e181] [cursor=pointer]:
+            - generic [ref=e182]: Download Course
+  - generic [ref=e184]:
+    - generic [ref=e186]:
+      - generic [ref=e188]:
+        - link "MIT Open Learning" [ref=e189] [cursor=pointer]:
+          - /url: https://openlearning.mit.edu/
+          - img "MIT Open Learning" [ref=e190]
+        - generic [ref=e191]:
+          - generic [ref=e192]: Over 2,500 courses & materials
+          - generic [ref=e193]:
+            - text: Freely sharing knowledge with learners and educators around the world.
+            - link "Learn more" [ref=e194] [cursor=pointer]:
+              - /url: /about
+      - generic [ref=e196]:
+        - link "facebook" [ref=e198] [cursor=pointer]:
+          - /url: https://www.facebook.com/MITOCW
+          - img "facebook" [ref=e199]
+        - link "instagram" [ref=e201] [cursor=pointer]:
+          - /url: https://www.instagram.com/mitocw
+          - img "instagram" [ref=e202]
+        - link "x (formerly twitter)" [ref=e204] [cursor=pointer]:
+          - /url: https://twitter.com/MITOCW
+          - img "x (formerly twitter)" [ref=e205]
+        - link "youtube" [ref=e207] [cursor=pointer]:
+          - /url: https://www.youtube.com/mitocw
+          - img "youtube" [ref=e208]
+        - link "linkedin" [ref=e210] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/mit-opencourseware/
+          - img "linkedin" [ref=e211]
+        - link "bluesky" [ref=e213] [cursor=pointer]:
+          - /url: https://bsky.app/profile/mitocw.bsky.social
+          - img "bluesky" [ref=e214]
+        - link "mastodon" [ref=e216] [cursor=pointer]:
+          - /url: https://mastodon.social/@mitocw
+          - img "mastodon" [ref=e217]
+    - generic [ref=e219]:
+      - generic [ref=e221]:
+        - generic [ref=e222]: © 2001–2026 Massachusetts Institute of Technology
+        - link "Accessibility" [ref=e224] [cursor=pointer]:
+          - /url: https://accessibility.mit.edu
+        - link "Creative Commons License" [ref=e226] [cursor=pointer]:
+          - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+        - link "Terms and Conditions" [ref=e228] [cursor=pointer]:
+          - /url: /pages/privacy-and-terms-of-use/
+      - generic [ref=e231]:
+        - text: "Proud member of:"
+        - link "Open Education Global" [ref=e232] [cursor=pointer]:
+          - /url: https://www.oeglobal.org/
+          - img "Open Education Global" [ref=e233]

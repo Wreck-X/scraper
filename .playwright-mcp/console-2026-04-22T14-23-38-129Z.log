@@ -1,0 +1,25 @@
+[     363ms] [LOG] waldo dom loaded @ https://cdn.thisiswaldo.com/static/js/719.js:0
+[     368ms] [LOG] init @ https://cdn.thisiswaldo.com/static/js/719.js:0
+[     455ms] [WARNING]  is not a valid value for uspDnsText @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.biologycorner.com:1
+[     473ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://ssc.33across.com/api/v1/hb?guid=c2uq4MGH8r6y0WaKkGJozW:0
+[     473ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://ssc.33across.com/api/v1/hb?guid=dVQ06ADzGr6yooaKlId8sQ:0
+[     478ms] [WARNING] [GPT] Slot.setTargeting is deprecated, use Slot.setConfig({targeting: ...}) instead.
+https://goo.gle/gpt-message#171 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202604160201/pubads_impl.js:18
+[     538ms] [LOG] uspData set usp out of jurisiction value @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.biologycorner.com:1
+[     538ms] [WARNING] Google basic consent is not applicable. @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.biologycorner.com:1
+[     543ms] [WARNING] Regulation is not applicable, hence visit event is not sent. @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.biologycorner.com:1
+[     543ms] [LOG] Regulation is not applicable, but make signalStatus as ready. @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.biologycorner.com:1
+[    1351ms] [WARNING] fun-hooks: referenced 'realTimeData' but it was never created @ https://d3lcz8vpax4lo2.cloudfront.net/files/instibid/0f42f190-557c-4fe4-ab51-6b7ab25ea730/643b9f56-8c3c-4895-a04c-f6abb6218c1f.js:10
+[    1352ms] [WARNING] fun-hooks: referenced 'adpod' but it was never created @ https://d3lcz8vpax4lo2.cloudfront.net/files/instibid/0f42f190-557c-4fe4-ab51-6b7ab25ea730/643b9f56-8c3c-4895-a04c-f6abb6218c1f.js:10
+[    1352ms] [WARNING] fun-hooks: referenced 'paapi' but it was never created @ https://d3lcz8vpax4lo2.cloudfront.net/files/instibid/0f42f190-557c-4fe4-ab51-6b7ab25ea730/643b9f56-8c3c-4895-a04c-f6abb6218c1f.js:10
+[    1907ms] [ERROR] header code error:  bot not allowed @ https://d3lcz8vpax4lo2.cloudfront.net/header-tags/0f42f190-557c-4fe4-ab51-6b7ab25ea730/643b9f56-8c3c-4895-a04c-f6abb6218c1f-hb.js:72
+[    2015ms] [ERROR] Attestation check for Shared Storage on https://www.googleadservices.com failed. @ https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.html:0
+[    3426ms] [ERROR] Access to XMLHttpRequest at 'https://fundingchoicesmessages.google.com/el/AGSKWxX9pcJNdWBStV0NLzvp9ibAeTWVktyR1dW4bH9MTteDH3BFrIly5LDQgGSk48lzShryKyLXryZSGHV7TTECVKiG1WrfeKuWmUfBwy42cW_p4-jgF15e9a4eAzOwIUl8D1XZzEoWpA==' from origin 'https://www.biologycorner.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://www.biologycorner.com/worksheets/cell-size-experiment.html:0
+[    3427ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://fundingchoicesmessages.google.com/el/AGSKWxX9pcJNdWBStV0NLzvp9ibAeTWVktyR1dW4bH9MTteDH3BFrIly5LDQgGSk48lzShryKyLXryZSGHV7TTECVKiG1WrfeKuWmUfBwy42cW_p4-jgF15e9a4eAzOwIUl8D1XZzEoWpA==:0
+[    4810ms] [WARNING] Mixed Content: The page at 'https://ads.betweendigital.com/sspmatch-iframe' was loaded over HTTPS, but requested an insecure element 'http://sync.pmbmonetize.live/psync?t=s&e=134&cb=https%3A%2F%2Fads.betweendigital.com%2Fmatch%3Fbidder_id%3D446%26external_user_id%3D%25USER_ID%25'. This request was automatically upgraded to HTTPS, For more information see https://blog.chromium.org/2019/10/no-more-mixed-messages-about-https.html @ https://ads.betweendigital.com/sspmatch-iframe:0
+[    4812ms] [WARNING] Mixed Content: The page at 'https://ads.betweendigital.com/sspmatch-iframe' was loaded over HTTPS, but requested an insecure element 'http://sync.pmbmonetize.live/psync?t=s&e=134&cb=https%3A%2F%2Fads.betweendigital.com%2Fmatch%3Fbidder_id%3D446%26external_user_id%3D%25USER_ID%25'. This request was automatically upgraded to HTTPS, For more information see https://blog.chromium.org/2019/10/no-more-mixed-messages-about-https.html @ https://ads.betweendigital.com/sspmatch-iframe:4
+[    4922ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://match.rundsp.com/redirect?ex=openx:0
+[    5031ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[    5034ms] [ERROR] Refused to display 'https://csync-apac.smilewanted.com/' in a frame because it set 'X-Frame-Options' to 'sameorigin'. @ chrome-error://chromewebdata/:0
+[    5090ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://eb2.3lift.com/getuid?gdpr=0&redir=https%3A%2F%2Fsync.missena.io%2Ftriplelift%2F%24UID:0
+[    5644ms] [LOG] [43m%s[0m EMBED VERSION: 4.6.0 @ https://product.instiengage.com/ceu-code/37ee7d43-3600-493c-a91a-ae5a10d78f34.js:0

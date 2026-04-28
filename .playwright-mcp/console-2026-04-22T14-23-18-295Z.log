@@ -1,0 +1,41 @@
+[     353ms] [LOG] waldo dom loaded @ https://cdn.thisiswaldo.com/static/js/719.js:0
+[     354ms] [LOG] init @ https://cdn.thisiswaldo.com/static/js/719.js:0
+[     454ms] [WARNING]  is not a valid value for uspDnsText @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.biologycorner.com:1
+[     478ms] [WARNING] [GPT] Slot.setTargeting is deprecated, use Slot.setConfig({targeting: ...}) instead.
+https://goo.gle/gpt-message#171 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202604160201/pubads_impl.js:18
+[     483ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://ssc.33across.com/api/v1/hb?guid=c2uq4MGH8r6y0WaKkGJozW:0
+[     491ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://ssc.33across.com/api/v1/hb?guid=dVQ06ADzGr6yooaKlId8sQ:0
+[     502ms] [LOG] uspData set usp out of jurisiction value @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.biologycorner.com:1
+[     502ms] [WARNING] Google basic consent is not applicable. @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.biologycorner.com:1
+[     506ms] [WARNING] Regulation is not applicable, hence visit event is not sent. @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.biologycorner.com:1
+[     507ms] [LOG] Regulation is not applicable, but make signalStatus as ready. @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.biologycorner.com:1
+[    1833ms] [ERROR] Attestation check for Shared Storage on https://www.googleadservices.com failed. @ https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.html:0
+[    1860ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=reach&proto=CAESDk9wZXJhdGlvbkVycm9yGpgBc2hhcmVkU3RvcmFnZS53b3JrbGV0LmFkZE1vZHVsZSBpcyBkaXNhYmxlZCBiZWNhdXNlIGVpdGhlciBzaGFyZWRTdG9yYWdlIGlzIGRpc2FibGVkIG9yIGJvdGggc2hhcmVkU3RvcmFnZS5zZWxlY3RVUkwgYW5kIHByaXZhdGVBZ2dyZWdhdGlvbiBhcmUgZGlzYWJsZWQ%3D:0
+[    1860ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=reach&proto=CAIgATpBbW9kZWxfcGVyc29uX2NvdW50cnlfY29kZV9JTl9wZXJzb25fcmVnaW9uX2NvZGVfNGI2NTcyNjE2YzYxLmpzb25IyAFSGkNKN1BsckRVZ1pRREZlR3k2UVVkb0FrWUdnWiAItBIQ7Z8BIJy1rgQoAjACOAFdZmbmPuoBBghkGGQoLQ%3D%3D:0
+[    1862ms] TypeError: Failed to fetch
+    at https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.js:184:1885
+    at Array.map (<anonymous>)
+    at Mh.ping (https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.js:184:1853)
+    at lh.sendNow (https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.js:180:392)
+    at Y (https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.js:370:203)
+    at Fj (https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.js:376:331)
+    at async Cj (https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.js:375:331)
+    at async https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.js:382:168
+    at async jj (https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.js:370:1381)
+    at async Oj (https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.js:381:653)
+[    1862ms] TypeError: Failed to fetch
+    at https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.js:184:1885
+    at Array.map (<anonymous>)
+    at Mh.ping (https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.js:184:1853)
+    at lh.sendNow (https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.js:180:392)
+    at Y (https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.js:370:203)
+    at Hj (https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.js:379:59)
+    at async Promise.all (index 0)
+    at async Dj (https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.js:377:332)
+    at async Cj (https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.js:375:401)
+    at async https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.js:382:168
+[    4617ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://cs.nex8.net/cs/openx:0
+[    4707ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://dps.jp.cinarra.com/pxd?PLATFORM_ID=1&USER_ID=8e1c40c2-17a1-8a98-cdf3-85b8f42aad02:0
+[    4842ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[    4846ms] [ERROR] Refused to display 'https://csync-apac.smilewanted.com/' in a frame because it set 'X-Frame-Options' to 'sameorigin'. @ chrome-error://chromewebdata/:0
+[    4888ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://eb2.3lift.com/getuid?gdpr=0&redir=https%3A%2F%2Fsync.missena.io%2Ftriplelift%2F%24UID:0

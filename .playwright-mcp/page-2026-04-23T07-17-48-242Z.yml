@@ -1,0 +1,553 @@
+- generic [ref=e1]:
+  - banner [ref=e3]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - link "edX Online Homepage" [ref=e7] [cursor=pointer]:
+          - /url: /
+          - img "edX Online Homepage" [ref=e8]
+        - button "Learn - Open navigation menu" [ref=e10] [cursor=pointer]:
+          - text: Learn
+          - img [ref=e11]
+      - generic [ref=e17]:
+        - link "edX For Business" [ref=e18] [cursor=pointer]:
+          - /url: https://business.edx.org
+        - link "Sign In" [ref=e19] [cursor=pointer]:
+          - /url: https://authn.edx.org/login
+        - link "Register for free" [ref=e20] [cursor=pointer]:
+          - /url: https://authn.edx.org/register
+    - alert [ref=e22]:
+      - paragraph [ref=e23]:
+        - text: "Final day: Enjoy up to 30% off before April 22 on courses and programs with code 30OFFEDX2026."
+        - link "Learn more" [ref=e24] [cursor=pointer]:
+          - /url: https://www.edx.org/courses-and-programs-promo
+        - text: .
+      - button "Close site banner." [ref=e25] [cursor=pointer]:
+        - img [ref=e26]
+        - generic [ref=e28]: Close site banner.
+  - main [ref=e30]:
+    - article [ref=e31]:
+      - generic [ref=e34]:
+        - navigation "breadcrumb" [ref=e35]:
+          - list [ref=e36]:
+            - listitem [ref=e37]:
+              - link "Home" [ref=e38] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e39]:
+              - img [ref=e40]
+            - listitem [ref=e42]:
+              - generic [ref=e43]: cs50
+        - heading "Take Harvard’s CS50 online and earn a verified certificate" [level=1] [ref=e44]
+        - paragraph [ref=e46]: Start today with CS50, Harvard's introduction to computer science courses. Build skills through engaging lectures, hands-on projects, and a global community of learners.
+      - generic [ref=e49]:
+        - heading "What are Harvard's CS50 programs?" [level=2] [ref=e50]
+        - paragraph [ref=e51]: Harvard's CS50 is a series of online computer science courses taught by Harvard University and available on edX.
+        - paragraph [ref=e52]: Most learners start with CS50x, a beginner-friendly introduction to programming and problem-solving, designed for learners with and without a computer science background. In fact, about two-thirds of CS50 students have never taken a computer science course before.
+        - paragraph [ref=e53]: You can continue with CS50 courses on topics such as Python, AI, cybersecurity, and web development. Each one shares the CS50 name but focuses on developing a different skill set.
+        - link "Enroll now" [ref=e55] [cursor=pointer]:
+          - /url: "#cs50-courses"
+          - generic [ref=e56]: Enroll now
+      - generic [ref=e62]:
+        - heading "Where to start with CS50" [level=2] [ref=e63]
+        - paragraph [ref=e64]: Not sure where to begin? Your starting point depends on your experience and goals.
+        - generic [ref=e65]:
+          - heading [level=2]
+          - generic [ref=e66]:
+            - article [ref=e67]:
+              - img [ref=e68]
+              - generic [ref=e73]:
+                - heading "New to computer science" [level=3] [ref=e74]
+                - paragraph [ref=e75]: Start with CS50x, Harvard's introduction to computer science. You'll work through 11 weeks of content, including lectures, problem sets, and a final project, at your own pace. To earn a verified certificate on edX, complete the assignments and final project with a score of at least 70%.
+            - article [ref=e76]:
+              - img [ref=e77]
+              - generic [ref=e80]:
+                - heading "Some technical experience" [level=3] [ref=e81]
+                - paragraph [ref=e82]: You can skip CS50x and jump straight into a CS50 course focused on areas like AI, Python, SQL, cybersecurity, web programming, or specialized topics like CS50 for Lawyers or Business. These courses concentrate on a single subject and help you apply computer science concepts in a more targeted way.
+            - article [ref=e83]:
+              - img [ref=e84]
+              - generic [ref=e86]:
+                - heading "Know what you want to focus on" [level=3] [ref=e87]
+                - paragraph [ref=e88]:
+                  - text: Choose a CS50 Professional Certificate program. These programs bundle CS50x, Harvard's introduction to computer science, with a specialized CS50 course, offering a more structured path to building skills. You can also
+                  - link "save 10% when you purchase a Professional Certificate" [ref=e89] [cursor=pointer]:
+                    - /url: https://www.edx.org/about-us/benefits-of-bundling
+                  - text: instead of enrolling in courses individually.
+      - generic [ref=e90]:
+        - generic [ref=e91]:
+          - generic [ref=e92]:
+            - generic [ref=e93]:
+              - heading "Find the right CS50 course for you" [level=2] [ref=e94]
+              - generic [ref=e145]:
+                - heading "How much does Harvard's CS50 cost?" [level=2] [ref=e146]
+                - paragraph [ref=e147]: You can start CS50 for free by auditing the course on edX, and upgrade anytime to access the full experience. This lets you explore different topics, choose the right learning path, and upgrade when you're ready to complete graded assignments and earn a verified certificate.
+                - generic [ref=e148]:
+                  - generic [ref=e151]:
+                    - heading "Audit track" [level=3] [ref=e153]
+                    - paragraph [ref=e155]: Access lectures, readings, and problem sets at no cost. Explore CS50 and build foundational knowledge before upgrading.
+                  - generic [ref=e158]:
+                    - heading "Verified certificate" [level=3] [ref=e160]
+                    - paragraph [ref=e162]: Complete graded assignments and earn a verified certificate from HarvardX. Focus on one course at a time. Typically $50-$300 per course.
+                  - generic [ref=e165]:
+                    - heading "Professional Certificate" [level=3] [ref=e167]
+                    - paragraph [ref=e169]:
+                      - text: Follow a structured path with CS50x and a specialized course. Save 10% with a Professional Certificate through the
+                      - link "benefits of bundling" [ref=e170] [cursor=pointer]:
+                        - /url: https://www.edx.org/about-us/benefits-of-bundling
+                      - text: .
+                - generic [ref=e171]:
+                  - generic [ref=e173]:
+                    - img "CS50 lecture in Sanders Theatre with Professor David J. Malan, featuring the course’s signature yellow rubber duck mascot."
+                  - generic [ref=e175]:
+                    - heading "Why upgrade to a certificate?" [level=3] [ref=e176]
+                    - list [ref=e179]:
+                      - listitem [ref=e180]:
+                        - img [ref=e182]
+                        - generic [ref=e184]: Earn a verified HarvardX CS50 certificate with identity verification
+                      - listitem [ref=e185]:
+                        - img [ref=e187]
+                        - generic [ref=e189]: Complete graded assignments and projects
+                      - listitem [ref=e190]:
+                        - img [ref=e192]
+                        - generic [ref=e194]: Showcase your skills on your résumé or LinkedIn profile
+                      - listitem [ref=e195]:
+                        - img [ref=e197]
+                        - generic [ref=e200]:
+                          - text: Connect with a
+                          - link "global community of CS50 learners and alumni" [ref=e201] [cursor=pointer]:
+                            - /url: https://www.edx.org/cs50-global-community
+              - heading "Explore all CS50 Professional Certificate programs" [level=2] [ref=e202]
+              - heading "What you'll learn in Harvard's CS50 programs" [level=2] [ref=e229]
+              - paragraph [ref=e230]:
+                - text: More than coding,
+                - strong [ref=e231]: CS50 teaches you how to think like a programmer
+                - text: . You'll break down problems and design solutions from the ground up, with skills you can apply across programming languages and technologies.
+              - paragraph [ref=e232]:
+                - strong [ref=e233]:
+                  - text: What sets CS50 apart is
+                  - emphasis [ref=e234]: how
+                  - text: you learn
+                - text: . Problem sets draw from fields like the arts, humanities, and sciences, helping you apply computer science concepts in real-world contexts. You can also learn alongside a global community, with support on platforms like Discord, Reddit, and GitHub.
+              - generic [ref=e235]:
+                - generic [ref=e238]:
+                  - generic [ref=e239]:
+                    - img [ref=e240]
+                    - heading "Core computer science concepts" [level=3] [ref=e242]
+                  - list [ref=e246]:
+                    - listitem [ref=e247]:
+                      - img [ref=e249]
+                      - generic [ref=e251]: Computational thinking, abstraction, and algorithms
+                    - listitem [ref=e252]:
+                      - img [ref=e254]
+                      - generic [ref=e256]: Data structures and database design
+                    - listitem [ref=e257]:
+                      - img [ref=e259]
+                      - generic [ref=e261]: How systems communicate through APIs and networks
+                    - listitem [ref=e262]:
+                      - img [ref=e264]
+                      - generic [ref=e266]: How to design solutions that scale and perform efficiently
+                - generic [ref=e269]:
+                  - generic [ref=e270]:
+                    - img [ref=e271]
+                    - heading "Tools and languages" [level=3] [ref=e273]
+                  - list [ref=e277]:
+                    - listitem [ref=e278]:
+                      - img [ref=e280]
+                      - generic [ref=e282]: Programming languages, including Scratch, C, Python, JavaScript, R, and SQL
+                    - listitem [ref=e283]:
+                      - img [ref=e285]
+                      - generic [ref=e287]: Web development with HTML, CSS, JavaScript, and frameworks like Django or Flask
+                    - listitem [ref=e288]:
+                      - img [ref=e290]
+                      - generic [ref=e292]: Database design and querying with SQL
+                    - listitem [ref=e293]:
+                      - img [ref=e295]
+                      - generic [ref=e297]: Development workflows and collaboration using tools like GitHub
+            - generic [ref=e298]:
+              - heading "What learners say about CS50" [level=2] [ref=e299]
+              - region "Social proof carousel" [ref=e300]:
+                - generic [ref=e301]:
+                  - generic "Slide 1" [ref=e302]:
+                    - generic [ref=e303]:
+                      - generic [ref=e304]:
+                        - img [ref=e305]
+                        - generic [ref=e307]:
+                          - generic [ref=e309]: I did all of the CS50 certificates in eight months. The main CS50 is great for getting a [foundational] understanding of what's going on. Then, finally, I settled on the AI course, which is extremely good, very in-depth.
+                          - button "Show More" [ref=e310] [cursor=pointer]
+                      - generic [ref=e313]:
+                        - img "Hemal Dave" [ref=e315]
+                        - generic [ref=e316]:
+                          - generic [ref=e317]: Hemal Dave
+                          - generic [ref=e318]: Business graduate from Oman
+                  - generic [ref=e320]:
+                    - generic [ref=e321]:
+                      - img [ref=e322]
+                      - generic [ref=e324]:
+                        - generic [ref=e326]: I have always been interested in technology, but had never learned how to code. edX changed it all. I discovered CS50x, and thanks to David J. Malan and all of his students, I could start from the ground up.
+                        - button [ref=e327] [cursor=pointer]: Show More
+                    - generic [ref=e330]:
+                      - img [ref=e332]
+                      - generic [ref=e333]:
+                        - generic [ref=e334]: David Lechón
+                        - generic [ref=e335]: Marketing graduate living in Munich
+                  - generic [ref=e337]:
+                    - generic [ref=e338]:
+                      - img [ref=e339]
+                      - generic [ref=e341]:
+                        - generic [ref=e343]: I did not expect to enjoy it as much as I did. I felt that I would not grasp the subject because of the language barrier, but the method of providing scientific information was clear and simple.
+                        - button [ref=e344] [cursor=pointer]: Show More
+                    - generic [ref=e347]:
+                      - img [ref=e349]
+                      - generic [ref=e350]:
+                        - generic [ref=e351]: Amani Hassan Ali
+                        - generic [ref=e352]: Civil engineering student from Sudan
+            - generic [ref=e353]:
+              - generic [ref=e354]:
+                - heading "Meet your CS50 professors" [level=2] [ref=e355]
+                - paragraph [ref=e356]: CS50 stands out for its engaging teaching style, driven by instructors who bring energy and clarity to every lecture.
+              - generic [ref=e358]:
+                - generic [ref=e359]:
+                  - img "David J. Malan" [ref=e361]
+                  - heading "David J. Malan" [level=3] [ref=e362]
+                  - generic [ref=e363]:
+                    - paragraph [ref=e364]: Gordon McKay Professor of the Practice of Computer Science at Harvard University and a leading voice behind CS50, known for his dynamic lectures.
+                    - link "Meet David" [ref=e365] [cursor=pointer]:
+                      - /url: https://www.edx.org/bio/david-j-malan
+                      - generic [ref=e366]: Meet David
+                - generic [ref=e367]:
+                  - img "Brian Yu" [ref=e369]
+                  - heading "Brian Yu" [level=3] [ref=e370]
+                  - generic [ref=e371]:
+                    - paragraph [ref=e372]: Senior Preceptor in Computer Science at Harvard University, recognized for structured explanations across courses in AI and web development.
+                    - link "Meet Brian" [ref=e373] [cursor=pointer]:
+                      - /url: https://www.edx.org/bio/brian-yu
+                      - generic [ref=e374]: Meet Brian
+                - generic [ref=e375]:
+                  - img "Doug Lloyd" [ref=e377]
+                  - heading "Doug Lloyd" [level=3] [ref=e378]
+                  - generic [ref=e379]:
+                    - paragraph [ref=e380]: Senior Preceptor in Computer Science at Harvard University, focused on practical instruction in courses like CS50x and CS50 for Lawyers.
+                    - link "Meet Doug" [ref=e381] [cursor=pointer]:
+                      - /url: https://www.edx.org/bio/doug-lloyd
+                      - generic [ref=e382]: Meet Doug
+              - generic [ref=e383]:
+                - heading "Why CS50 matters for your career" [level=2] [ref=e384]
+                - paragraph [ref=e385]: A CS50 certificate shows that you can solve problems, write code, and complete projects. Many in-demand jobs across industries and sectors rely on these same skills.
+                - paragraph [ref=e386]: "While CS50 alone is not a complete qualification for these roles, it can serve as a strong foundation for further education and experience that can lead to these careers. According to the Bureau of Labor Statistics, roles that build on these skills include:"
+              - generic [ref=e387]:
+                - img "Student presents their CS50 final project, type50, at the CS50 Fair, an end-of-semester event where projects are demonstrated to the Harvard community." [ref=e390]
+                - generic [ref=e394]:
+                  - heading "Computer hardware engineer" [level=3] [ref=e396] [cursor=pointer]:
+                    - button "Computer hardware engineer" [ref=e397]:
+                      - generic [ref=e398]: Computer hardware engineer
+                      - img [ref=e399]
+                  - heading "Computer network architect" [level=3] [ref=e402] [cursor=pointer]:
+                    - button "Computer network architect" [ref=e403]:
+                      - generic [ref=e404]: Computer network architect
+                      - img [ref=e405]
+                  - heading "Database administrator or architect" [level=3] [ref=e408] [cursor=pointer]:
+                    - button "Database administrator or architect" [ref=e409]:
+                      - generic [ref=e410]: Database administrator or architect
+                      - img [ref=e411]
+                  - heading "Data scientist" [level=3] [ref=e414] [cursor=pointer]:
+                    - button "Data scientist" [ref=e415]:
+                      - generic [ref=e416]: Data scientist
+                      - img [ref=e417]
+                  - heading "Software developer" [level=3] [ref=e420] [cursor=pointer]:
+                    - button "Software developer" [ref=e421]:
+                      - generic [ref=e422]: Software developer
+                      - img [ref=e423]
+                  - heading "Web developer or digital designer" [level=3] [ref=e426] [cursor=pointer]:
+                    - button "Web developer or digital designer" [ref=e427]:
+                      - generic [ref=e428]: Web developer or digital designer
+                      - img [ref=e429]
+          - generic [ref=e432]:
+            - heading "Start Harvard’s CS50 online today" [level=2] [ref=e433]
+            - paragraph [ref=e434]: Discover where a path in computer science can take you. Enroll in a Harvard CS50 course or Professional Certificate on edX and earn a verified certificate.
+            - link "Enroll in a CS50 course" [ref=e436] [cursor=pointer]:
+              - /url: https://www.edx.org/learn/computer-science/harvard-university-cs50-s-introduction-to-computer-science
+              - generic [ref=e437]: Enroll in a CS50 course
+        - generic [ref=e439]:
+          - heading "Frequently asked questions about CS50 courses" [level=2] [ref=e440]
+          - generic [ref=e441]:
+            - heading "Is Harvard's CS50 free?" [level=3] [ref=e443] [cursor=pointer]:
+              - button "Is Harvard's CS50 free?" [ref=e444]:
+                - generic [ref=e445]: Is Harvard's CS50 free?
+                - img [ref=e446]
+            - heading "Is CS50 worth it?" [level=3] [ref=e449] [cursor=pointer]:
+              - button "Is CS50 worth it?" [ref=e450]:
+                - generic [ref=e451]: Is CS50 worth it?
+                - img [ref=e452]
+            - heading "Is CS50 good for beginners?" [level=3] [ref=e455] [cursor=pointer]:
+              - button "Is CS50 good for beginners?" [ref=e456]:
+                - generic [ref=e457]: Is CS50 good for beginners?
+                - img [ref=e458]
+            - heading "How long does it take to complete CS50?" [level=3] [ref=e461] [cursor=pointer]:
+              - button "How long does it take to complete CS50?" [ref=e462]:
+                - generic [ref=e463]: How long does it take to complete CS50?
+                - img [ref=e464]
+            - heading "Is CS50 difficult?" [level=3] [ref=e467] [cursor=pointer]:
+              - button "Is CS50 difficult?" [ref=e468]:
+                - generic [ref=e469]: Is CS50 difficult?
+                - img [ref=e470]
+            - heading "Why should I enroll in CS50 courses?" [level=3] [ref=e473] [cursor=pointer]:
+              - button "Why should I enroll in CS50 courses?" [ref=e474]:
+                - generic [ref=e475]: Why should I enroll in CS50 courses?
+                - img [ref=e476]
+            - heading "Will I learn coding by taking a CS50 course?" [level=3] [ref=e479] [cursor=pointer]:
+              - button "Will I learn coding by taking a CS50 course?" [ref=e480]:
+                - generic [ref=e481]: Will I learn coding by taking a CS50 course?
+                - img [ref=e482]
+  - contentinfo [ref=e485]:
+    - generic [ref=e486]:
+      - generic [ref=e487]:
+        - link "edX homepage" [ref=e488] [cursor=pointer]:
+          - /url: /
+          - img "edX homepage" [ref=e489]
+        - generic [ref=e491]:
+          - button "Visit our Facebook page" [ref=e493] [cursor=pointer]:
+            - img [ref=e495]
+          - button "Visit our X page" [ref=e498] [cursor=pointer]:
+            - img [ref=e500]
+          - button "Visit our LinkedIn page" [ref=e503] [cursor=pointer]:
+            - img [ref=e505]
+          - button "Visit our Reddit page" [ref=e508] [cursor=pointer]:
+            - img [ref=e510]
+      - generic [ref=e513]:
+        - generic [ref=e514]:
+          - text: Browse Courses
+          - list [ref=e515]:
+            - listitem [ref=e516]:
+              - link "Learn AI" [ref=e517] [cursor=pointer]:
+                - /url: https://www.edx.org/learn/artificial-intelligence
+            - listitem [ref=e518]:
+              - link "Learn ChatGPT" [ref=e519] [cursor=pointer]:
+                - /url: https://www.edx.org/learn/chatgpt
+            - listitem [ref=e520]:
+              - link "Learn Spanish" [ref=e521] [cursor=pointer]:
+                - /url: https://www.edx.org/learn/spanish
+            - listitem [ref=e522]:
+              - link "Learn Python" [ref=e523] [cursor=pointer]:
+                - /url: https://www.edx.org/learn/python
+            - listitem [ref=e524]:
+              - link "Learn Excel" [ref=e525] [cursor=pointer]:
+                - /url: https://www.edx.org/learn/excel
+            - listitem [ref=e526]:
+              - link "Learn Software Engineering" [ref=e527] [cursor=pointer]:
+                - /url: https://www.edx.org/learn/software-engineering
+            - listitem [ref=e528]:
+              - link "Learn Blockchain" [ref=e529] [cursor=pointer]:
+                - /url: https://www.edx.org/learn/blockchain
+            - listitem [ref=e530]:
+              - link "Learn Computer Programming" [ref=e531] [cursor=pointer]:
+                - /url: https://www.edx.org/learn/computer-programming
+            - listitem [ref=e532]:
+              - link "Learn Economics" [ref=e533] [cursor=pointer]:
+                - /url: https://www.edx.org/learn/economics
+            - listitem [ref=e534]:
+              - link "Learn Architecture" [ref=e535] [cursor=pointer]:
+                - /url: https://www.edx.org/learn/architecture
+            - listitem [ref=e536]:
+              - link "Learn Project Management" [ref=e537] [cursor=pointer]:
+                - /url: https://www.edx.org/learn/project-management
+            - listitem [ref=e538]:
+              - link "Learn Business Administration" [ref=e539] [cursor=pointer]:
+                - /url: https://www.edx.org/learn/business-administration
+          - link "see more Courses" [ref=e541] [cursor=pointer]:
+            - /url: https://www.edx.org/learn
+        - generic [ref=e542]:
+          - text: Step-by-step guides
+          - list [ref=e543]:
+            - listitem [ref=e544]:
+              - link "Become a Cybersecurity Analyst" [ref=e545] [cursor=pointer]:
+                - /url: https://www.edx.org/become/how-to-become-a-cybersecurity-analyst
+            - listitem [ref=e546]:
+              - link "Become a Data Scientist" [ref=e547] [cursor=pointer]:
+                - /url: https://www.edx.org/become/how-to-become-a-data-scientist
+            - listitem [ref=e548]:
+              - link "Become a Social Media Manager" [ref=e549] [cursor=pointer]:
+                - /url: https://www.edx.org/become/how-to-become-a-social-media-manager
+            - listitem [ref=e550]:
+              - link "Become a Software Developer" [ref=e551] [cursor=pointer]:
+                - /url: https://www.edx.org/become/how-to-become-a-software-developer
+            - listitem [ref=e552]:
+              - link "Become a Software Engineer" [ref=e553] [cursor=pointer]:
+                - /url: https://www.edx.org/become/how-to-become-a-software-engineer
+          - link "see more Guides" [ref=e555] [cursor=pointer]:
+            - /url: https://www.edx.org/become
+        - generic [ref=e556]:
+          - text: Complete your bachelor's online
+          - list [ref=e557]:
+            - listitem [ref=e558]:
+              - link "Bachelor's in Business" [ref=e559] [cursor=pointer]:
+                - /url: https://www.edx.org/bachelors/business
+            - listitem [ref=e560]:
+              - link "Bachelor's in Computer Science / Data Science" [ref=e561] [cursor=pointer]:
+                - /url: https://www.edx.org/bachelors/computer-data-sciences
+            - listitem [ref=e562]:
+              - link "Bachelor's in Health and Nursing" [ref=e563] [cursor=pointer]:
+                - /url: https://www.edx.org/bachelors/health-social-services
+            - listitem [ref=e564]:
+              - link "Bachelor's in Accounting" [ref=e565] [cursor=pointer]:
+                - /url: https://www.edx.org/bachelors/online-accounting-bachelor-degree
+            - listitem [ref=e566]:
+              - link "Bachelor's in Finance" [ref=e567] [cursor=pointer]:
+                - /url: https://www.edx.org/bachelors/online-bachelors-degree-finance
+            - listitem [ref=e568]:
+              - link "Bachelor's in Psychology" [ref=e569] [cursor=pointer]:
+                - /url: https://www.edx.org/bachelors/psychology
+            - listitem [ref=e570]:
+              - link "Bachelor's in Public Health" [ref=e571] [cursor=pointer]:
+                - /url: https://www.edx.org/bachelors/bachelors-in-public-health-online
+            - listitem [ref=e572]:
+              - link "Bachelor's in Social Work" [ref=e573] [cursor=pointer]:
+                - /url: https://www.edx.org/bachelors/social-work-bsw
+          - link "see more Undergraduate Degrees" [ref=e575] [cursor=pointer]:
+            - /url: https://www.edx.org/bachelors
+        - generic [ref=e576]:
+          - text: Earn your online graduate degree
+          - list [ref=e577]:
+            - listitem [ref=e578]:
+              - link "Master's in Business Administration" [ref=e579] [cursor=pointer]:
+                - /url: https://www.edx.org/masters/online-mba
+            - listitem [ref=e580]:
+              - link "Master's in Public Health" [ref=e581] [cursor=pointer]:
+                - /url: https://www.edx.org/masters/masters-in-public-health-online
+            - listitem [ref=e582]:
+              - link "Master's in Social Work" [ref=e583] [cursor=pointer]:
+                - /url: https://www.edx.org/masters/online-msw-programs
+            - listitem [ref=e584]:
+              - link "Master's in Nursing" [ref=e585] [cursor=pointer]:
+                - /url: https://www.edx.org/masters/online-msn-programs
+            - listitem [ref=e586]:
+              - link "Master's in Data Science" [ref=e587] [cursor=pointer]:
+                - /url: https://www.edx.org/masters/online-masters-in-data-science
+            - listitem [ref=e588]:
+              - link "Master's in Engineering" [ref=e589] [cursor=pointer]:
+                - /url: https://www.edx.org/masters/online-masters-in-engineering
+            - listitem [ref=e590]:
+              - link "Master's in Speech Pathology" [ref=e591] [cursor=pointer]:
+                - /url: https://www.edx.org/masters/online-slp-programs
+            - listitem [ref=e592]:
+              - link "Master's in Counseling" [ref=e593] [cursor=pointer]:
+                - /url: https://www.edx.org/masters/counseling
+            - listitem [ref=e594]:
+              - link "Master's in Healthcare" [ref=e595] [cursor=pointer]:
+                - /url: https://www.edx.org/masters/healthcare
+            - listitem [ref=e596]:
+              - link "Master's in Education" [ref=e597] [cursor=pointer]:
+                - /url: https://www.edx.org/masters/masters-in-education-online
+            - listitem [ref=e598]:
+              - link "Master's in AI" [ref=e599] [cursor=pointer]:
+                - /url: https://www.edx.org/masters/online-masters-in-artificial-intelligence
+            - listitem [ref=e600]:
+              - link "Master's in Computer Science" [ref=e601] [cursor=pointer]:
+                - /url: https://www.edx.org/masters/online-masters-in-computer-science
+          - generic [ref=e602]:
+            - link "see more Graduate Degrees" [ref=e603] [cursor=pointer]:
+              - /url: https://www.edx.org/masters
+            - link "see more Doctorate Degrees" [ref=e604] [cursor=pointer]:
+              - /url: https://www.edx.org/doctorate
+      - generic [ref=e606]:
+        - generic [ref=e607]:
+          - text: edx
+          - list [ref=e608]:
+            - listitem [ref=e609]:
+              - link "Partner With Us" [ref=e610] [cursor=pointer]:
+                - /url: https://business.edx.org/partner?_gl=1*4owngl*_gcl_au*Nzc1ODIwNTQ0LjE3NDY4MjI5NTY.*_ga*OTc4NDQxMDIzLjE3NTEzMTAxOTY.*_ga_D3KS4KMDT0*czE3NTI1MDM2NjEkbzUyJGcxJHQxNzUyNTAzODY5JGoyOSRsMCRoMA..
+            - listitem [ref=e611]:
+              - link "About" [ref=e612] [cursor=pointer]:
+                - /url: https://www.edx.org/about-us
+            - listitem [ref=e613]:
+              - link "edX For Business" [ref=e614] [cursor=pointer]:
+                - /url: https://business.edx.org/?_gl=1*z6vab9*_gcl_au*Nzc1ODIwNTQ0LjE3NDY4MjI5NTY.*_ga*OTc4NDQxMDIzLjE3NTEzMTAxOTY.*_ga_D3KS4KMDT0*czE3NTI1MDM2NjEkbzUyJGcxJHQxNzUyNTAzODY5JGoyOSRsMCRoMA..
+            - listitem [ref=e615]:
+              - link "Affiliates" [ref=e616] [cursor=pointer]:
+                - /url: https://www.edx.org/affiliate-program
+            - listitem [ref=e617]:
+              - link "Open edX" [ref=e618] [cursor=pointer]:
+                - /url: https://open.edx.org/?_gl=1*z6vab9*_gcl_au*Nzc1ODIwNTQ0LjE3NDY4MjI5NTY.*_ga*OTc4NDQxMDIzLjE3NTEzMTAxOTY.*_ga_D3KS4KMDT0*czE3NTI1MDM2NjEkbzUyJGcxJHQxNzUyNTAzODY5JGoyOSRsMCRoMA..
+            - listitem [ref=e619]:
+              - link "2U Advisory Council" [ref=e620] [cursor=pointer]:
+                - /url: https://www.edx.org/advisory-groups
+            - listitem [ref=e621]:
+              - link "Careers" [ref=e622] [cursor=pointer]:
+                - /url: https://www.edx.org/careers
+            - listitem [ref=e623]:
+              - link "News" [ref=e624] [cursor=pointer]:
+                - /url: https://press.edx.org/?_gl=1*ldiou9*_gcl_au*Nzc1ODIwNTQ0LjE3NDY4MjI5NTY.*_ga*OTc4NDQxMDIzLjE3NTEzMTAxOTY.*_ga_D3KS4KMDT0*czE3NTI1MDM2NjEkbzUyJGcxJHQxNzUyNTAzODY5JGoyOSRsMCRoMA..
+        - generic [ref=e625]:
+          - text: Connect
+          - list [ref=e626]:
+            - listitem [ref=e627]:
+              - link "Idea Hub" [ref=e628] [cursor=pointer]:
+                - /url: https://www.edx.org/resources
+            - listitem [ref=e629]:
+              - link "Contact Us" [ref=e630] [cursor=pointer]:
+                - /url: https://courses.edx.org/support/contact_us?_gl=1*9roxgx*_gcl_au*Nzc1ODIwNTQ0LjE3NDY4MjI5NTY.*_ga*OTc4NDQxMDIzLjE3NTEzMTAxOTY.*_ga_D3KS4KMDT0*czE3NTI1MDM2NjEkbzUyJGcxJHQxNzUyNTAzODY5JGoyOSRsMCRoMA..
+            - listitem [ref=e631]:
+              - link "Help Center" [ref=e632] [cursor=pointer]:
+                - /url: https://support.edx.org/?_gl=1*9roxgx*_gcl_au*Nzc1ODIwNTQ0LjE3NDY4MjI5NTY.*_ga*OTc4NDQxMDIzLjE3NTEzMTAxOTY.*_ga_D3KS4KMDT0*czE3NTI1MDM2NjEkbzUyJGcxJHQxNzUyNTAzODY5JGoyOSRsMCRoMA..
+            - listitem [ref=e633]:
+              - link "Security" [ref=e634] [cursor=pointer]:
+                - /url: https://www.edx.org/policy/security
+            - listitem [ref=e635]:
+              - link "Media Kit" [ref=e636] [cursor=pointer]:
+                - /url: https://www.edx.org/media-kit
+        - generic [ref=e637]:
+          - text: Legal
+          - list [ref=e638]:
+            - listitem [ref=e639]:
+              - link "Terms of Service & Honor Code" [ref=e640] [cursor=pointer]:
+                - /url: https://www.edx.org/edx-terms-service
+            - listitem [ref=e641]:
+              - link "Privacy Policy" [ref=e642] [cursor=pointer]:
+                - /url: https://www.edx.org/edx-privacy-policy
+            - listitem [ref=e643]:
+              - link "Cookie Policy" [ref=e644] [cursor=pointer]:
+                - /url: https://www.edx.org/edx-privacy-policy/cookies
+            - listitem [ref=e645]:
+              - link "Accessibility Policy" [ref=e646] [cursor=pointer]:
+                - /url: https://www.edx.org/accessibility
+            - listitem [ref=e647]:
+              - link "Trademark Policy" [ref=e648] [cursor=pointer]:
+                - /url: https://www.edx.org/trademarks
+            - listitem [ref=e649]:
+              - link "Modern Slavery Statement" [ref=e650] [cursor=pointer]:
+                - /url: https://www.edx.org/modern-slavery-statement
+            - listitem [ref=e651]:
+              - link "Sitemap" [ref=e652] [cursor=pointer]:
+                - /url: https://www.edx.org/sitemap
+            - listitem [ref=e653]:
+              - link "Your Privacy Choices" [ref=e654] [cursor=pointer]:
+                - /url: https://www.edx.org/#
+        - generic [ref=e656]:
+          - text: Choose your language
+          - generic [ref=e657]:
+            - combobox "Choose your language" [ref=e658]:
+              - option "English" [selected]
+              - option "Spanish"
+            - button "Apply" [ref=e659] [cursor=pointer]
+      - generic [ref=e660]:
+        - paragraph [ref=e661]:
+          - text: © 2026 edX LLC. All rights reserved.
+          - text: "| 深圳市恒宇博科技有限公司"
+        - generic [ref=e662]:
+          - link "Download on the App Store" [ref=e663] [cursor=pointer]:
+            - /url: https://itunes.apple.com/us/app/edx/id945480667?mt=8&external_link=true
+            - img "Download on the App Store" [ref=e664]
+          - link "Get it on Google Play" [ref=e665] [cursor=pointer]:
+            - /url: https://play.google.com/store/apps/details?id=org.edx.mobile&external_link=true
+            - img "Get it on Google Play" [ref=e666]
+  - alert [ref=e667]
+  - region "Cookie banner" [active] [ref=e668]:
+    - dialog "Privacy" [ref=e669]:
+      - generic [ref=e671]:
+        - generic [ref=e674]:
+          - text: This website uses cookies and other tracking technologies to enhance user experience and to analyze performance and traffic on our website. We also share information about your use of our site with our social media, advertising and analytics partners. If we have detected an opt-out preference signal then it will be honored.
+          - link "More information about your privacy, opens in a new tab" [ref=e675] [cursor=pointer]:
+            - /url: https://www.edx.org/edx-privacy-policy/cookies
+            - text: Cookie Policy
+        - generic [ref=e677]:
+          - button "Your Privacy Choices" [ref=e678] [cursor=pointer]
+          - button "Reject All" [ref=e679] [cursor=pointer]
+          - button "Accept Cookies" [ref=e680] [cursor=pointer]
+      - button "Close" [ref=e682] [cursor=pointer]

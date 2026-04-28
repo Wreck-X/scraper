@@ -1,0 +1,572 @@
+- table [ref=e2]:
+  - rowgroup [ref=e3]:
+    - row [ref=e4]:
+      - cell [ref=e5]:
+        - table [ref=e6]:
+          - rowgroup [ref=e7]:
+            - row [ref=e8]:
+              - cell [ref=e9]
+            - row [ref=e12]:
+              - cell [ref=e13]:
+                - img [ref=e14]
+        - generic [ref=e16]: Wednesday April 22. 2026
+        - table [ref=e17]:
+          - rowgroup [ref=e18]:
+            - row "Image" [ref=e19]:
+              - cell "Image" [ref=e20]:
+                - img "Image" [ref=e21]
+            - row "image" [ref=e22]:
+              - cell "image" [ref=e23]:
+                - img "image" [ref=e24]
+        - table [ref=e25]:
+          - rowgroup [ref=e26]:
+            - row "Home Chemistry Introduction to Chemistry Matter and Energy Atomic Structure Periodicity Nomenclature & Bonding Math of Chemical Formula Chemical Equations Stoichiometry Gas Laws Solutions Acids and Bases AP Materials AP Chemistry AP Materials ChemMatters Organic Chemistry Nuclear Chemistry AP Physics Physics Administrivia Useful Links Videotapes Copyright Warnings Textbooks Contributors Testimonials Privacy Policy NCHS Science Homework Calendar Topics Review AP Physics Physics AP Physics Staff Photograph Learning Goals Site Map Glossary MSDS (external link) Help & Support Site Map F.A.Q. Materials in Spanish Contact Us" [ref=e27]:
+              - cell "Home Chemistry Introduction to Chemistry Matter and Energy Atomic Structure Periodicity Nomenclature & Bonding Math of Chemical Formula Chemical Equations Stoichiometry Gas Laws Solutions Acids and Bases AP Materials AP Chemistry AP Materials ChemMatters Organic Chemistry Nuclear Chemistry AP Physics Physics Administrivia Useful Links Videotapes Copyright Warnings Textbooks Contributors Testimonials Privacy Policy NCHS Science Homework Calendar Topics Review AP Physics Physics AP Physics Staff Photograph Learning Goals Site Map Glossary MSDS (external link) Help & Support Site Map F.A.Q. Materials in Spanish Contact Us" [ref=e28]:
+                - table [ref=e29]:
+                  - rowgroup [ref=e30]:
+                    - row "Home Chemistry Introduction to Chemistry Matter and Energy Atomic Structure Periodicity Nomenclature & Bonding Math of Chemical Formula Chemical Equations Stoichiometry Gas Laws Solutions Acids and Bases AP Materials AP Chemistry AP Materials ChemMatters Organic Chemistry Nuclear Chemistry AP Physics Physics Administrivia Useful Links Videotapes Copyright Warnings Textbooks Contributors Testimonials Privacy Policy NCHS Science Homework Calendar Topics Review AP Physics Physics AP Physics Staff Photograph Learning Goals Site Map Glossary MSDS (external link) Help & Support Site Map F.A.Q. Materials in Spanish Contact Us" [ref=e31]:
+                      - cell "Home Chemistry Introduction to Chemistry Matter and Energy Atomic Structure Periodicity Nomenclature & Bonding Math of Chemical Formula Chemical Equations Stoichiometry Gas Laws Solutions Acids and Bases AP Materials AP Chemistry AP Materials ChemMatters Organic Chemistry Nuclear Chemistry AP Physics Physics Administrivia Useful Links Videotapes Copyright Warnings Textbooks Contributors Testimonials Privacy Policy NCHS Science Homework Calendar Topics Review AP Physics Physics AP Physics Staff Photograph Learning Goals Site Map Glossary MSDS (external link) Help & Support Site Map F.A.Q. Materials in Spanish Contact Us" [ref=e32]:
+                        - list [ref=e33]:
+                          - listitem [ref=e34]:
+                            - link "Home" [ref=e35] [cursor=pointer]:
+                              - /url: index.htm
+                          - listitem [ref=e36]:
+                            - link "Chemistry" [ref=e37] [cursor=pointer]:
+                              - /url: chemistry.htm
+                            - list [ref=e38]:
+                              - listitem [ref=e39]:
+                                - link "Introduction to Chemistry" [ref=e40] [cursor=pointer]:
+                                  - /url: Introduction.htm
+                              - listitem [ref=e41]:
+                                - link "Matter and Energy" [ref=e42] [cursor=pointer]:
+                                  - /url: Matter.htm
+                              - listitem [ref=e43]:
+                                - link "Atomic Structure" [ref=e44] [cursor=pointer]:
+                                  - /url: Atom.htm
+                              - listitem [ref=e45]:
+                                - link "Periodicity" [ref=e46] [cursor=pointer]:
+                                  - /url: Periodicity.htm
+                              - listitem [ref=e47]:
+                                - link "Nomenclature & Bonding" [ref=e48] [cursor=pointer]:
+                                  - /url: Nomenclature.htm
+                              - listitem [ref=e49]:
+                                - link "Math of Chemical Formula" [ref=e50] [cursor=pointer]:
+                                  - /url: Formula.htm
+                              - listitem [ref=e51]:
+                                - link "Chemical Equations" [ref=e52] [cursor=pointer]:
+                                  - /url: Equations.htm
+                              - listitem [ref=e53]:
+                                - link "Stoichiometry" [ref=e54] [cursor=pointer]:
+                                  - /url: Stoichiometry.htm
+                              - listitem [ref=e55]:
+                                - link "Gas Laws" [ref=e56] [cursor=pointer]:
+                                  - /url: Gas.htm
+                              - listitem [ref=e57]:
+                                - link "Solutions" [ref=e58] [cursor=pointer]:
+                                  - /url: Solutions.htm
+                              - listitem [ref=e59]:
+                                - link "Acids and Bases" [ref=e60] [cursor=pointer]:
+                                  - /url: Acids.htm
+                              - listitem [ref=e61]:
+                                - link "AP Materials" [ref=e62] [cursor=pointer]:
+                                  - /url: AP Chem.htm
+                          - listitem [ref=e63]:
+                            - link "AP Chemistry" [ref=e64] [cursor=pointer]:
+                              - /url: AP Chem.htm
+                            - list [ref=e65]:
+                              - listitem [ref=e66]:
+                                - link "AP Materials" [ref=e67] [cursor=pointer]:
+                                  - /url: AP Chem.htm
+                              - listitem [ref=e68]:
+                                - link "ChemMatters" [ref=e69] [cursor=pointer]:
+                                  - /url: ChemMatters.htm
+                              - listitem [ref=e70]:
+                                - link "Organic Chemistry" [ref=e71] [cursor=pointer]:
+                                  - /url: Organic.htm
+                              - listitem [ref=e72]:
+                                - link "Nuclear Chemistry" [ref=e73] [cursor=pointer]:
+                                  - /url: Nuclear Chemistry.htm
+                              - listitem [ref=e74]:
+                                - link "AP Physics" [ref=e75] [cursor=pointer]:
+                                  - /url: AP_Physics.htm
+                              - listitem [ref=e76]:
+                                - link "Physics" [ref=e77] [cursor=pointer]:
+                                  - /url: Physics.htm
+                          - listitem [ref=e78]:
+                            - link "Administrivia" [ref=e79] [cursor=pointer]:
+                              - /url: Administrivia.htm
+                            - list [ref=e80]:
+                              - listitem [ref=e81]:
+                                - link "Useful Links" [ref=e82] [cursor=pointer]:
+                                  - /url: links.htm
+                              - listitem [ref=e83]:
+                                - link "Videotapes" [ref=e84] [cursor=pointer]:
+                                  - /url: Video Tapes.htm
+                              - listitem [ref=e85]:
+                                - link "Copyright" [ref=e86] [cursor=pointer]:
+                                  - /url: Copyright Information.htm
+                              - listitem [ref=e87]:
+                                - link "Warnings" [ref=e88] [cursor=pointer]:
+                                  - /url: Disclaimer.htm
+                              - listitem [ref=e89]:
+                                - link "Textbooks" [ref=e90] [cursor=pointer]:
+                                  - /url: Textbooks Chemistry.htm
+                              - listitem [ref=e91]:
+                                - link "Contributors" [ref=e92] [cursor=pointer]:
+                                  - /url: Contributors.htm
+                              - listitem [ref=e93]:
+                                - link "Testimonials" [ref=e94] [cursor=pointer]:
+                                  - /url: testimonials.htm
+                              - listitem [ref=e95]:
+                                - link "Privacy Policy" [ref=e96] [cursor=pointer]:
+                                  - /url: privacy.htm
+                          - listitem [ref=e97]:
+                            - link "NCHS Science" [ref=e98] [cursor=pointer]:
+                              - /url: Science Staff.htm
+                            - list [ref=e99]:
+                              - listitem [ref=e100]:
+                                - link "Homework Calendar" [ref=e101] [cursor=pointer]:
+                                  - /url: http://www.teachnlearnchem.com/cgi-bin/christjscalendar/calendar.pl
+                              - listitem [ref=e102]:
+                                - link "Topics Review" [ref=e103] [cursor=pointer]:
+                                  - /url: Rules Definitions Examples.htm
+                              - listitem [ref=e104]:
+                                - link "AP Physics" [ref=e105] [cursor=pointer]:
+                                  - /url: AP Physics.htm
+                              - listitem [ref=e106]:
+                                - link "Physics" [ref=e107] [cursor=pointer]:
+                                  - /url: Physics.htm
+                              - listitem [ref=e108]:
+                                - link "AP Physics" [ref=e109] [cursor=pointer]:
+                                  - /url: AP Physics.htm
+                              - listitem [ref=e110]:
+                                - link "Staff Photograph" [ref=e111] [cursor=pointer]:
+                                  - /url: Science Staff.htm
+                              - listitem [ref=e112]:
+                                - link "Learning Goals" [ref=e113] [cursor=pointer]:
+                                  - /url: Learning Goals.htm
+                              - listitem [ref=e114]:
+                                - link "Site Map" [ref=e115] [cursor=pointer]:
+                                  - /url: site_map.htm
+                              - listitem [ref=e116]:
+                                - link "Glossary" [ref=e117] [cursor=pointer]:
+                                  - /url: Glossary.htm
+                              - listitem [ref=e118]:
+                                - link "MSDS (external link)" [ref=e119] [cursor=pointer]:
+                                  - /url: http://www.flinnsci.com/search_MSDS.asp
+                          - listitem [ref=e120]:
+                            - link "Help & Support" [ref=e121] [cursor=pointer]:
+                              - /url: site_map.htm
+                            - list [ref=e122]:
+                              - listitem [ref=e123]:
+                                - link "Site Map" [ref=e124] [cursor=pointer]:
+                                  - /url: site_map.htm
+                              - listitem [ref=e125]:
+                                - link "F.A.Q." [ref=e126] [cursor=pointer]:
+                                  - /url: faq-home.htm
+                              - listitem [ref=e127]:
+                                - link "Materials in Spanish" [ref=e128] [cursor=pointer]:
+                                  - /url: Spanish Conversion.htm
+                              - listitem [ref=e129]:
+                                - link "Contact Us" [ref=e130] [cursor=pointer]:
+                                  - /url: contact.htm
+        - table [ref=e131]:
+          - rowgroup [ref=e132]:
+            - row [ref=e133]:
+              - cell [ref=e134]:
+                - iframe [ref=e135]:
+                  - table [ref=f3e2]:
+                    - rowgroup [ref=f3e3]:
+                      - row "Search Our Site Search NEWLY UPDATED Updated website with files now available in PDF, Word 2007 and PowerPoint 2007. Contact Us...... Home Instructional CD FREE Instructional Support CD NO LONGER available to teachers that include keys typed using equation editor. The university that paid for this is unable to support this cause anymore due to budget cuts in our state Complete Request Form......" [ref=f3e4]:
+                        - cell "Search Our Site Search NEWLY UPDATED Updated website with files now available in PDF, Word 2007 and PowerPoint 2007. Contact Us...... Home Instructional CD FREE Instructional Support CD NO LONGER available to teachers that include keys typed using equation editor. The university that paid for this is unable to support this cause anymore due to budget cuts in our state Complete Request Form......" [ref=f3e5]:
+                          - table [ref=f3e6]:
+                            - rowgroup [ref=f3e7]:
+                              - row "Search Our Site Search" [ref=f3e8]:
+                                - cell "Search Our Site Search" [ref=f3e9]:
+                                  - text: Search Our Site
+                                  - table [ref=f3e11]:
+                                    - rowgroup [ref=f3e12]:
+                                      - row "Search" [ref=f3e13]:
+                                        - cell [ref=f3e14]:
+                                          - textbox [ref=f3e15]
+                                        - cell "Search" [ref=f3e16]:
+                                          - button "Search" [ref=f3e17] [cursor=pointer]
+                          - table [ref=f3e18]:
+                            - rowgroup [ref=f3e19]:
+                              - row "NEWLY UPDATED" [ref=f3e20]:
+                                - cell "NEWLY UPDATED" [ref=f3e21]: NEWLY UPDATED
+                              - row "Updated website with files now available in PDF, Word 2007 and PowerPoint 2007. Contact Us......" [ref=f3e22]:
+                                - cell "Updated website with files now available in PDF, Word 2007 and PowerPoint 2007. Contact Us......" [ref=f3e23]:
+                                  - text: Updated website with files now available in PDF, Word 2007 and PowerPoint 2007.
+                                  - link "Contact Us......" [ref=f3e24] [cursor=pointer]:
+                                    - /url: contact.htm
+                          - img [ref=f3e26]
+                          - link "Home" [ref=f3e27] [cursor=pointer]:
+                            - /url: index.html
+                            - img "Home" [ref=f3e28]
+                          - table [ref=f3e29]:
+                            - rowgroup [ref=f3e30]:
+                              - row "Instructional CD" [ref=f3e31]:
+                                - cell "Instructional CD" [ref=f3e32]: Instructional CD
+                              - row "FREE Instructional Support CD NO LONGER available to teachers that include keys typed using equation editor. The university that paid for this is unable to support this cause anymore due to budget cuts in our state Complete Request Form......" [ref=f3e33]:
+                                - cell "FREE Instructional Support CD NO LONGER available to teachers that include keys typed using equation editor. The university that paid for this is unable to support this cause anymore due to budget cuts in our state Complete Request Form......" [ref=f3e34]:
+                                  - text: FREE Instructional Support CD NO LONGER available to teachers that include keys typed using equation editor. The university that paid for this is unable to support this cause anymore due to budget cuts in our state
+                                  - link "Complete Request Form......" [ref=f3e35] [cursor=pointer]:
+                                    - /url: contact.htm
+              - cell "image image" [ref=e136]:
+                - img "image" [ref=e138]
+                - img "image" [ref=e139]
+              - cell [ref=e140]:
+                - table [ref=e141]:
+                  - rowgroup [ref=e142]:
+                    - row [ref=e143]:
+                      - cell [ref=e144]:
+                        - text: "Acids and Bases:"
+                        - generic [ref=e145]: Lesson Plans & Lecture Outlines
+                        - text: "*"
+                        - link "Unit 12 Notes - Acids and Bases" [ref=e146] [cursor=pointer]:
+                          - /url: Outlines/u11ohnotes18f2005.docx
+                        - link "pdf" [ref=e147] [cursor=pointer]:
+                          - /url: Outlines/u11ohnotes18f2005.pdf
+                        - text: (27 pages) (
+                        - link "students" [ref=e148] [cursor=pointer]:
+                          - /url: Outlines/Student%20Notes/u11lectout.docx
+                        - text: )
+                        - link "pdf" [ref=e149] [cursor=pointer]:
+                          - /url: Outlines/Student%20Notes/u11lectout.pdf
+                        - text: "*"
+                        - link "Notes" [ref=e150] [cursor=pointer]:
+                          - /url: Acids/Word/1Notes.docx
+                        - link "pdf" [ref=e151] [cursor=pointer]:
+                          - /url: Acids/PDF/1Notes.pdf
+                        - text: "*"
+                        - link "Lesson Plans" [ref=e152] [cursor=pointer]:
+                          - /url: Acids/Word/Topics%20-%20Acid.docx
+                        - link "pdf" [ref=e153] [cursor=pointer]:
+                          - /url: Acids/PDF/Topics%20-%20Acid.pdf
+                        - text: "*"
+                        - link "V I D E O L E S S O N S" [ref=e154] [cursor=pointer]:
+                          - /url: https://www.youtube.com/playlist?list=PLSjK6b-C6O5FxaA3OIsRRVkmCob0vuE-o
+                        - separator [ref=e155]
+                        - text: PowerPoint
+                        - generic [ref=e156]:
+                          - text: "*"
+                          - link "Full PowerPoint - Acids and Bases" [ref=e157] [cursor=pointer]:
+                            - /url: Acids/PowerPoint/B5%20Acids,%20Bases,%20and%20Salts.pptx
+                        - text: (198 slides)
+                        - link "htm" [ref=e158] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Acids/Acids%20PP/B5%20Acids,%20Bases,%20and%20Salts.htm
+                        - link "1997-2003 PP" [ref=e159] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Acids/Acids%20PP/B5%20Acids,%20Bases,%20and%20Salts.ppt
+                        - text: "*"
+                        - link "Acids and Bases" [ref=e160] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Acids/Acids%20PP/Acids%20%20and%20%20Bases.ppt
+                        - text: (8 slides)
+                        - text: "*"
+                        - link "Acid Rain" [ref=e161] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Acids/Acids%20PP/Acid%20Rain.ppt
+                        - text: (61 slides)
+                        - text: "*"
+                        - link "Common Acids" [ref=e162] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Acids/Acids%20PP/Common%20Acids.ppt
+                        - text: (7 slides)
+                        - text: "*"
+                        - link "Common Bases" [ref=e163] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Acids/Acids%20PP/Common%20Bases.ppt
+                        - text: (3 slides)
+                        - text: "*"
+                        - link "Acid Base Neutralization" [ref=e164] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Acids/Acids%20PP/acid%20base%20neutralization.ppt
+                        - text: (9 slides)
+                        - text: "*"
+                        - link "Binary Hydrogen Compounds" [ref=e165] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Acids/Acids%20PP/Binary%20Hydrogen%20Compounds.ppt
+                        - text: (7 slides)
+                        - text: "*"
+                        - link "Definitions" [ref=e166] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Acids/Acids%20PP/Definitions.ppt
+                        - text: (29 slides)
+                        - text: "*"
+                        - link "pH Scale" [ref=e167] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Acids/Acids%20PP/pH%20scale.ppt
+                        - text: (5 slides)
+                        - text: "*"
+                        - link "pH" [ref=e168] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Acids/Acids%20PP/pH.ppt
+                        - text: (13 slides)
+                        - text: "*"
+                        - link "LeChatelier's Principle" [ref=e169] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Acids/Acids%20PP/LeChatelier’s%20Principle.ppt
+                        - text: (14 slides)
+                        - text: "*"
+                        - link "Maintaining Blood pH" [ref=e170] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Acids/Acids%20PP/Maintaining%20Blood%20pH.ppt
+                        - text: (4 slides)
+                        - text: "*"
+                        - link "Concentration" [ref=e171] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Acids/Acids%20PP/Concentration%20vs.ppt
+                        - text: (8 slides)
+                        - text: "*"
+                        - link "pKa" [ref=e172] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Acids/Acids%20PP/pKa.ppt
+                        - text: (16 slides)
+                        - text: "*"
+                        - link "Conjugate Acid-Base Pairs" [ref=e173] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Acids/Acids%20PP/Conjugate%20Acid-Base%20Pairs.ppt
+                        - text: (9 slides)
+                        - text: "*"
+                        - link "pH Indicators" [ref=e174] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Acids/Acids%20PP/pH%20Indicators.ppt
+                        - text: (17 slides)
+                        - text: "*"
+                        - link "Buffers" [ref=e175] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Acids/Acids%20PP/Buffers.ppt
+                        - text: (5 slides)
+                        - text: "*"
+                        - link "Titration" [ref=e176] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Acids/Acids%20PP/Titration.ppt
+                        - text: (26 slides)
+                        - text: "*"
+                        - link "Neutralization Calculations" [ref=e177] [cursor=pointer]:
+                          - /url: http://www.teachnlearnchem.com/Acids/PowerPoint/Acids Quiz Post Review.pptx
+                        - text: (6 slides)
+                        - text: "*"
+                        - link "Swimming Pool" [ref=e178] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Acids/Acids%20PP/Swimming%20Pool.ppt
+                        - text: (35 slides)
+                        - text: "*"
+                        - link "Review" [ref=e179] [cursor=pointer]:
+                          - /url: UPDATE%20WEB4-08/Acids/Acids%20PP/Review.ppt
+                        - text: (36 slides)
+                        - text: "*"
+                        - link "General" [ref=e180] [cursor=pointer]:
+                          - /url: jdbchemppts/u11.pptx
+                        - text: (46 slides)
+                        - text: "*"
+                        - link "PRINT" [ref=e181] [cursor=pointer]:
+                          - /url: Acids/PowerPoint/Acids,%20Bases,%20and%20Salts.pptx
+                        - separator [ref=e182]
+                        - generic [ref=e183]: Worksheets
+                        - text: "*"
+                        - link "Vocabulary - Acids and Bases" [ref=e184] [cursor=pointer]:
+                          - /url: Acids/Word/1vocabacidbase.docx
+                        - link "pdf" [ref=e185] [cursor=pointer]:
+                          - /url: Acids/PDF/1vocabacidbase.pdf
+                        - text: "*"
+                        - link "pH and pOH Calculations" [ref=e186] [cursor=pointer]:
+                          - /url: Acids/Word/1phpohws.docx
+                        - link "pdf" [ref=e187] [cursor=pointer]:
+                          - /url: Acids/PDF/1phpohws.pdf
+                        - text: "*"
+                        - link "Dissociation & Ionization" [ref=e188] [cursor=pointer]:
+                          - /url: Acids/diss_ionization.doc
+                        - link "pdf" [ref=e189] [cursor=pointer]:
+                          - /url: http://www.teachnlearnchem.com/diss_ionization.pdf
+                        - text: "*"
+                        - link "Neutralization" [ref=e190] [cursor=pointer]:
+                          - /url: Acids/neutralization.doc
+                        - link "pdf" [ref=e191] [cursor=pointer]:
+                          - /url: http://www.teachnlearnchem.com/neutralization.pdf
+                        - text: "*"
+                        - link "Titration" [ref=e192] [cursor=pointer]:
+                          - /url: Acids/titration.doc
+                        - link "pdf" [ref=e193] [cursor=pointer]:
+                          - /url: http://www.teachnlearnchem.com/titration.pdf
+                        - text: "*"
+                        - link "Partial Neutralization" [ref=e194] [cursor=pointer]:
+                          - /url: Acids/part_neutral.doc
+                        - link "pdf" [ref=e195] [cursor=pointer]:
+                          - /url: http://www.teachnlearnchem.com/part_neutral.pdf
+                        - text: "*"
+                        - link "Practice Problems - Answer Key" [ref=e196] [cursor=pointer]:
+                          - /url: 1Practice%20Problems.docx
+                        - link "pdf" [ref=e197] [cursor=pointer]:
+                          - /url: 1Practice%20Problems.pdf
+                        - link "Practice" [ref=e198] [cursor=pointer]:
+                          - /url: http://www.teachnlearnchem.com/Acid_Practice_Problems.docx
+                        - link "pdf" [ref=e199] [cursor=pointer]:
+                          - /url: http://www.teachnlearnchem.com/Acid_Practice_Problems.pdf
+                        - text: "*"
+                        - link "Aqueous Acids and Bases Titration" [ref=e200] [cursor=pointer]:
+                          - /url: Acids/Word/1titration.docx
+                        - link "pdf" [ref=e201] [cursor=pointer]:
+                          - /url: Acids/PDF/1titration.pdf
+                        - text: "*"
+                        - link "Weak Acid, pKa" [ref=e202] [cursor=pointer]:
+                          - /url: Acids/Word/1Lesson%20Weak%20Acid.docx
+                        - link "pdf" [ref=e203] [cursor=pointer]:
+                          - /url: Acids/PDF/1Lesson%20Weak%20Acid.pdf
+                        - text: "*"
+                        - link "Aspirin Article" [ref=e204] [cursor=pointer]:
+                          - /url: http://www.unit5.org/chemistry/Chem%20Matters%20Articles%20by%20Topic/Acids%20and%20Bases/Text%20Only%20Articles/Aspirin.pdf
+                        - link "pdf" [ref=e205] [cursor=pointer]:
+                          - /url: http://www.teachnlearnchem.com/chemmatters-feb1993-aspirin-marsella.pdf
+                        - link "questions" [ref=e206] [cursor=pointer]:
+                          - /url: Acids/Word/1aspirinart.docx
+                        - link "pdf" [ref=e207] [cursor=pointer]:
+                          - /url: Acids/PDF/1aspirinart.pdf
+                        - text: "*"
+                        - link "Textbook Ch 12 Chemical Equilibrium" [ref=e208] [cursor=pointer]:
+                          - /url: Acids/Word/1eqtextqs.docx
+                        - link "pdf" [ref=e209] [cursor=pointer]:
+                          - /url: Acids/PDF/1eqtextqs.pdf
+                        - text: "*"
+                        - 'link "Video: The Future of the Past" [ref=e210] [cursor=pointer]':
+                          - /url: Acids/Word/1futurepast.docx
+                        - link "pdf" [ref=e211] [cursor=pointer]:
+                          - /url: Acids/PDF/1futurepast.pdf
+                        - text: "*"
+                        - link "Ch 15 Modern Chemistry textbook questions" [ref=e212] [cursor=pointer]:
+                          - /url: Acids/Word/abtextqs[1].docx
+                        - link "pdf" [ref=e213] [cursor=pointer]:
+                          - /url: Acids/PDF/abtextqs[1].pdf
+                        - text: "*"
+                        - link "Textbook Questions" [ref=e214] [cursor=pointer]:
+                          - /url: NEW%20Text%20Questions/u11tqs_0910.docx
+                        - link "pdf" [ref=e215] [cursor=pointer]:
+                          - /url: NEW%20Text%20Questions/u11tqs_0910.pdf
+                        - separator [ref=e216]
+                        - text: Demonstrations
+                        - link "Acid Rain in a Bag" [ref=e217] [cursor=pointer]:
+                          - /url: http://www.unit5.org/chemistry/christjs/555_topic_index_demonstration_acidrain.htm
+                        - link "Disappearing Ink" [ref=e218] [cursor=pointer]:
+                          - /url: http://www.unit5.org/chemistry/christjs/555_topic_index_demonstration_disappearingink.htm
+                        - text: Goldenrod Message
+                        - text: Hydrolysis of Salts - Acidic, Basic, or Neutral?
+                        - text: Nitrogen Oxides and Acid Rain
+                        - text: Pour a Rainbow
+                        - text: Two-cent colorful demo
+                        - text: Upset Tummy? MOM to the Rescue!
+                        - text: Water to Grape juice to Milk
+                        - text: Safe Swimming with Sodium
+                        - separator [ref=e219]
+                        - generic [ref=e220]: Labs
+                        - text: Labs should be done under teacher supervision and all safety
+                        - text: issues should be addressed before beginning the lab.
+                        - text: "*"
+                        - link "Synthesis of Aspirin Lab" [ref=e221] [cursor=pointer]:
+                          - /url: http://science.csustan.edu/claudia/1002/aspirin.htm
+                        - text: (external link)
+                        - text: "*"
+                        - link "Reaction of Magnesium with Hydrochloric Acid" [ref=e222] [cursor=pointer]:
+                          - /url: Gas/Word/7mghcllab.docx
+                        - link "pdf" [ref=e223] [cursor=pointer]:
+                          - /url: Gas/PDF/7mghcllab.pdf
+                        - text: "*"
+                        - link "The Neutralizing Ability of an Antacid Tablet Lab" [ref=e224] [cursor=pointer]:
+                          - /url: http://wwwchem.csustan.edu/chem1002/antacid.htm
+                        - text: (external link)
+                        - text: "*"
+                        - link "Acid Rain Experiment" [ref=e225] [cursor=pointer]:
+                          - /url: Acids/Word/1Acid%20Rain.docx
+                        - link "pdf" [ref=e226] [cursor=pointer]:
+                          - /url: Acids/PDF/1Acid%20Rain.pdf
+                        - text: Dilution 10x activity
+                        - link "Part 2" [ref=e227] [cursor=pointer]:
+                          - /url: http://www.unit5.org/chemistry/christjs/Acid-Base%20Lab--Part%202.doc
+                        - link "Hydrangea" [ref=e228] [cursor=pointer]:
+                          - /url: Hydrangea.htm
+                        - link "AP Titration Simulation" [ref=e229] [cursor=pointer]:
+                          - /url: AP Chem/AP_Titration.pptx
+                        - separator [ref=e230]
+                        - text: Topics Review
+                        - text: Get a refresher on topics we use throughout the semester.
+                        - text: "*"
+                        - link "Common Acids and Bases" [ref=e231] [cursor=pointer]:
+                          - /url: Common%20Acids%20and%20Bases.htm
+                        - text: "*"
+                        - link "Acid Base Introduction Video" [ref=e232] [cursor=pointer]:
+                          - /url: https://youtu.be/c9WiduMMUAc?t=1m12s
+                        - text: "*"
+                        - link "Acid Base Definitions Video" [ref=e233] [cursor=pointer]:
+                          - /url: https://youtu.be/52zTbfLFbtk
+                        - text: "*"
+                        - link "Acids and Bases Dissociation Video" [ref=e234] [cursor=pointer]:
+                          - /url: https://youtu.be/52zTbfLFbtk
+                        - text: "*"
+                        - link "Acid Rain Video" [ref=e235] [cursor=pointer]:
+                          - /url: https://youtu.be/o9-dwDraNg8?t=20s
+                        - text: "*"
+                        - link "Common Acids and Bases Video" [ref=e236] [cursor=pointer]:
+                          - /url: https://youtu.be/dQYfZT5WNUA?t=11s
+                        - text: "*"
+                        - link "pH Scale and pH Calculations Video" [ref=e237] [cursor=pointer]:
+                          - /url: https://youtu.be/o6rRlyMbvbM
+                        - text: "*"
+                        - link "Titration Background Video" [ref=e238] [cursor=pointer]:
+                          - /url: https://youtu.be/wX7i_URO97M
+                        - text: "*"
+                        - link "Acid Base Indicators Video" [ref=e239] [cursor=pointer]:
+                          - /url: https://youtu.be/Kdo_qy0ueiY?t=10s
+                        - text: "*"
+                        - link "Titration Calculations Video" [ref=e240] [cursor=pointer]:
+                          - /url: https://youtu.be/W9UZ4eVamRY?t=5s
+                        - text: "*"
+                        - link "LeChatellier's Principle Video" [ref=e241] [cursor=pointer]:
+                          - /url: https://youtu.be/PWBb0yXyrtM?t=3s
+                        - text: "*"
+                        - link "Conjugate Acid Base Pairs Video" [ref=e242] [cursor=pointer]:
+                          - /url: https://youtu.be/GJfICG70B_8
+                        - text: "*"
+                        - link "Weak Acid Ka Calculations Video" [ref=e243] [cursor=pointer]:
+                          - /url: https://youtu.be/2I8-_OSwuJk?t=10s
+                        - text: "*"
+                        - link "Acid Base Review Day Video" [ref=e244] [cursor=pointer]:
+                          - /url: https://youtu.be/N_j8ZwW5vSg?t=10s
+                        - text: "*"
+                        - link "Acid Base \"Post Quiz\" Review of Titration & Neutralization video" [ref=e245] [cursor=pointer]:
+                          - /url: https://youtu.be/3_iJHPA7OYI
+                        - text: "*"
+                        - link "How are strong vs weak different from dilute vs concentrated" [ref=e246] [cursor=pointer]:
+                          - /url: https://youtu.be/o6rRlyMbvbM?t=20s
+                        - text: "*"
+                        - link "Acids and Bases pH Calculations Video" [ref=e247] [cursor=pointer]:
+                          - /url: http://www.teachnlearnchem.com/VIDEO/AcidBase/Acids.mp4
+                        - paragraph [ref=e248]:
+                          - generic [ref=e249]: Last modified 01/24/2021 23:37:30
+                        - link "Contact us for more info" [ref=e250] [cursor=pointer]:
+                          - /url: contact.htm
+                        - img "image" [ref=e251]
+                      - cell "image" [ref=e252]:
+                        - img "image" [ref=e253]
+                      - cell "Welcome Back Drop us a line" [ref=e254]:
+                        - img [ref=e255]
+                        - table [ref=e256]:
+                          - rowgroup [ref=e257]:
+                            - row "Welcome Back Drop us a line" [ref=e258]:
+                              - cell "Welcome Back Drop us a line" [ref=e259]:
+                                - group "Welcome Back" [ref=e260]:
+                                  - generic [ref=e261]: Welcome Back
+                                  - text: Welcome back to school. Chemistry will be both exciting and pHun!
+                                  - link "A Guide for Success..." [ref=e262] [cursor=pointer]:
+                                    - /url: Intro/PDF/2understand.pdf
+                                - link [ref=e264] [cursor=pointer]:
+                                  - /url: index.html
+                                  - img [ref=e265]
+                                - group "Drop us a line" [ref=e266]:
+                                  - generic [ref=e267]: Drop us a line
+                                  - text: Please e-mail me with your comments about my new site.
+                                  - link "Contact Us..." [ref=e268] [cursor=pointer]:
+                                    - /url: contact.htm
+    - row "image" [ref=e269]:
+      - cell "image" [ref=e270]:
+        - table [ref=e271]:
+          - rowgroup [ref=e272]:
+            - row "image" [ref=e273]:
+              - cell "image" [ref=e274]:
+                - img "image" [ref=e275]
+    - row "©Copyright 2009 NCHS Science All Rights Reserved For more information feel free to Contact Us" [ref=e276]:
+      - cell "©Copyright 2009 NCHS Science All Rights Reserved For more information feel free to Contact Us" [ref=e277]:
+        - table [ref=e278]:
+          - rowgroup [ref=e279]:
+            - row "©Copyright 2009 NCHS Science All Rights Reserved For more information feel free to Contact Us" [ref=e280]:
+              - cell "©Copyright 2009 NCHS Science All Rights Reserved For more information feel free to Contact Us" [ref=e281]:
+                - generic [ref=e282]:
+                  - text: ©Copyright 2009
+                  - link "NCHS Science" [ref=e283] [cursor=pointer]:
+                    - /url: index.html
+                  - text: All Rights Reserved
+                  - text: For more information feel free to
+                  - link "Contact Us" [ref=e284] [cursor=pointer]:
+                    - /url: contact.htm
+              - cell [ref=e285]

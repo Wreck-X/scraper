@@ -1,0 +1,564 @@
+- generic [active] [ref=e1]:
+  - alert [ref=e2]:
+    - paragraph [ref=e3]:
+      - text: This is CS50x 2024, an older version of the course. See
+      - link "cs50.harvard.edu/x/2025" [ref=e4] [cursor=pointer]:
+        - /url: https://cs50.harvard.edu/x/2025
+      - text: for the latest!
+  - generic [ref=e6]:
+    - complementary [ref=e7]:
+      - generic [ref=e8]:
+        - heading "This is CS50" [level=1] [ref=e9]:
+          - link "This is CS50" [ref=e10] [cursor=pointer]:
+            - /url: ../../..
+        - heading "CS50’s Introduction to Computer Science" [level=2] [ref=e11]
+        - paragraph [ref=e12]: OpenCourseWare
+        - paragraph [ref=e13]:
+          - link "Donate" [ref=e14] [cursor=pointer]:
+            - /url: https://cs50.harvard.edu/donate
+            - text: Donate
+            - generic [ref=e15]: 
+        - paragraph [ref=e16]:
+          - link "David J. Malan" [ref=e17] [cursor=pointer]:
+            - /url: https://cs.harvard.edu/malan/
+          - link "malan@harvard.edu" [ref=e18] [cursor=pointer]:
+            - /url: mailto:malan@harvard.edu
+          - link "Facebook" [ref=e19] [cursor=pointer]:
+            - /url: https://www.facebook.com/dmalan
+            - generic [ref=e20]: 
+            - generic [ref=e21]: Facebook
+          - link "GitHub" [ref=e22] [cursor=pointer]:
+            - /url: https://github.com/dmalan
+            - generic [ref=e23]: 
+            - generic [ref=e24]: GitHub
+          - link "Instagram" [ref=e25] [cursor=pointer]:
+            - /url: https://www.instagram.com/davidjmalan/
+            - generic [ref=e26]: 
+            - generic [ref=e27]: Instagram
+          - link "LinkedIn" [ref=e28] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/malan/
+            - generic [ref=e29]: 
+            - generic [ref=e30]: LinkedIn
+          - link "Reddit" [ref=e31] [cursor=pointer]:
+            - /url: https://www.reddit.com/user/davidjmalan
+            - generic [ref=e32]: 
+            - generic [ref=e33]: Reddit
+          - link "Threads" [ref=e34] [cursor=pointer]:
+            - /url: https://www.threads.net/@davidjmalan
+            - generic [ref=e35]: 
+            - generic [ref=e36]: Threads
+          - link "Twitter" [ref=e37] [cursor=pointer]:
+            - /url: https://twitter.com/davidjmalan
+            - generic [ref=e38]: 
+            - generic [ref=e39]: Twitter
+      - navigation [ref=e40]:
+        - separator [ref=e41]
+        - list [ref=e42]:
+          - listitem [ref=e43]:
+            - generic [ref=e45]: 
+            - link " CS50x Puzzle Day 2025" [ref=e46] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/x/puzzles/
+              - generic [ref=e47]: 
+              - text: CS50x Puzzle Day 2025
+          - listitem [ref=e48]:
+            - generic [ref=e50]: 
+            - link " Zoom Meetings new" [ref=e51] [cursor=pointer]:
+              - /url: ../../../zoom/
+              - generic [ref=e52]: 
+              - text: Zoom Meetings
+              - generic [ref=e53]: new
+        - separator [ref=e54]
+        - list [ref=e55]:
+          - listitem [ref=e56]:
+            - generic [ref=e58]: 
+            - link " CS50.ai" [ref=e59] [cursor=pointer]:
+              - /url: https://cs50.ai/
+              - generic [ref=e60]: 
+              - text: CS50.ai
+          - listitem [ref=e61]:
+            - generic [ref=e63]: 
+            - link " Ed Discussion" [ref=e64] [cursor=pointer]:
+              - /url: https://cs50.edx.org/ed
+              - generic [ref=e65]: 
+              - text: Ed Discussion
+            - text: for Q&A
+          - listitem [ref=e66]:
+            - generic [ref=e68]: 
+            - link " Visual Studio Code" [ref=e69] [cursor=pointer]:
+              - /url: https://cs50.dev/
+              - generic [ref=e70]: 
+              - text: Visual Studio Code
+        - separator [ref=e71]
+        - list [ref=e72]:
+          - listitem [ref=e73]:
+            - generic [ref=e75]: 
+            - link "CS50 Educator Workshop" [ref=e76] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/workshop/
+          - listitem [ref=e77]:
+            - generic [ref=e79]: 
+            - link "CS50x Puzzle Day 2024" [ref=e80] [cursor=pointer]:
+              - /url: ../../../puzzles/
+          - listitem [ref=e81]:
+            - generic [ref=e83]: 
+            - link "Gallery of Final Projects" [ref=e84] [cursor=pointer]:
+              - /url: ../../../gallery/
+              - text: Gallery of Final Projects
+              - img [ref=e86]
+          - listitem [ref=e87]:
+            - generic [ref=e89]: 
+            - link "What’s new for 2024?" [ref=e90] [cursor=pointer]:
+              - /url: ../../../new/
+        - separator [ref=e91]
+        - list [ref=e92]:
+          - listitem [ref=e93]:
+            - generic [ref=e95]: 
+            - link "Week 0" [ref=e96] [cursor=pointer]:
+              - /url: ../../../weeks/0/
+            - text: Scratch
+          - listitem [ref=e97]:
+            - generic [ref=e99]: 
+            - link "Week 1" [ref=e100] [cursor=pointer]:
+              - /url: ../../../weeks/1/
+            - text: C
+          - listitem [ref=e101]:
+            - generic [ref=e103]: 
+            - link "Week 2" [ref=e104] [cursor=pointer]:
+              - /url: ../../../weeks/2/
+            - text: Arrays
+          - listitem [ref=e105]:
+            - generic [ref=e107]: 
+            - link "Week 3" [ref=e108] [cursor=pointer]:
+              - /url: ../../../weeks/3/
+            - text: Algorithms
+          - listitem [ref=e109]:
+            - generic [ref=e111]: 
+            - link "Week 4" [ref=e112] [cursor=pointer]:
+              - /url: ../../../weeks/4/
+            - text: Memory
+          - listitem [ref=e113]:
+            - generic [ref=e115]: 
+            - link "Week 5" [ref=e116] [cursor=pointer]:
+              - /url: ../../../weeks/5/
+            - text: Data Structures
+          - listitem [ref=e117]:
+            - generic [ref=e119]: 
+            - link "Week 6" [ref=e120] [cursor=pointer]:
+              - /url: ../../../weeks/6/
+            - text: Python
+          - listitem [ref=e121]:
+            - generic [ref=e123]: 
+            - link "Week 6.5" [ref=e124] [cursor=pointer]:
+              - /url: ../../../weeks/ai/
+            - text: Artificial Intelligence
+          - listitem [ref=e125]:
+            - generic [ref=e127]: 
+            - link "Week 7" [ref=e128] [cursor=pointer]:
+              - /url: ../../../weeks/7/
+            - text: SQL
+          - listitem [ref=e129]:
+            - generic [ref=e131]: 
+            - link "Week 8" [ref=e132] [cursor=pointer]:
+              - /url: ../../../weeks/8/
+            - text: HTML, CSS, JavaScript
+          - listitem [ref=e133]:
+            - generic [ref=e135]: 
+            - link "Week 9" [ref=e136] [cursor=pointer]:
+              - /url: ../../../weeks/9/
+            - text: Flask
+          - listitem [ref=e137]:
+            - generic [ref=e139]: 
+            - link "Week 10" [ref=e140] [cursor=pointer]:
+              - /url: ../../../weeks/10/
+            - text: Cybersecurity
+        - list [ref=e141]:
+          - listitem [ref=e142]:
+            - generic [ref=e144]: 
+            - link " Additional Practice" [ref=e145] [cursor=pointer]:
+              - /url: ../../../practice/
+              - generic [ref=e146]: 
+              - text: Additional Practice
+        - separator [ref=e147]
+        - list [ref=e148]:
+          - listitem [ref=e149]:
+            - generic [ref=e151]: 
+            - link "Final Project" [ref=e152] [cursor=pointer]:
+              - /url: ../../../project/
+          - listitem [ref=e153]:
+            - generic [ref=e155]: 
+            - link "Gallery of Final Projects" [ref=e156] [cursor=pointer]:
+              - /url: ../../../gallery/
+              - text: Gallery of Final Projects
+              - img [ref=e158]
+          - listitem [ref=e159]:
+            - generic [ref=e161]: 
+            - link "Seminars" [ref=e162] [cursor=pointer]:
+              - /url: ../../../seminars/
+          - listitem:
+            - generic [ref=e164]: 
+        - separator [ref=e165]
+        - list [ref=e166]:
+          - listitem [ref=e167]:
+            - generic [ref=e169]: 
+            - link "Academic Honesty" [ref=e170] [cursor=pointer]:
+              - /url: ../../../honesty/
+          - listitem [ref=e171]:
+            - generic [ref=e173]: 
+            - link "CS50 Certificate" [ref=e174] [cursor=pointer]:
+              - /url: ../../../certificate/
+          - listitem [ref=e175]:
+            - generic [ref=e177]: 
+            - link "FAQs" [ref=e178] [cursor=pointer]:
+              - /url: ../../../faqs/
+          - listitem [ref=e179]:
+            - generic [ref=e181]: 
+            - link "Gradebook" [ref=e182] [cursor=pointer]:
+              - /url: https://cs50.me/cs50x
+          - listitem [ref=e183]:
+            - generic [ref=e185]: 
+            - link "Staff" [ref=e186] [cursor=pointer]:
+              - /url: ../../../staff/
+          - listitem [ref=e187]:
+            - generic [ref=e189]: 
+            - link "Syllabus" [ref=e190] [cursor=pointer]:
+              - /url: ../../../syllabus/
+        - separator [ref=e191]
+        - list [ref=e192]:
+          - listitem [ref=e193]:
+            - generic [ref=e195]: 
+            - link "Apple TV" [ref=e196] [cursor=pointer]:
+              - /url: https://apps.apple.com/us/app/cs50/id1631064453
+          - listitem [ref=e197]:
+            - generic [ref=e199]: 
+            - link "edX" [ref=e200] [cursor=pointer]:
+              - /url: https://cs50.edx.org/
+          - listitem [ref=e201]:
+            - generic [ref=e203]: 
+            - link "Google TV" [ref=e204] [cursor=pointer]:
+              - /url: https://play.google.com/store/apps/details?id=edu.harvard.cs50.googletv
+          - listitem [ref=e205]:
+            - generic [ref=e207]: 
+            - link "Harvard Extension School" [ref=e208] [cursor=pointer]:
+              - /url: https://web.dce.harvard.edu/extension/csci/e/50
+          - listitem:
+            - generic [ref=e210]: 
+          - listitem [ref=e211]:
+            - generic [ref=e213]: 
+            - link "Harvard Summer School" [ref=e214] [cursor=pointer]:
+              - /url: https://web.dce.harvard.edu/summer/csci/s/50
+          - listitem [ref=e215]:
+            - generic [ref=e217]: 
+            - link "Roku new" [ref=e218] [cursor=pointer]:
+              - /url: http://channelstore.roku.com/details/e338f60adfb133abc19eac2da9e5c505:40cee2a1909355bc4496086c8fa4a86f/cs50
+              - text: Roku
+              - generic [ref=e219]: new
+          - listitem [ref=e220]:
+            - generic [ref=e222]: 
+            - link "YouTube" [ref=e223] [cursor=pointer]:
+              - /url: https://www.youtube.com/playlist?list=PLhQjrBD2T381WAHyx1pq-sBfykqMBI7V4
+        - separator [ref=e224]
+        - list [ref=e225]:
+          - listitem [ref=e226]:
+            - generic [ref=e228]: 
+            - link "Manual Pages" [ref=e229] [cursor=pointer]:
+              - /url: https://man.cs50.io/
+          - listitem [ref=e230]:
+            - generic [ref=e232]: 
+            - link "Style Guide" [ref=e233] [cursor=pointer]:
+              - /url: https://cs50.readthedocs.io/style/c/
+        - separator [ref=e234]
+        - list [ref=e235]:
+          - listitem [ref=e236]:
+            - generic [ref=e238]: 
+            - link "Status Page" [ref=e239] [cursor=pointer]:
+              - /url: https://cs50.statuspage.io/
+        - separator [ref=e240]
+        - list [ref=e241]:
+          - listitem [ref=e242]:
+            - generic [ref=e244]: 
+            - link "Communities" [ref=e245] [cursor=pointer]:
+              - /url: ../../../communities/
+              - strong [ref=e246]: Communities
+          - listitem [ref=e247]:
+            - generic [ref=e249]: 
+            - link "Bluesky" [ref=e250] [cursor=pointer]:
+              - /url: https://bsky.app/profile/cs50.harvard.edu
+          - listitem [ref=e251]:
+            - generic [ref=e253]: 
+            - link "Clubhouse" [ref=e254] [cursor=pointer]:
+              - /url: https://www.clubhouse.com/club/cs50
+          - listitem [ref=e255]:
+            - generic [ref=e257]: 
+            - link "Discord" [ref=e258] [cursor=pointer]:
+              - /url: https://discord.gg/cs50
+            - generic [ref=e259]: Q&A
+          - listitem [ref=e260]:
+            - generic [ref=e262]: 
+            - link "Ed" [ref=e263] [cursor=pointer]:
+              - /url: https://cs50.edx.org/ed
+            - generic [ref=e264]: Q&A
+          - listitem [ref=e265]:
+            - generic [ref=e267]: 
+            - link "Facebook Group" [ref=e268] [cursor=pointer]:
+              - /url: https://www.facebook.com/groups/cs50/
+            - generic [ref=e269]: Q&A
+          - listitem [ref=e270]:
+            - generic [ref=e272]: 
+            - link "Facebook Page" [ref=e273] [cursor=pointer]:
+              - /url: https://www.facebook.com/cs50/
+          - listitem [ref=e274]:
+            - generic [ref=e276]: 
+            - link "GitHub" [ref=e277] [cursor=pointer]:
+              - /url: https://github.com/cs50
+          - listitem [ref=e278]:
+            - generic [ref=e280]: 
+            - link "Gitter" [ref=e281] [cursor=pointer]:
+              - /url: https://gitter.im/cs50/x
+            - generic [ref=e282]: Q&A
+          - listitem [ref=e283]:
+            - generic [ref=e285]: 
+            - link "Instagram" [ref=e286] [cursor=pointer]:
+              - /url: https://instagram.com/cs50
+          - listitem [ref=e287]:
+            - generic [ref=e289]: 
+            - link "LinkedIn Group" [ref=e290] [cursor=pointer]:
+              - /url: https://www.linkedin.com/groups/7437240/
+          - listitem [ref=e291]:
+            - generic [ref=e293]: 
+            - link "LinkedIn Page" [ref=e294] [cursor=pointer]:
+              - /url: https://www.linkedin.com/school/CS50/
+          - listitem [ref=e295]:
+            - generic [ref=e297]: 
+            - link "Medium" [ref=e298] [cursor=pointer]:
+              - /url: https://cs50.medium.com/
+          - listitem [ref=e299]:
+            - generic [ref=e301]: 
+            - link "Quora" [ref=e302] [cursor=pointer]:
+              - /url: https://www.quora.com/topic/CS50
+          - listitem [ref=e303]:
+            - generic [ref=e305]: 
+            - link "Reddit" [ref=e306] [cursor=pointer]:
+              - /url: https://www.reddit.com/r/cs50/
+            - generic [ref=e307]: Q&A
+          - listitem [ref=e308]:
+            - generic [ref=e310]: 
+            - link "Slack" [ref=e311] [cursor=pointer]:
+              - /url: https://cs50.edx.org/slack
+            - generic [ref=e312]: Q&A
+          - listitem [ref=e313]:
+            - generic [ref=e315]: 
+            - link "Snapchat" [ref=e316] [cursor=pointer]:
+              - /url: https://www.snapchat.com/add/cs50
+          - listitem [ref=e317]:
+            - generic [ref=e319]: 
+            - link "SoundCloud" [ref=e320] [cursor=pointer]:
+              - /url: https://soundcloud.com/cs50
+          - listitem [ref=e321]:
+            - generic [ref=e323]: 
+            - link "Stack Exchange" [ref=e324] [cursor=pointer]:
+              - /url: https://cs50.stackexchange.com/
+            - generic [ref=e325]: Q&A
+          - listitem [ref=e326]:
+            - generic [ref=e328]: 
+            - link "Telegram" [ref=e329] [cursor=pointer]:
+              - /url: https://t.me/cs50x
+          - listitem [ref=e330]:
+            - generic [ref=e332]: 
+            - link "TikTok" [ref=e333] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@cs50
+          - listitem [ref=e334]:
+            - generic [ref=e336]: 
+            - link "Threads" [ref=e337] [cursor=pointer]:
+              - /url: https://www.threads.net/@cs50
+          - listitem [ref=e338]:
+            - generic [ref=e340]: 
+            - link "X Account" [ref=e341] [cursor=pointer]:
+              - /url: https://x.com/cs50
+          - listitem [ref=e342]:
+            - generic [ref=e344]: 
+            - link "X Community" [ref=e345] [cursor=pointer]:
+              - /url: https://x.com/i/communities/1722308663522594923
+          - listitem [ref=e346]:
+            - generic [ref=e348]: 
+            - link "YouTube" [ref=e349] [cursor=pointer]:
+              - /url: http://www.youtube.com/subscription_center?add_user=cs50tv
+        - separator [ref=e350]
+        - list [ref=e351]:
+          - listitem [ref=e352]:
+            - generic [ref=e354]: 
+            - link "Courses" [ref=e355] [cursor=pointer]:
+              - /url: ../../../courses/
+              - strong [ref=e356]: Courses
+          - listitem [ref=e357]:
+            - generic [ref=e359]: 
+            - link "CS50x" [ref=e360] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/x
+          - listitem [ref=e361]:
+            - generic [ref=e363]: 
+            - link "CS50 AI" [ref=e364] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/ai
+          - listitem [ref=e365]:
+            - generic [ref=e367]: 
+            - link "CS50 Business" [ref=e368] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/business
+          - listitem [ref=e369]:
+            - generic [ref=e371]: 
+            - link "CS50 Cybersecurity" [ref=e372] [cursor=pointer]:
+              - /url: https://cs50.harvard.edu/cybersecurity
+          - listitem [ref=e373]:
+            - generic [ref=e375]: 
+            - link "CS50 for Lawyers" [ref=e376] [cursor=pointer]:
+              - /url: http://cs50.harvard.edu/law
+          - listitem [ref=e377]:
+            - generic [ref=e379]: 
+            - link "CS50 Python" [ref=e380] [cursor=pointer]:
+              - /url: http://cs50.harvard.edu/python
+          - listitem [ref=e381]:
+            - generic [ref=e383]: 
+            - link "CS50 R" [ref=e384] [cursor=pointer]:
+              - /url: http://cs50.harvard.edu/r
+          - listitem [ref=e385]:
+            - generic [ref=e387]: 
+            - link "CS50 Scratch" [ref=e388] [cursor=pointer]:
+              - /url: http://cs50.harvard.edu/scratch
+          - listitem [ref=e389]:
+            - generic [ref=e391]: 
+            - link "CS50 SQL" [ref=e392] [cursor=pointer]:
+              - /url: http://cs50.harvard.edu/sql
+          - listitem [ref=e393]:
+            - generic [ref=e395]: 
+            - link "CS50 Web" [ref=e396] [cursor=pointer]:
+              - /url: http://cs50.harvard.edu/web
+        - separator [ref=e397]
+        - paragraph [ref=e398]:
+          - link "Harvard Shop" [ref=e399] [cursor=pointer]:
+            - /url: https://cs50.harvardshop.com/
+            - img "Harvard Shop" [ref=e400]
+        - separator [ref=e401]
+        - paragraph [ref=e402]:
+          - link " License" [ref=e403] [cursor=pointer]:
+            - /url: ../../../license/
+            - generic [ref=e404]: 
+            - text: License
+    - main [ref=e405]:
+      - heading "Credit" [level=1] [ref=e406]:
+        - link "Credit" [ref=e407] [cursor=pointer]:
+          - /url: "#credit"
+      - paragraph [ref=e408]:
+        - img "Person holding credit cards" [ref=e409]
+      - heading "Problem to Solve" [level=2] [ref=e410]:
+        - link "Problem to Solve" [ref=e411] [cursor=pointer]:
+          - /url: "#problem-to-solve"
+      - paragraph [ref=e412]: "A credit (or debit) card, of course, is a plastic card with which you can pay for goods and services. Printed on that card is a number that’s also stored in a database somewhere, so that when your card is used to buy something, the creditor knows whom to bill. There are a lot of people with credit cards in this world, so those numbers are pretty long: American Express uses 15-digit numbers, MasterCard uses 16-digit numbers, and Visa uses 13- and 16-digit numbers. And those are decimal numbers (0 through 9), not binary, which means, for instance, that American Express could print as many as 10^15 = 1,000,000,000,000,000 unique cards! (That’s, um, a quadrillion.)"
+      - paragraph [ref=e413]: Actually, that’s a bit of an exaggeration, because credit card numbers actually have some structure to them. All American Express numbers start with 34 or 37; most MasterCard numbers start with 51, 52, 53, 54, or 55 (they also have some other potential starting numbers which we won’t concern ourselves with for this problem); and all Visa numbers start with 4. But credit card numbers also have a “checksum” built into them, a mathematical relationship between at least one number and others. That checksum enables computers (or humans who like math) to detect typos (e.g., transpositions), if not fraudulent numbers, without having to query a database, which can be slow. Of course, a dishonest mathematician could certainly craft a fake number that nonetheless respects the mathematical constraint, so a database lookup is still necessary for more rigorous checks.
+      - paragraph [ref=e414]:
+        - text: In a file called
+        - code [ref=e415]: credit.c
+        - text: in a folder called
+        - code [ref=e416]: credit
+        - text: ", implement a program in C that checks the validity of a given credit card number."
+      - heading "Luhn’s Algorithm" [level=2] [ref=e417]:
+        - link "Luhn’s Algorithm" [ref=e418] [cursor=pointer]:
+          - /url: "#luhns-algorithm"
+      - paragraph [ref=e419]: "So what’s the secret formula? Well, most cards use an algorithm invented by Hans Peter Luhn of IBM. According to Luhn’s algorithm, you can determine if a credit card number is (syntactically) valid as follows:"
+      - list [ref=e420]:
+        - listitem [ref=e421]: Multiply every other digit by 2, starting with the number’s second-to-last digit, and then add those products’ digits together.
+        - listitem [ref=e422]: Add the sum to the sum of the digits that weren’t multiplied by 2.
+        - listitem [ref=e423]: If the total’s last digit is 0 (or, put more formally, if the total modulo 10 is congruent to 0), the number is valid!
+      - paragraph [ref=e424]: "That’s kind of confusing, so let’s try an example with David’s Visa: 4003600000000014."
+      - list [ref=e425]:
+        - listitem [ref=e426]:
+          - paragraph [ref=e427]: "For the sake of discussion, let’s first underline every other digit, starting with the number’s second-to-last digit:"
+          - paragraph [ref=e428]: "4003600000000014"
+          - paragraph [ref=e429]: "Okay, let’s multiply each of the underlined digits by 2:"
+          - paragraph [ref=e430]: 1•2 + 0•2 + 0•2 + 0•2 + 0•2 + 6•2 + 0•2 + 4•2
+          - paragraph [ref=e431]: "That gives us:"
+          - paragraph [ref=e432]: 2 + 0 + 0 + 0 + 0 + 12 + 0 + 8
+          - paragraph [ref=e433]: "Now let’s add those products’ digits (i.e., not the products themselves) together:"
+          - paragraph [ref=e434]: 2 + 0 + 0 + 0 + 0 + 1 + 2 + 0 + 8 = 13
+        - listitem [ref=e435]:
+          - paragraph [ref=e436]: "Now let’s add that sum (13) to the sum of the digits that weren’t multiplied by 2 (starting from the end):"
+          - paragraph [ref=e437]: 13 + 4 + 0 + 0 + 0 + 0 + 0 + 3 + 0 = 20
+        - listitem [ref=e438]:
+          - paragraph [ref=e439]: Yup, the last digit in that sum (20) is a 0, so David’s card is legit!
+      - paragraph [ref=e440]: So, validating credit card numbers isn’t hard, but it does get a bit tedious by hand. Let’s write a program.
+      - heading "Implementation Details" [level=2] [ref=e441]:
+        - link "Implementation Details" [ref=e442] [cursor=pointer]:
+          - /url: "#implementation-details"
+      - paragraph [ref=e443]:
+        - text: In the file called
+        - code [ref=e444]: credit.c
+        - text: in the
+        - code [ref=e445]: credit
+        - text: directory, write a program that prompts the user for a credit card number and then reports (via
+        - code [ref=e446]: printf
+        - text: ) whether it is a valid American Express, MasterCard, or Visa card number, per the definitions of each’s format herein. So that we can automate some tests of your code, we ask that your program’s last line of output be
+        - code [ref=e447]: AMEX\n
+        - text: or
+        - code [ref=e448]: MASTERCARD\n
+        - text: or
+        - code [ref=e449]: VISA\n
+        - text: or
+        - code [ref=e450]: INVALID\n
+        - text: ", nothing more, nothing less. For simplicity, you may assume that the user’s input will be entirely numeric (i.e., devoid of hyphens, as might be printed on an actual card) and that it won’t have leading zeroes. But do not assume that the user’s input will fit in an"
+        - code [ref=e451]: int
+        - text: "! Best to use"
+        - code [ref=e452]: get_long
+        - text: from CS50’s library to get users’ input. (Why?)
+      - paragraph [ref=e453]: Consider the below representative of how your own program should behave when passed a valid credit card number (sans hyphens).
+      - code [ref=e457]: "$ ./credit Number: 4003600000000014 VISA"
+      - paragraph [ref=e458]:
+        - text: Now,
+        - code [ref=e459]: get_long
+        - text: "itself will reject hyphens (and more) anyway:"
+      - code [ref=e463]: "$ ./credit Number: 4003-6000-0000-0014 Number: foo Number: 4003600000000014 VISA"
+      - paragraph [ref=e464]: "But it’s up to you to catch inputs that are not credit card numbers (e.g., a phone number), even if numeric:"
+      - code [ref=e468]: "$ ./credit Number: 6176292929 INVALID"
+      - paragraph [ref=e469]:
+        - text: Test out your program with a whole bunch of inputs, both valid and invalid. (We certainly will!) Here are a
+        - link "few card numbers" [ref=e470] [cursor=pointer]:
+          - /url: https://developer.paypal.com/api/nvp-soap/payflow/integration-guide/test-transactions/#standard-test-cards
+        - text: that PayPal recommends for testing.
+      - paragraph [ref=e471]: If your program behaves incorrectly on some inputs (or doesn’t compile at all), time to debug!
+      - heading "Walkthrough" [level=3] [ref=e472]:
+        - link "Walkthrough" [ref=e473] [cursor=pointer]:
+          - /url: "#walkthrough"
+      - iframe [ref=e475]:
+        - generic [active] [ref=f24e1]:
+          - generic "YouTube Video Player" [ref=f24e3]
+          - generic [ref=f24e5]:
+            - generic:
+              - generic:
+                - button "Play video" [ref=f24e9] [cursor=pointer]
+                - button "Hide player controls" [ref=f24e11] [cursor=pointer]
+                - link "Watch on YouTube" [ref=f24e20] [cursor=pointer]:
+                  - /url: https://www.youtube.com/watch?v=dF7wNjsRBjI
+                  - generic [ref=f24e23]:
+                    - text: Watch on
+                    - img [ref=f24e25]:
+                      - generic [ref=f24e27]:
+                        - img
+      - heading "How to Test Your Code" [level=3] [ref=e476]:
+        - link "How to Test Your Code" [ref=e477] [cursor=pointer]:
+          - /url: "#how-to-test-your-code"
+      - paragraph [ref=e478]:
+        - text: You can also execute the below to evaluate the correctness of your code using
+        - code [ref=e479]: check50
+        - text: . But be sure to compile and test it yourself as well!
+      - heading "Correctness" [level=3] [ref=e480]:
+        - link "Correctness" [ref=e481] [cursor=pointer]:
+          - /url: "#correctness"
+      - paragraph [ref=e482]: In your terminal, execute the below to check your work’s correctness.
+      - code [ref=e486]: check50 cs50/problems/2024/x/credit
+      - heading "Style" [level=3] [ref=e487]:
+        - link "Style" [ref=e488] [cursor=pointer]:
+          - /url: "#style"
+      - paragraph [ref=e489]:
+        - text: Execute the below to evaluate the style of your code using
+        - code [ref=e490]: style50
+        - text: .
+      - code [ref=e494]: style50 credit.c
+      - heading "How to Submit" [level=2] [ref=e495]:
+        - link "How to Submit" [ref=e496] [cursor=pointer]:
+          - /url: "#how-to-submit"
+      - paragraph [ref=e497]: In your terminal, execute the below to submit your work.
+      - code [ref=e501]: submit50 cs50/problems/2024/x/credit

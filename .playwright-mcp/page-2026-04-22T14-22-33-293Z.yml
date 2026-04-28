@@ -1,0 +1,561 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#wp--skip-link--target"
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - paragraph [ref=e6]
+        - generic [ref=e7]:
+          - link "turtle" [ref=e9] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/
+            - img "turtle" [ref=e10]
+          - generic [ref=e11]:
+            - heading "The Biology Corner" [level=1] [ref=e12]:
+              - link "The Biology Corner" [ref=e13] [cursor=pointer]:
+                - /url: https://www.biologycorner.com
+            - paragraph [ref=e14]: Biology Teaching Resources
+        - insertion [ref=e16]
+        - figure [ref=e18]:
+          - img "two turtles" [ref=e19]
+        - navigation "My Classes" [ref=e20]:
+          - list [ref=e25]:
+            - listitem [ref=e26]:
+              - link "eye Anatomy" [ref=e27] [cursor=pointer]:
+                - /url: https://www.biologycorner.com/lesson-plans/anatomy/
+                - generic [ref=e28]:
+                  - img "eye" [ref=e29]
+                  - text: Anatomy
+            - listitem [ref=e30]:
+              - link "Cells" [ref=e31] [cursor=pointer]:
+                - /url: https://www.biologycorner.com/lesson-plans/cells/
+                - generic [ref=e32]: Cells
+            - listitem [ref=e33]:
+              - link "Evolution" [ref=e34] [cursor=pointer]:
+                - /url: https://www.biologycorner.com/lesson-plans/evolution-taxonomy/
+                - generic [ref=e35]: Evolution
+            - listitem [ref=e36]:
+              - link "dna Genetics" [ref=e37] [cursor=pointer]:
+                - /url: https://www.biologycorner.com/lesson-plans/genetics/
+                - generic [ref=e38]:
+                  - img "dna" [ref=e39]
+                  - text: Genetics
+            - listitem [ref=e40]:
+              - link "flower Ecology" [ref=e41] [cursor=pointer]:
+                - /url: https://www.biologycorner.com/lesson-plans/ecology/
+                - generic [ref=e42]:
+                  - img "flower" [ref=e43]
+                  - text: Ecology
+            - listitem [ref=e44]:
+              - link "flask Methods" [ref=e45] [cursor=pointer]:
+                - /url: https://www.biologycorner.com/lesson-plans/scientific-method/
+                - generic [ref=e46]:
+                  - img "flask" [ref=e47]
+                  - text: Methods
+            - listitem [ref=e48]:
+              - link "classes CLASSES" [ref=e49] [cursor=pointer]:
+                - /url: http://Classes
+                - generic [ref=e50]:
+                  - img "classes" [ref=e51]
+                  - strong [ref=e52]: CLASSES
+              - button "CLASSES submenu" [ref=e53] [cursor=pointer]:
+                - img [ref=e54]
+        - generic [ref=e56]:
+          - search [ref=e58]:
+            - generic [ref=e59]: Search
+            - generic [ref=e60]:
+              - searchbox "Search" [ref=e61]
+              - button "Search" [ref=e62] [cursor=pointer]:
+                - img [ref=e63]
+          - list [ref=e66]:
+            - listitem [ref=e67]:
+              - link "Facebook" [ref=e68] [cursor=pointer]:
+                - /url: https://www.facebook.com/biologycorner
+                - img [ref=e69]
+                - generic [ref=e71]: Facebook
+            - listitem [ref=e72]:
+              - link "Bluesky" [ref=e73] [cursor=pointer]:
+                - /url: https://bsky.app/profile/shannan.bsky.social
+                - img [ref=e74]
+                - generic [ref=e76]: Bluesky
+    - main [ref=e77]:
+      - heading "Cells Activities and Teaching Resources" [level=1] [ref=e79]
+      - generic [ref=e80]:
+        - heading "Microscope Activities" [level=3] [ref=e81]
+        - figure [ref=e82]
+        - paragraph [ref=e83]:
+          - link "Introduction to the Microscope" [ref=e84] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/2018/08/25/microscope-introduction-e-lab/
+          - text: – E Lab – explore how to use a light microscope (
+          - link "Letter E Slides" [ref=e85] [cursor=pointer]:
+            - /url: https://amzn.to/41QRQhO
+          - text: )
+        - paragraph [ref=e86]:
+          - link "Microscope Coloring" [ref=e87] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/microscope_coloring.html
+          - text: – label and color the parts of the microscope
+        - paragraph [ref=e88]:
+          - link "Label the Microscope" [ref=e89] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/microscope_labeling.html
+          - text: – simple graphic to practice identifying microscope parts
+        - paragraph [ref=e90]:
+          - link "Guide to Using the Light Microscope" [ref=e91] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/microscope_use.html
+          - text: – step-by-step instructions on how to focus images and create wet mount slides.
+        - paragraph [ref=e92]:
+          - link "Microscope Investigation for AP Biology" [ref=e93] [cursor=pointer]:
+            - /url: https://biologycorner.com/worksheets/microscope-investigation.html
+          - text: – refresher on how to use a microscope and how to measure viewing field
+        - paragraph [ref=e94]:
+          - link "Cheek Cell Lab" [ref=e95] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/cheekcell.html
+          - text: – observe cheek cells under the microscope
+        - paragraph [ref=e96]:
+          - link "Observing Plant Cells" [ref=e97] [cursor=pointer]:
+            - /url: http://biologycorner.com/worksheets/cell_lab_plant.html
+          - text: – microscope observation of onion and elodea
+        - paragraph [ref=e98]:
+          - link "Comparing Plant and Animal Cells" [ref=e99] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/cell-lab-plants-animal.html
+          - text: – compare onion cells to human cheek cells
+        - paragraph [ref=e100]:
+          - 'link "Investigation: What are the Different Types of Cells" [ref=e101] [cursor=pointer]':
+            - /url: https://biologycorner.com/worksheets/cell-investigation.html
+          - text: – survey of different kinds of cells, cheek, blood, onion root, leaf
+        - paragraph [ref=e102]:
+          - link "Exploring Cells" [ref=e103] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/investigation-exploring-cells.html
+          - text: – follow in the footsteps of famous scientists like Hooke and Van Leeuwenhoek by looking at slides of cork, paramecium (animalcules) and typical plant and animal specimens.
+        - paragraph [ref=e104]:
+          - 'link "Investigation: Banana Starch and Plastids" [ref=e105] [cursor=pointer]':
+            - /url: https://www.biologycorner.com/2022/10/08/investigation-bananas-starch-and-plastids/
+          - text: – compare a ripe banana to a green banana by viewing plastids stained with iodine
+        - paragraph [ref=e106]:
+          - link "Exploring Eukaryote and Prokaryote Cells" [ref=e107] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/2016/07/10/investigation-different-types-of-cells/
+          - text: – a comprehensive microscope lab that covers various types of cells like bacteria, plants, animals, and protozoa.
+        - paragraph [ref=e108]:
+          - link "Why Are Cells So Small" [ref=e109] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/cell-size.html
+          - text: "? – measure the surface area and volume of boxes as a cell model"
+        - paragraph [ref=e110]:
+          - link "Cell Size Experiment" [ref=e111] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/cell-size-experiment.html
+          - text: – use agar and a basic solution to illustrate how fast fluids can diffuse into a cell, dependent on cell size
+        - paragraph [ref=e112]:
+          - link "Comparing Plant and Animal Cells" [ref=e113] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/comparing_plant_animal.html
+          - text: – how are they alike, and how are they different?
+        - heading "Coloring and Labeling Activities" [level=3] [ref=e114]
+        - figure [ref=e115]:
+          - link "plant cell" [ref=e116] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/wp-content/uploads/plant-cell-green.png
+            - img "plant cell" [ref=e117]
+        - paragraph [ref=e118]:
+          - link "Animal Cell Coloring" [ref=e119] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/cellcolor.html
+          - text: – color a typical animal cell
+        - paragraph [ref=e120]:
+          - link "Plant Cell Coloring" [ref=e121] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/cell_color_plant.html
+          - text: – color a typical plant cell
+        - paragraph [ref=e122]:
+          - link "Prokaryote Coloring" [ref=e123] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/prokaryote_color.html
+          - text: – color a typical bacteria cell
+        - paragraph [ref=e124]:
+          - link "Cell City Analogy" [ref=e125] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/cell-analogy.html
+          - text: – compares a cell to a city by describing what each part of the cell does
+        - paragraph [ref=e126]:
+          - link "Internet Activity on Cells (Cells Alive)" [ref=e127] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/cellsalive.html
+          - text: – view interactive cells at
+          - link "cellsalive.com" [ref=e128] [cursor=pointer]:
+            - /url: https://www.cellsalive.com/
+          - text: ; complete worksheet
+        - paragraph [ref=e129]:
+          - link "Cell Model" [ref=e130] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/cellmodel.html
+          - text: – create a cell from household and kitchen items, rubric included
+        - paragraph [ref=e131]:
+          - link "Cell Rap" [ref=e132] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/cellrap.html
+          - text: – fun poem to describe the parts of the cell, sing to the tune of “Fresh Prince”
+        - paragraph [ref=e133]:
+          - link "Practice Labeling the Cell and Endomembrane System" [ref=e134] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/2016/06/26/label-the-parts-of-the-plant-and-animal-cell/
+          - text: – complex drawing showing plant and animal cells, and protein synthesis
+        - paragraph [ref=e135]:
+          - link "Simple Cell Labeling" [ref=e136] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/cell_label_simple_complex.html
+          - text: – simple cell drawing compared to a 3d complex cell diagram
+        - paragraph [ref=e137]:
+          - link "Amoeba Sisters Video" [ref=e138] [cursor=pointer]:
+            - /url: https://docs.google.com/document/d/1oaWHhQ2cCfVaZjcs4QKtI9_lipl6H6fC4fHsQ2USZ04/edit?usp=sharing
+          - text: – worksheet for short program that outlines the structures of the cell and their functions
+        - paragraph [ref=e139]:
+          - link "Amoeba Coloring" [ref=e140] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/2017/06/08/color-the-cellular-structures-of-the-ameba/
+          - text: – a single celled protist that moves using pseudopodia
+        - paragraph [ref=e141]:
+          - link "Paramecium Coloring" [ref=e142] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/paramecium_color.html
+          - text: – a single celled protist that moves using cilia
+        - paragraph [ref=e143]:
+          - link "Euglena Coloring" [ref=e144] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/euglena_color.html
+          - text: – a single celled protist that moves using flagella, and can be both autotrophic and heterotrophic
+        - heading "mitochondriaCell Readings and Data Analysis" [level=3] [ref=e145]:
+          - img "mitochondria" [ref=e146]
+          - text: Cell Readings and Data Analysis
+        - paragraph [ref=e147]:
+          - link "Gaucher Disease" [ref=e148] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/2021/09/25/gaucher-disease-is-a-lysosome-storage-disorder/
+          - text: – explores a lysosome storage disorder
+        - paragraph [ref=e149]:
+          - link "Mitochondria and Energy Production" [ref=e150] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/mitochondrion-color.html
+          - text: – explores structure of the mitochondria and how ATP is harvested
+        - paragraph [ref=e151]:
+          - link "Data Analysis of Mitochondria Function" [ref=e152] [cursor=pointer]:
+            - /url: https://docs.google.com/document/d/1LaDPrfh5qGlFtMJpEFj0m2n8msjNKlhBF_87_uvKA80/edit?usp=sharing
+          - text: – explores oxidative damage resulting from a toxic exposure (AP Bio)
+        - paragraph [ref=e153]:
+          - link "What Causes Mitochondrial Disease" [ref=e154] [cursor=pointer]:
+            - /url: https://docs.google.com/document/d/1d6eiXs6aLS9YB1YI4648TYf9W_os3ncij32_4CMHenY/edit?usp=sharing
+          - text: – CER that explores different types of mutations that results in nonfunctioning mitochondria
+        - paragraph [ref=e155]:
+          - link "Mitochondrial Disorders" [ref=e156] [cursor=pointer]:
+            - /url: https://docs.google.com/document/d/1GNLfL_cbIPPnnQyDg9kD4Ib4Dpxm-SekOMGGTtFNhKY/edit?usp=sharing
+          - text: – What Happens When Cells Don’t Get Enough Energy – read about a young girl diagnosed with a mitochondrial disorder (causes and symptoms)
+        - paragraph [ref=e157]:
+          - link "Infectious Disease Project" [ref=e158] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/articles/types_of_disease_transmission.html
+          - text: – design an infographic exploring an infectious disease
+        - insertion [ref=e159]
+        - heading "cell divisionCell Reproduction" [level=3] [ref=e161]:
+          - img "cell division" [ref=e162]
+          - text: Cell Reproduction
+        - paragraph [ref=e163]:
+          - link "Mitosis in an Onion" [ref=e164] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/cell_mitosis_onion.html
+          - text: – view picture, identify the stages of mitosis in each of the cells
+        - paragraph [ref=e165]:
+          - link "Cell Cycle Label" [ref=e166] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/cellcycle_labelme.html
+          - text: – label a picture of the stages of mitosis, identify parts of the cell such as the centriole and spindle
+        - paragraph [ref=e167]:
+          - link "Onion Root Tip Lab" [ref=e168] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/mitosis_onion.html
+          - text: – view real cells with a microscope, requires lab equipment and prepared slides
+        - paragraph [ref=e169]:
+          - link "Onion and Whitefish" [ref=e170] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/projects/mitosis.html
+          - text: – view cells, if you missed the classroom lab; virtual version of the mitosis lab
+        - paragraph [ref=e171]:
+          - link "Mitosis Internet Lesson" [ref=e172] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/mitosis.html
+          - text: – view animations of mitosis; questions
+        - paragraph [ref=e173]:
+          - link "Meiosis Study Guide" [ref=e174] [cursor=pointer]:
+            - /url: http://biologycorner.com/worksheets/meiosis.html
+          - text: – a list of questions to consider when studying meiosis
+        - paragraph [ref=e175]:
+          - 'link "Reinforcement: Meiosis" [ref=e176] [cursor=pointer]':
+            - /url: https://www.biologycorner.com/worksheets/meiosis-worksheet.html
+          - text: – focus on vocabulary, such as gamete and zygote, diploid and haploid; label an image
+        - paragraph [ref=e177]:
+          - link "Meiosis Internet Lesson" [ref=e178] [cursor=pointer]:
+            - /url: https://biologycorner.com/worksheets/meiosis_internet.html
+          - text: "-view animations and tutorials, with questions"
+        - paragraph [ref=e179]:
+          - link "Identify the Phases of Meiosis" [ref=e180] [cursor=pointer]:
+            - /url: https://biologycorner.com/worksheets/meiosis2.html
+          - text: – descriptions of what occurs in each phase, label an image
+        - paragraph [ref=e181]:
+          - link "Phases of Meiosis" [ref=e182] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/meiosis-phases.html
+          - text: – describe what is happening in each phase (chart) and label the phases
+        - paragraph [ref=e183]:
+          - link "Cell Cycle Cut and Paste" [ref=e184] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/cell_cycle_cut_and_paste.html
+          - text: – students arrange words and draw arrows to illustrate mitosis
+        - paragraph [ref=e185]:
+          - 'link "Cancer: Out of Control Cells" [ref=e186] [cursor=pointer]':
+            - /url: https://www.biologycorner.com/worksheets/articles/cancer.html
+          - text: – article describing how the cell cycle relates to cancer, includes questions
+        - heading "Osmosis and Diffusion" [level=3] [ref=e187]
+        - iframe [ref=e188]:
+          
+        - paragraph [ref=e189]:
+          - link "Cell Membrane and Transport" [ref=e190] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/bio1/notes_diffusion.html
+          - text: – student notes and Google slides (Bio 1)
+        - paragraph [ref=e191]:
+          - link "Observe Diffusion in a Bag" [ref=e192] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/diffusionlab.html
+          - text: – model diffusion using a plastic baggie, iodine and a beaker. This
+          - link "article" [ref=e193] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/2009/09/16/diffusion-lab/
+          - text: explains what happens.
+        - paragraph [ref=e194]:
+          - link "Story Lab – How Can Diffusion be Observed" [ref=e195] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/storylab-diffusion.html
+          - text: – based on the “diffusion in a bag” lab where students read a passage about diffusion
+        - paragraph [ref=e196]:
+          - 'link "Investigation: The Effect of Salt on a Potato" [ref=e197] [cursor=pointer]':
+            - /url: https://www.biologycorner.com/worksheets/investigation-potato-salt.html
+          - text: – simple lab where a potato is soaked in salt water.
+        - paragraph [ref=e198]:
+          - link "Cell Membrane and Transport Coloring" [ref=e199] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/cell-membrane-coloring.html
+          - text: – shows the phospholipid bilayer and different types of transport
+        - paragraph [ref=e200]:
+          - link "Transport Across the Cell Membrane" [ref=e201] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/cell_membrane_transport.html
+          - text: – simple diagram shows how molecules enter the cell through diffusion, facilitated diffusion, and osmosis
+        - paragraph [ref=e202]:
+          - link "Cell Membrane Images" [ref=e203] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/cell_membrane_images.html
+          - text: – work in groups to create captions and titles for images depicting the cell membrane and transport across it.
+        - paragraph [ref=e204]:
+          - 'link "Investigation: Why Are Cells So Small?" [ref=e205] [cursor=pointer]':
+            - /url: https://biologycorner.com/worksheets/cell-size-experiment.html
+          - text: – use bromothymol blue and agar to model how diffusion occurs in cells
+        - paragraph [ref=e206]:
+          - 'link "Case Study: Cystic Fibrosis" [ref=e207] [cursor=pointer]':
+            - /url: https://www.biologycorner.com/worksheets/case_study_cystic_fibrosis.html
+          - text: – for AP Biology, examines the role of cell membrane proteins in clearing mucus from the lungs.
+        - paragraph [ref=e208]:
+          - link "Observing Osmosis" [ref=e209] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/observing_osmosis.html
+          - text: – use an egg, vinegar, corn syrup, will take a few days
+        - paragraph [ref=e210]:
+          - link "Salt and Elodea" [ref=e211] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/plants_and_salt.html
+          - text: – quick lab to observe the effects of salt water on elodea cells
+        - paragraph [ref=e212]:
+          - link "Diffusion and Osmosis Crossword Puzzle" [ref=e213] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/diffusion_osmosis_crossword.html
+          - text: – vocabulary review
+        - paragraph [ref=e214]:
+          - link "Cell Transport Review Guide" [ref=e215] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/diffusion_osmosis_review.html
+          - text: – with questions, definitions and images
+        - paragraph [ref=e216]:
+          - link "Osmosis in Cells" [ref=e217] [cursor=pointer]:
+            - /url: https://docs.google.com/document/d/12QVJDV-SzE8_9BWAFfuw3j29eUtS2Mo3qHDFqUTpidU/edit?usp=sharing
+          - text: – AP Lab 1, modified, using dialysis tubes and sugar solutions to observe water movement
+        - paragraph [ref=e218]:
+          - link "Water Potential and Molarity" [ref=e219] [cursor=pointer]:
+            - /url: https://docs.google.com/document/d/15tKIMHtncZaqmHMFUvFGDQmFPMhSJDfb9aWF8O2nO_s/edit?usp=sharing
+          - text: – measure the mass of carrots after soaking in different molarity solutions to determine the molarity of the carrot
+        - paragraph [ref=e220]:
+          - link "Investigation – Cell Membrane Bubble Lab" [ref=e221] [cursor=pointer]:
+            - /url: https://docs.google.com/document/d/1TEmy4VuZnlVQBp0PmxQU-WIfO96XqJNchpGw0e-4VzY/edit?usp=sharing
+          - text: – model properties of the cell membrane with straws and a bubble solution
+        - insertion [ref=e222]
+        - figure [ref=e224]:
+          - link "Enzyme Lab" [ref=e225] [cursor=pointer]:
+            - /url: https://picasaweb.google.com/lh/photo/aXeGFjFrHS95rZbzvGY8hNMTjNZETYmyPJy0liipFm0?feat=directlink
+            - img "Enzyme Lab" [ref=e226]
+        - heading "Cellular Respiration" [level=3] [ref=e227]
+        - paragraph [ref=e228]:
+          - link "Photosynthesis and Respiration Model" [ref=e229] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/photosynthesis-respiration-model.html
+          - text: – image shows the two processes are connected; students answer questions related to a graphic
+        - paragraph [ref=e230]:
+          - link "Color the Mitochondrion" [ref=e231] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/mitochondrion-color.html
+          - text: – guides to the process of cellular respiration, with coloring!
+        - paragraph [ref=e232]:
+          - link "Chemiosmosis Coloring" [ref=e233] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/photosystem_color.html
+          - text: – color the membrane and the steps involved in the production of ATP
+        - paragraph [ref=e234]:
+          - link "Converting Light Energy into Chemical Energy" [ref=e235] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/converting_light_energy.html
+          - text: – label of graphic of photosystems I and II
+        - paragraph [ref=e236]:
+          - link "Cellular Respiration Graphic Organizer" [ref=e237] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/conceptmap_cellresp.html
+          - text: – map of the steps involved in cellular respiration (
+          - link "Key, TpT" [ref=e238] [cursor=pointer]:
+            - /url: https://www.teacherspayteachers.com/Product/Cellular-Respiration-Graphic-Organizer-Key-4186883
+          - text: )
+        - paragraph [ref=e239]:
+          - link "Cellular Respiration Data Analysis" [ref=e240] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/cell-respiration-lab-questions.html
+          - text: – interpret graphs showing rats of respiration
+        - paragraph [ref=e241]:
+          - link "Observing Cellular Respiration" [ref=e242] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/cellular_respiration_AP_Lab5.html
+          - text: – AP Biology Lab using peas and respirometers
+        - paragraph [ref=e243]:
+          - link "Cellular Respiration Virtual Lab" [ref=e244] [cursor=pointer]:
+            - /url: http://biologycorner.com/worksheets/cellular_respiration_AP_Lab5_virtual.html
+          - text: – AP Lab that can be performed online at LabBench
+        - paragraph [ref=e245]:
+          - link "Rate of Respiration Virtual Lab" [ref=e246] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/2021/05/05/investigation-cellular-respiration-virtual-lab/
+          - text: – use a simulator to show change in respiration of germinating seeds
+        - paragraph [ref=e247]:
+          - 'link "Case Study: The Cyanide Murders" [ref=e248] [cursor=pointer]':
+            - /url: https://www.biologycorner.com/worksheets/case_study_cellular_respiration.html
+          - text: – explores cellular respiration and why we need oxygen
+        - paragraph [ref=e249]:
+          - link "Mouse Respiration CER" [ref=e250] [cursor=pointer]:
+            - /url: https://docs.google.com/document/d/1MYWBQ8C5wDi4LbJdL1iRz0d0g-Kkb7FzrS6PdGMkeXg/edit?usp=sharing
+          - text: – shows a graph of respiration rates at different temperatures
+        - heading "Photosynthesis" [level=3] [ref=e251]
+        - paragraph [ref=e252]:
+          - link "Plant Pigments" [ref=e253] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/plant_pigments.html
+          - text: – Use chromatography to observe plant pigments separate
+        - paragraph [ref=e254]:
+          - link "Photosynthesis Simulation" [ref=e255] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/photosynthesis_virtual_lab.html
+          - text: – this simulator uses light and varying levels of carbon dioxide to explore rates of photosynthesis, replaces the waterweed simulator
+        - paragraph [ref=e256]:
+          - link "Photosynthesis Lab – AP Lab" [ref=e257] [cursor=pointer]:
+            - /url: https://biologycorner.com/worksheets/AP_Lab5_photosynthesis.html
+          - text: ", uses spinach leaves and light to measure the rate of photosynthesis. Oxygen bubbles cause leaf disks to float when they are exposed to light."
+        - paragraph [ref=e258]:
+          - link "Calvin Cycle (TED-Ed)" [ref=e259] [cursor=pointer]:
+            - /url: https://docs.google.com/document/d/10hwqFY4l6nZoCDaeCB8ENzcfh3biMaanAgNNX9Xh8ow/edit?usp=sharing
+          - text: – video worksheet with labeling and practice questions
+        - paragraph [ref=e260]:
+          - link "Inquiry Investigation – what factors affect rate of transpiration" [ref=e261] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/transpiration_lab.html
+          - text: – use leaves and evaporation to explore how plants take up water
+        - paragraph [ref=e262]:
+          - link "Stomate and Leaf Investigation" [ref=e263] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/stomata.html
+          - text: – view stomata under the microscope and determine density on upper and lower surface of the leaf
+        - paragraph [ref=e264]:
+          - link "Investigate Photosynthesis with Vernier Probes" [ref=e265] [cursor=pointer]:
+            - /url: https://docs.google.com/document/d/1i8aKcA5H4cOOEiro5N9Gvy9aY2P4ZYMZtE-k7mcXjKY/edit?usp=sharing
+          - text: – explore changes in oxygen levels in plants exposed to light
+        - paragraph [ref=e266]:
+          - link "Use Phenol Red to Observe Photosynthesis" [ref=e267] [cursor=pointer]:
+            - /url: https://biologycorner.com/worksheets/photosynthesis_phenol.html
+          - text: – submerge water plants in a solution of phenol red, color change indicates changes in carbon dioxide in solution
+        - heading "Cell Metabolism and Biochemistry" [level=3] [ref=e268]
+        - paragraph [ref=e269]:
+          - link "Acids and Bases" [ref=e270] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/acids_bases_coloring.html
+          - text: – basic coloring showing how water dissociates into ions, pH scale
+        - paragraph [ref=e271]:
+          - link "Biomolecules Boxing" [ref=e272] [cursor=pointer]:
+            - /url: https://docs.google.com/document/d/15f-aUntE2zPmg4D2QiS_M8T0dhqMy-VKlwARqiv24SY/edit?usp=sharing
+          - text: – students make boxes showing the four biomolecules of life and use the boxes to practice structure and functions
+        - paragraph [ref=e273]:
+          - link "Enzyme Lab" [ref=e274] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/enzyme_lab.html
+          - text: – use liver to show how catalase breaks down hydrogen peroxide into oxygen and water, bubbling is used to measure the reaction at different temperatures.
+        - paragraph [ref=e275]:
+          - link "Elements Found in Living Things" [ref=e276] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/elements.html
+          - text: – a simple coloring exercise that shows the percentage of the elements in organisms (CHNOPS)
+        - paragraph [ref=e277]:
+          - link "Analyzing Graphics – Enzymes" [ref=e278] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/2019/10/27/enzymes-graphics/
+          - text: – shows substrates and enzyme interactions and explores competitive inhibition
+        - paragraph [ref=e279]:
+          - link "Observe Catalase Activity in Yeast" [ref=e280] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/2022/07/10/catalase-activity-in-yeast-using-sodium-alginate/
+          - text: – create sodium alginate spheres to observe how catalase breaks down hydrogen peroxide
+        - paragraph [ref=e281]:
+          - link "Enzyme Activity Using Toothpickase" [ref=e282] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/2019/08/25/investigation-toothpickase/
+          - text: – simulate the activity of an enzyme by breaking toothpicks.
+        - paragraph [ref=e283]:
+          - link "Organic Compounds" [ref=e284] [cursor=pointer]:
+            - /url: https://www.biologycorner.com/worksheets/conceptmap-organic.html
+          - text: – concept map, students fill in terms related to organic chemistry (carbohydrates, nucleotides..etc
+    - contentinfo [ref=e285]:
+      - generic [ref=e286]:
+        - list [ref=e287]:
+          - listitem [ref=e288]:
+            - link "Twitter" [ref=e289] [cursor=pointer]:
+              - /url: https://twitter.com/musko101
+              - img [ref=e290]
+              - generic [ref=e292]: Twitter
+          - listitem [ref=e293]:
+            - link "Facebook" [ref=e294] [cursor=pointer]:
+              - /url: https://www.facebook.com/biologycorner
+              - img [ref=e295]
+              - generic [ref=e297]: Facebook
+          - listitem [ref=e298]:
+            - link "YouTube" [ref=e299] [cursor=pointer]:
+              - /url: https://www.youtube.com/channel/UCfkZW1KUkej6BZrLQBF09jA
+              - img [ref=e300]
+              - generic [ref=e302]: YouTube
+          - listitem [ref=e303]:
+            - link "Mail" [ref=e304] [cursor=pointer]:
+              - /url: mailto:muskopf1@gmail.com
+              - img [ref=e305]
+              - generic [ref=e307]: Mail
+        - generic [ref=e308]:
+          - generic [ref=e309]:
+            - heading "Biology Corner" [level=5] [ref=e310]
+            - figure [ref=e311]:
+              - link [ref=e312] [cursor=pointer]:
+                - /url: https://www.biologycorner.com/wp-content/uploads/tree_frog_flipped_60px.png
+            - paragraph [ref=e313]:
+              - link "Privacy Policy" [ref=e314] [cursor=pointer]:
+                - /url: https://www.biologycorner.com/about/privacy-policy/
+            - paragraph [ref=e315]:
+              - link "About" [ref=e316] [cursor=pointer]:
+                - /url: https://www.biologycorner.com/about/
+            - paragraph [ref=e317]:
+              - link "Sitemap" [ref=e318] [cursor=pointer]:
+                - /url: https://www.biologycorner.com/site-map/
+          - generic [ref=e319]:
+            - heading "Categories" [level=5] [ref=e320]
+            - list [ref=e321]:
+              - listitem [ref=e322]:
+                - link "Anatomy" [ref=e323] [cursor=pointer]:
+                  - /url: https://www.biologycorner.com/category/worksheets/anatomy/
+              - listitem [ref=e324]:
+                - link "AP Biology" [ref=e325] [cursor=pointer]:
+                  - /url: https://www.biologycorner.com/category/ap-biology/
+              - listitem [ref=e326]:
+                - link "Best Practices" [ref=e327] [cursor=pointer]:
+                  - /url: https://www.biologycorner.com/category/bio-tips/
+              - listitem [ref=e328]:
+                - link "Cell Biology" [ref=e329] [cursor=pointer]:
+                  - /url: https://www.biologycorner.com/category/worksheets/cell-biology/
+              - listitem [ref=e330]:
+                - link "Ecology" [ref=e331] [cursor=pointer]:
+                  - /url: https://www.biologycorner.com/category/worksheets/ecology/
+              - listitem [ref=e332]:
+                - link "Evolution" [ref=e333] [cursor=pointer]:
+                  - /url: https://www.biologycorner.com/category/worksheets/evolution/
+              - listitem [ref=e334]:
+                - link "Genetics" [ref=e335] [cursor=pointer]:
+                  - /url: https://www.biologycorner.com/category/worksheets/genetics/
+              - listitem [ref=e336]:
+                - link "News" [ref=e337] [cursor=pointer]:
+                  - /url: https://www.biologycorner.com/category/new/
+              - listitem [ref=e338]:
+                - link "Science Methods" [ref=e339] [cursor=pointer]:
+                  - /url: https://www.biologycorner.com/category/worksheets/science-methods/
+              - listitem [ref=e340]:
+                - link "Worksheets" [ref=e341] [cursor=pointer]:
+                  - /url: https://www.biologycorner.com/category/worksheets/
+          - generic [ref=e342]:
+            - heading "Usage Terms" [level=5] [ref=e343]
+            - paragraph [ref=e344]:
+              - link "Creative Commons License" [ref=e345] [cursor=pointer]:
+                - /url: http://creativecommons.org/licenses/by-nc-sa/4.0/
+                - img "Creative Commons License" [ref=e346]
+              - text: This work is licensed under a
+              - link "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License" [ref=e347] [cursor=pointer]:
+                - /url: http://creativecommons.org/licenses/by-nc-sa/4.0/
+              - text: .
+            - paragraph [ref=e348]: As an Amazon Associate, I earn from qualifying purchases.
+            - paragraph [ref=e349]:
+              - text: Stock images by
+              - link "Deposit Photos" [ref=e350] [cursor=pointer]:
+                - /url: https://depositphotos.com/

@@ -1,0 +1,342 @@
+- table [ref=e2]:
+  - rowgroup [ref=e3]:
+    - row [ref=e4]:
+      - cell [ref=e5]:
+        - table [ref=e6]:
+          - rowgroup [ref=e7]:
+            - row [ref=e8]:
+              - cell [ref=e9]
+            - row [ref=e12]:
+              - cell [ref=e13]:
+                - img [ref=e14]
+        - generic [ref=e16]: Wednesday April 22. 2026
+        - table [ref=e17]:
+          - rowgroup [ref=e18]:
+            - row "Image" [ref=e19]:
+              - cell "Image" [ref=e20]:
+                - img "Image" [ref=e21]
+            - row "image" [ref=e22]:
+              - cell "image" [ref=e23]:
+                - img "image" [ref=e24]
+        - table [ref=e25]:
+          - rowgroup [ref=e26]:
+            - row "Home Chemistry Introduction to Chemistry Matter and Energy Atomic Structure Periodicity Nomenclature & Bonding Math of Chemical Formula Chemical Equations Stoichiometry Gas Laws Solutions Acids and Bases AP Materials AP Chemistry AP Materials ChemMatters Organic Chemistry Nuclear Chemistry AP Physics Physics Administrivia Useful Links Videotapes Copyright Warnings Textbooks Contributors Testimonials Privacy Policy NCHS Science Homework Calendar Topics Review AP Physics Physics AP Physics Staff Photograph Learning Goals Site Map Glossary MSDS (external link) Help & Support Site Map F.A.Q. Materials in Spanish Contact Us" [ref=e27]:
+              - cell "Home Chemistry Introduction to Chemistry Matter and Energy Atomic Structure Periodicity Nomenclature & Bonding Math of Chemical Formula Chemical Equations Stoichiometry Gas Laws Solutions Acids and Bases AP Materials AP Chemistry AP Materials ChemMatters Organic Chemistry Nuclear Chemistry AP Physics Physics Administrivia Useful Links Videotapes Copyright Warnings Textbooks Contributors Testimonials Privacy Policy NCHS Science Homework Calendar Topics Review AP Physics Physics AP Physics Staff Photograph Learning Goals Site Map Glossary MSDS (external link) Help & Support Site Map F.A.Q. Materials in Spanish Contact Us" [ref=e28]:
+                - table [ref=e29]:
+                  - rowgroup [ref=e30]:
+                    - row "Home Chemistry Introduction to Chemistry Matter and Energy Atomic Structure Periodicity Nomenclature & Bonding Math of Chemical Formula Chemical Equations Stoichiometry Gas Laws Solutions Acids and Bases AP Materials AP Chemistry AP Materials ChemMatters Organic Chemistry Nuclear Chemistry AP Physics Physics Administrivia Useful Links Videotapes Copyright Warnings Textbooks Contributors Testimonials Privacy Policy NCHS Science Homework Calendar Topics Review AP Physics Physics AP Physics Staff Photograph Learning Goals Site Map Glossary MSDS (external link) Help & Support Site Map F.A.Q. Materials in Spanish Contact Us" [ref=e31]:
+                      - cell "Home Chemistry Introduction to Chemistry Matter and Energy Atomic Structure Periodicity Nomenclature & Bonding Math of Chemical Formula Chemical Equations Stoichiometry Gas Laws Solutions Acids and Bases AP Materials AP Chemistry AP Materials ChemMatters Organic Chemistry Nuclear Chemistry AP Physics Physics Administrivia Useful Links Videotapes Copyright Warnings Textbooks Contributors Testimonials Privacy Policy NCHS Science Homework Calendar Topics Review AP Physics Physics AP Physics Staff Photograph Learning Goals Site Map Glossary MSDS (external link) Help & Support Site Map F.A.Q. Materials in Spanish Contact Us" [ref=e32]:
+                        - list [ref=e33]:
+                          - listitem [ref=e34]:
+                            - link "Home" [ref=e35] [cursor=pointer]:
+                              - /url: index.htm
+                          - listitem [ref=e36]:
+                            - link "Chemistry" [ref=e37] [cursor=pointer]:
+                              - /url: chemistry.htm
+                            - list [ref=e38]:
+                              - listitem [ref=e39]:
+                                - link "Introduction to Chemistry" [ref=e40] [cursor=pointer]:
+                                  - /url: Introduction.htm
+                              - listitem [ref=e41]:
+                                - link "Matter and Energy" [ref=e42] [cursor=pointer]:
+                                  - /url: Matter.htm
+                              - listitem [ref=e43]:
+                                - link "Atomic Structure" [ref=e44] [cursor=pointer]:
+                                  - /url: Atom.htm
+                              - listitem [ref=e45]:
+                                - link "Periodicity" [ref=e46] [cursor=pointer]:
+                                  - /url: Periodicity.htm
+                              - listitem [ref=e47]:
+                                - link "Nomenclature & Bonding" [ref=e48] [cursor=pointer]:
+                                  - /url: Nomenclature.htm
+                              - listitem [ref=e49]:
+                                - link "Math of Chemical Formula" [ref=e50] [cursor=pointer]:
+                                  - /url: Formula.htm
+                              - listitem [ref=e51]:
+                                - link "Chemical Equations" [ref=e52] [cursor=pointer]:
+                                  - /url: Equations.htm
+                              - listitem [ref=e53]:
+                                - link "Stoichiometry" [ref=e54] [cursor=pointer]:
+                                  - /url: Stoichiometry.htm
+                              - listitem [ref=e55]:
+                                - link "Gas Laws" [ref=e56] [cursor=pointer]:
+                                  - /url: Gas.htm
+                              - listitem [ref=e57]:
+                                - link "Solutions" [ref=e58] [cursor=pointer]:
+                                  - /url: Solutions.htm
+                              - listitem [ref=e59]:
+                                - link "Acids and Bases" [ref=e60] [cursor=pointer]:
+                                  - /url: Acids.htm
+                              - listitem [ref=e61]:
+                                - link "AP Materials" [ref=e62] [cursor=pointer]:
+                                  - /url: AP Chem.htm
+                          - listitem [ref=e63]:
+                            - link "AP Chemistry" [ref=e64] [cursor=pointer]:
+                              - /url: AP Chem.htm
+                            - list [ref=e65]:
+                              - listitem [ref=e66]:
+                                - link "AP Materials" [ref=e67] [cursor=pointer]:
+                                  - /url: AP Chem.htm
+                              - listitem [ref=e68]:
+                                - link "ChemMatters" [ref=e69] [cursor=pointer]:
+                                  - /url: ChemMatters.htm
+                              - listitem [ref=e70]:
+                                - link "Organic Chemistry" [ref=e71] [cursor=pointer]:
+                                  - /url: Organic.htm
+                              - listitem [ref=e72]:
+                                - link "Nuclear Chemistry" [ref=e73] [cursor=pointer]:
+                                  - /url: Nuclear Chemistry.htm
+                              - listitem [ref=e74]:
+                                - link "AP Physics" [ref=e75] [cursor=pointer]:
+                                  - /url: AP_Physics.htm
+                              - listitem [ref=e76]:
+                                - link "Physics" [ref=e77] [cursor=pointer]:
+                                  - /url: Physics.htm
+                          - listitem [ref=e78]:
+                            - link "Administrivia" [ref=e79] [cursor=pointer]:
+                              - /url: Administrivia.htm
+                            - list [ref=e80]:
+                              - listitem [ref=e81]:
+                                - link "Useful Links" [ref=e82] [cursor=pointer]:
+                                  - /url: links.htm
+                              - listitem [ref=e83]:
+                                - link "Videotapes" [ref=e84] [cursor=pointer]:
+                                  - /url: Video Tapes.htm
+                              - listitem [ref=e85]:
+                                - link "Copyright" [ref=e86] [cursor=pointer]:
+                                  - /url: Copyright Information.htm
+                              - listitem [ref=e87]:
+                                - link "Warnings" [ref=e88] [cursor=pointer]:
+                                  - /url: Disclaimer.htm
+                              - listitem [ref=e89]:
+                                - link "Textbooks" [ref=e90] [cursor=pointer]:
+                                  - /url: Textbooks Chemistry.htm
+                              - listitem [ref=e91]:
+                                - link "Contributors" [ref=e92] [cursor=pointer]:
+                                  - /url: Contributors.htm
+                              - listitem [ref=e93]:
+                                - link "Testimonials" [ref=e94] [cursor=pointer]:
+                                  - /url: testimonials.htm
+                              - listitem [ref=e95]:
+                                - link "Privacy Policy" [ref=e96] [cursor=pointer]:
+                                  - /url: privacy.htm
+                          - listitem [ref=e97]:
+                            - link "NCHS Science" [ref=e98] [cursor=pointer]:
+                              - /url: Science Staff.htm
+                            - list [ref=e99]:
+                              - listitem [ref=e100]:
+                                - link "Homework Calendar" [ref=e101] [cursor=pointer]:
+                                  - /url: http://www.teachnlearnchem.com/cgi-bin/christjscalendar/calendar.pl
+                              - listitem [ref=e102]:
+                                - link "Topics Review" [ref=e103] [cursor=pointer]:
+                                  - /url: Rules Definitions Examples.htm
+                              - listitem [ref=e104]:
+                                - link "AP Physics" [ref=e105] [cursor=pointer]:
+                                  - /url: AP Physics.htm
+                              - listitem [ref=e106]:
+                                - link "Physics" [ref=e107] [cursor=pointer]:
+                                  - /url: Physics.htm
+                              - listitem [ref=e108]:
+                                - link "AP Physics" [ref=e109] [cursor=pointer]:
+                                  - /url: AP Physics.htm
+                              - listitem [ref=e110]:
+                                - link "Staff Photograph" [ref=e111] [cursor=pointer]:
+                                  - /url: Science Staff.htm
+                              - listitem [ref=e112]:
+                                - link "Learning Goals" [ref=e113] [cursor=pointer]:
+                                  - /url: Learning Goals.htm
+                              - listitem [ref=e114]:
+                                - link "Site Map" [ref=e115] [cursor=pointer]:
+                                  - /url: site_map.htm
+                              - listitem [ref=e116]:
+                                - link "Glossary" [ref=e117] [cursor=pointer]:
+                                  - /url: Glossary.htm
+                              - listitem [ref=e118]:
+                                - link "MSDS (external link)" [ref=e119] [cursor=pointer]:
+                                  - /url: http://www.flinnsci.com/search_MSDS.asp
+                          - listitem [ref=e120]:
+                            - link "Help & Support" [ref=e121] [cursor=pointer]:
+                              - /url: site_map.htm
+                            - list [ref=e122]:
+                              - listitem [ref=e123]:
+                                - link "Site Map" [ref=e124] [cursor=pointer]:
+                                  - /url: site_map.htm
+                              - listitem [ref=e125]:
+                                - link "F.A.Q." [ref=e126] [cursor=pointer]:
+                                  - /url: faq-home.htm
+                              - listitem [ref=e127]:
+                                - link "Materials in Spanish" [ref=e128] [cursor=pointer]:
+                                  - /url: Spanish Conversion.htm
+                              - listitem [ref=e129]:
+                                - link "Contact Us" [ref=e130] [cursor=pointer]:
+                                  - /url: contact.htm
+        - table [ref=e131]:
+          - rowgroup [ref=e132]:
+            - 'row "image image Materials Converted to Spanish: The process of converting all the materials into Spanish is slow and on-going. ''m aware that many of the translations are not correct. I am continuing to correct and refine the translations. Please be patient. If you would like to volunteer to help with assistance - please contact me. Topics *Introduction to Chemistry PP Espanol Matter and Energy PP Espanol II III Atomic Structure PP Espanol II Periodic Table PP Nomenclature PP & Bonding PP & Geometry PP Chemical Formulas PP Chemical Equations PP Espanol II Stoichiometry PP Espanol Gas Laws PP 2 Espanol II Solutions PP Espanol Acids and Bases PP Espanol * Converted to Spanish Last modified 09/03/2012 03:56:03 Contact us for more info image image Welcome Back Drop us a line" [ref=e133]':
+              - cell [ref=e134]:
+                - iframe [ref=e135]:
+                  - table [ref=f27e2]:
+                    - rowgroup [ref=f27e3]:
+                      - row "Search Our Site Search NEWLY UPDATED Updated website with files now available in PDF, Word 2007 and PowerPoint 2007. Contact Us...... Home Instructional CD FREE Instructional Support CD NO LONGER available to teachers that include keys typed using equation editor. The university that paid for this is unable to support this cause anymore due to budget cuts in our state Complete Request Form......" [ref=f27e4]:
+                        - cell "Search Our Site Search NEWLY UPDATED Updated website with files now available in PDF, Word 2007 and PowerPoint 2007. Contact Us...... Home Instructional CD FREE Instructional Support CD NO LONGER available to teachers that include keys typed using equation editor. The university that paid for this is unable to support this cause anymore due to budget cuts in our state Complete Request Form......" [ref=f27e5]:
+                          - table [ref=f27e6]:
+                            - rowgroup [ref=f27e7]:
+                              - row "Search Our Site Search" [ref=f27e8]:
+                                - cell "Search Our Site Search" [ref=f27e9]:
+                                  - text: Search Our Site
+                                  - table [ref=f27e11]:
+                                    - rowgroup [ref=f27e12]:
+                                      - row "Search" [ref=f27e13]:
+                                        - cell [ref=f27e14]:
+                                          - textbox [ref=f27e15]
+                                        - cell "Search" [ref=f27e16]:
+                                          - button "Search" [ref=f27e17] [cursor=pointer]
+                          - table [ref=f27e18]:
+                            - rowgroup [ref=f27e19]:
+                              - row "NEWLY UPDATED" [ref=f27e20]:
+                                - cell "NEWLY UPDATED" [ref=f27e21]: NEWLY UPDATED
+                              - row "Updated website with files now available in PDF, Word 2007 and PowerPoint 2007. Contact Us......" [ref=f27e22]:
+                                - cell "Updated website with files now available in PDF, Word 2007 and PowerPoint 2007. Contact Us......" [ref=f27e23]:
+                                  - text: Updated website with files now available in PDF, Word 2007 and PowerPoint 2007.
+                                  - link "Contact Us......" [ref=f27e24] [cursor=pointer]:
+                                    - /url: contact.htm
+                          - img [ref=f27e26]
+                          - link "Home" [ref=f27e27] [cursor=pointer]:
+                            - /url: index.html
+                            - img "Home" [ref=f27e28]
+                          - table [ref=f27e29]:
+                            - rowgroup [ref=f27e30]:
+                              - row "Instructional CD" [ref=f27e31]:
+                                - cell "Instructional CD" [ref=f27e32]: Instructional CD
+                              - row "FREE Instructional Support CD NO LONGER available to teachers that include keys typed using equation editor. The university that paid for this is unable to support this cause anymore due to budget cuts in our state Complete Request Form......" [ref=f27e33]:
+                                - cell "FREE Instructional Support CD NO LONGER available to teachers that include keys typed using equation editor. The university that paid for this is unable to support this cause anymore due to budget cuts in our state Complete Request Form......" [ref=f27e34]:
+                                  - text: FREE Instructional Support CD NO LONGER available to teachers that include keys typed using equation editor. The university that paid for this is unable to support this cause anymore due to budget cuts in our state
+                                  - link "Complete Request Form......" [ref=f27e35] [cursor=pointer]:
+                                    - /url: contact.htm
+              - cell "image image" [ref=e136]:
+                - img "image" [ref=e138]
+                - img "image" [ref=e139]
+              - 'cell "Materials Converted to Spanish: The process of converting all the materials into Spanish is slow and on-going. ''m aware that many of the translations are not correct. I am continuing to correct and refine the translations. Please be patient. If you would like to volunteer to help with assistance - please contact me. Topics *Introduction to Chemistry PP Espanol Matter and Energy PP Espanol II III Atomic Structure PP Espanol II Periodic Table PP Nomenclature PP & Bonding PP & Geometry PP Chemical Formulas PP Chemical Equations PP Espanol II Stoichiometry PP Espanol Gas Laws PP 2 Espanol II Solutions PP Espanol Acids and Bases PP Espanol * Converted to Spanish Last modified 09/03/2012 03:56:03 Contact us for more info image image Welcome Back Drop us a line" [ref=e140]':
+                - table [ref=e141]:
+                  - rowgroup [ref=e142]:
+                    - 'row "Materials Converted to Spanish: The process of converting all the materials into Spanish is slow and on-going. ''m aware that many of the translations are not correct. I am continuing to correct and refine the translations. Please be patient. If you would like to volunteer to help with assistance - please contact me. Topics *Introduction to Chemistry PP Espanol Matter and Energy PP Espanol II III Atomic Structure PP Espanol II Periodic Table PP Nomenclature PP & Bonding PP & Geometry PP Chemical Formulas PP Chemical Equations PP Espanol II Stoichiometry PP Espanol Gas Laws PP 2 Espanol II Solutions PP Espanol Acids and Bases PP Espanol * Converted to Spanish Last modified 09/03/2012 03:56:03 Contact us for more info image image Welcome Back Drop us a line" [ref=e143]':
+                      - 'cell "Materials Converted to Spanish: The process of converting all the materials into Spanish is slow and on-going. ''m aware that many of the translations are not correct. I am continuing to correct and refine the translations. Please be patient. If you would like to volunteer to help with assistance - please contact me. Topics *Introduction to Chemistry PP Espanol Matter and Energy PP Espanol II III Atomic Structure PP Espanol II Periodic Table PP Nomenclature PP & Bonding PP & Geometry PP Chemical Formulas PP Chemical Equations PP Espanol II Stoichiometry PP Espanol Gas Laws PP 2 Espanol II Solutions PP Espanol Acids and Bases PP Espanol * Converted to Spanish Last modified 09/03/2012 03:56:03 Contact us for more info image" [ref=e144]':
+                        - generic [ref=e145]: "Materials Converted to Spanish:"
+                        - generic [ref=e147]:
+                          - text: The process of converting all the materials into Spanish is slow and on-going. 'm aware that many of the translations are not correct. I am continuing to correct and refine the translations. Please be patient. If you would like to volunteer to help with assistance - please
+                          - link "contact me." [ref=e148] [cursor=pointer]:
+                            - /url: contact.htm
+                        - separator [ref=e149]
+                        - generic [ref=e150]:
+                          - generic [ref=e152]: Topics
+                          - generic [ref=e153]:
+                            - text: "*"
+                            - link "Introduction to Chemistry" [ref=e154] [cursor=pointer]:
+                              - /url: Spanish%20Conversion%20Intro.htm
+                            - text: PP
+                            - link "Espanol" [ref=e155] [cursor=pointer]:
+                              - /url: SPANISH/Intro.%20PP/SpanIntro.ppt
+                            - link "Matter and Energy" [ref=e156] [cursor=pointer]:
+                              - /url: Spanish%20Conversion%20Matter.htm
+                            - text: PP
+                            - link "Espanol" [ref=e157] [cursor=pointer]:
+                              - /url: SPANISH/Matter%20and%20Energy%20PP/SpanMatter.ppt
+                            - link "II" [ref=e158] [cursor=pointer]:
+                              - /url: SPANISH/Matter%20and%20Energy%20PP/SpanMatter1.ppt
+                            - link "III" [ref=e159] [cursor=pointer]:
+                              - /url: SPANISH/Matter%20and%20Energy%20PP/SpanB.ppt
+                            - link "Atomic Structure" [ref=e160] [cursor=pointer]:
+                              - /url: Spanish%20Conversion%20Atom.htm
+                            - text: PP
+                            - link "Espanol" [ref=e161] [cursor=pointer]:
+                              - /url: SPANISH/Atom/SpanAtom1.ppt
+                            - link "II" [ref=e162] [cursor=pointer]:
+                              - /url: SPANISH/Atom/SpanLight1.ppt
+                            - link "Periodic Table" [ref=e163] [cursor=pointer]:
+                              - /url: Spanish%20Conversion%20Period.htm
+                            - text: PP
+                            - text: Nomenclature PP & Bonding PP & Geometry PP
+                            - link "Chemical Formulas" [ref=e164] [cursor=pointer]:
+                              - /url: Spanish%20Conversion%20Formulas.htm
+                            - text: PP
+                            - link "Chemical Equations" [ref=e165] [cursor=pointer]:
+                              - /url: Spanish%20Conversion%20Equations.htm
+                            - text: PP
+                            - link "Espanol" [ref=e166] [cursor=pointer]:
+                              - /url: SPANISH/Equations%20PP/SpanEquations.ppt
+                            - link "II" [ref=e167] [cursor=pointer]:
+                              - /url: SPANISH/Equations%20PP/SpanNuclear%20Equations.ppt
+                            - link "Stoichiometry" [ref=e168] [cursor=pointer]:
+                              - /url: Spanish%20Conversion%20Stoichiometry.htm
+                            - text: PP
+                            - link "Espanol" [ref=e169] [cursor=pointer]:
+                              - /url: SPANISH/Stoichiometry%20PP/Span%20Stoichiometry.ppt
+                            - link "Gas Laws" [ref=e170] [cursor=pointer]:
+                              - /url: Spanish%20Conversion%20Gas.htm
+                            - text: PP 2
+                            - link "Espanol" [ref=e171] [cursor=pointer]:
+                              - /url: SPANISH/Gas%20PP/SpanGas%20Laws%20A.ppt
+                            - link "II" [ref=e172] [cursor=pointer]:
+                              - /url: SPANISH/Gas%20PP/SpanGas%20Laws.ppt
+                            - link "Solutions" [ref=e173] [cursor=pointer]:
+                              - /url: Spanish%20Conversion%20Solutions.htm
+                            - text: PP
+                            - link "Espanol" [ref=e174] [cursor=pointer]:
+                              - /url: SPANISH/Solutions%20PP/SpanSolutions.ppt
+                            - link "Acids and Bases" [ref=e175] [cursor=pointer]:
+                              - /url: Spanish%20Conversion%20Acids.htm
+                            - text: PP
+                            - link "Espanol" [ref=e176] [cursor=pointer]:
+                              - /url: SPANISH/Acids%20PP/SpanA.ppt
+                            - text: "*"
+                            - link "Converted to Spanish" [ref=e177] [cursor=pointer]:
+                              - /url: Converted%20to%20Spanish.htm
+                        - separator [ref=e178]
+                        - paragraph [ref=e179]:
+                          - generic [ref=e180]: Last modified 09/03/2012 03:56:03
+                        - link "Contact us for more info" [ref=e181] [cursor=pointer]:
+                          - /url: contact.htm
+                        - img "image" [ref=e182]
+                      - cell "image" [ref=e183]:
+                        - img "image" [ref=e184]
+                      - cell "Welcome Back Drop us a line" [ref=e185]:
+                        - img [ref=e186]
+                        - table [ref=e187]:
+                          - rowgroup [ref=e188]:
+                            - row "Welcome Back Drop us a line" [ref=e189]:
+                              - cell "Welcome Back Drop us a line" [ref=e190]:
+                                - group "Welcome Back" [ref=e191]:
+                                  - generic [ref=e192]: Welcome Back
+                                  - text: Welcome back to school. Chemistry will be both exciting and pHun!
+                                  - link "A Guide for Success..." [ref=e193] [cursor=pointer]:
+                                    - /url: Intro/PDF/2understand.pdf
+                                - link [ref=e195] [cursor=pointer]:
+                                  - /url: index.html
+                                  - img [ref=e196]
+                                - group "Drop us a line" [ref=e197]:
+                                  - generic [ref=e198]: Drop us a line
+                                  - text: Please e-mail me with your comments about my new site.
+                                  - link "Contact Us..." [ref=e199] [cursor=pointer]:
+                                    - /url: contact.htm
+    - row "image" [ref=e200]:
+      - cell "image" [ref=e201]:
+        - table [ref=e202]:
+          - rowgroup [ref=e203]:
+            - row "image" [ref=e204]:
+              - cell "image" [ref=e205]:
+                - img "image" [ref=e206]
+    - row "©Copyright 2009 NCHS Science All Rights Reserved For more information feel free to Contact Us" [ref=e207]:
+      - cell "©Copyright 2009 NCHS Science All Rights Reserved For more information feel free to Contact Us" [ref=e208]:
+        - table [ref=e209]:
+          - rowgroup [ref=e210]:
+            - row "©Copyright 2009 NCHS Science All Rights Reserved For more information feel free to Contact Us" [ref=e211]:
+              - cell "©Copyright 2009 NCHS Science All Rights Reserved For more information feel free to Contact Us" [ref=e212]:
+                - generic [ref=e213]:
+                  - text: ©Copyright 2009
+                  - link "NCHS Science" [ref=e214] [cursor=pointer]:
+                    - /url: index.html
+                  - text: All Rights Reserved
+                  - text: For more information feel free to
+                  - link "Contact Us" [ref=e215] [cursor=pointer]:
+                    - /url: contact.htm
+              - cell [ref=e216]

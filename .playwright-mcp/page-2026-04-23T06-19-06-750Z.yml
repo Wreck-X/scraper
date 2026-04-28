@@ -1,0 +1,353 @@
+- generic [ref=e2]:
+  - generic [ref=e3]: Loaded page "Math - OpenStax"
+  - link "skip to main content" [ref=e4] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e5]:
+    - generic [ref=e7]:
+      - navigation "Upper Menu" [ref=e8]:
+        - list [ref=e9]:
+          - listitem [ref=e10]:
+            - link "Order Print" [ref=e11] [cursor=pointer]:
+              - /url: /print/
+          - listitem [ref=e12]:
+            - link "Our Impact" [ref=e13] [cursor=pointer]:
+              - /url: /impact
+          - listitem [ref=e14]:
+            - link "Supporters" [ref=e15] [cursor=pointer]:
+              - /url: /foundation
+          - listitem [ref=e16]:
+            - link "Blog" [ref=e17] [cursor=pointer]:
+              - /url: /blog
+          - listitem [ref=e18]:
+            - link "Give" [ref=e19] [cursor=pointer]:
+              - /url: https://riceconnect.rice.edu/donation/support-openstax-header
+          - listitem [ref=e20]:
+            - link "Help" [ref=e21] [cursor=pointer]:
+              - /url: https://help.openstax.org/s/
+          - listitem [ref=e22]:
+            - link "Rice University logo" [ref=e23] [cursor=pointer]:
+              - /url: http://www.rice.edu
+              - img "Rice University logo" [ref=e24]
+      - navigation "Main" [ref=e25]:
+        - generic [ref=e26]:
+          - generic [ref=e27]:
+            - link "Openstax" [ref=e29] [cursor=pointer]:
+              - /url: /
+              - img "OpenStax logo" [ref=e30]
+            - generic [ref=e31]: Access. The future of education.
+          - list [ref=e32]:
+            - listitem [ref=e33]:
+              - button "Subjects" [ref=e35] [cursor=pointer]:
+                - text: Subjects
+                - img [ref=e36]
+            - listitem [ref=e38]:
+              - button "Technology" [ref=e40] [cursor=pointer]:
+                - text: Technology
+                - img [ref=e41]
+            - listitem [ref=e43]:
+              - button "What we do" [ref=e45] [cursor=pointer]:
+                - text: What we do
+                - img [ref=e46]
+            - listitem
+            - listitem [ref=e48]:
+              - link "Log in" [ref=e49] [cursor=pointer]:
+                - /url: https://openstax.org/accounts/login/?r=https%3A%2F%2Fopenstax.org%2Fsubjects%2Fmath
+  - complementary "Donation campaign announcement" [ref=e51]:
+    - button "dismiss" [ref=e52] [cursor=pointer]:
+      - img [ref=e53]
+    - generic [ref=e55]:
+      - generic [ref=e56]: If everyone reading this gave $15, that would be enough to keep high-quality educational resources free for everyone for years to come.
+      - link "Give $15 to support learners everywhere!" [ref=e57] [cursor=pointer]:
+        - /url: https://riceconnect.rice.edu/donation/support-openstax-banner
+        - img [ref=e58]
+        - text: Give $15 to support learners everywhere!
+        - img [ref=e60]
+  - generic [ref=e64]:
+    - generic [ref=e66]:
+      - navigation "Math Book Categories" [ref=e67]:
+        - heading "Math Book Categories" [level=2] [ref=e68]
+        - link "Algebra and Trigonometry" [ref=e69] [cursor=pointer]:
+          - /url: /subjects/math#Algebra and Trigonometry
+        - link "Calculus" [ref=e70] [cursor=pointer]:
+          - /url: /subjects/math#Calculus
+        - link "College Algebra" [ref=e71] [cursor=pointer]:
+          - /url: /subjects/math#College Algebra
+        - link "Contemporary Math" [ref=e72] [cursor=pointer]:
+          - /url: /subjects/math#Contemporary Math
+        - link "Developmental Math" [ref=e73] [cursor=pointer]:
+          - /url: /subjects/math#Developmental Math
+        - link "Precalculus" [ref=e74] [cursor=pointer]:
+          - /url: /subjects/math#Precalculus
+        - link "Principles of Data Science" [ref=e75] [cursor=pointer]:
+          - /url: /subjects/math#Principles of Data Science
+        - link "Secondary Math" [ref=e76] [cursor=pointer]:
+          - /url: /subjects/math#Secondary Math
+        - link "Statistics" [ref=e77] [cursor=pointer]:
+          - /url: /subjects/math#Statistics
+      - navigation "Learn more" [ref=e78]:
+        - heading "Learn more" [level=2] [ref=e79]
+        - link "Articles about using OpenStax math textbooks" [ref=e80] [cursor=pointer]:
+          - /url: /subjects/math#blog-posts
+        - link "Webinars about OpenStax math textbooks" [ref=e81] [cursor=pointer]:
+          - /url: /subjects/math#webinars
+        - link "Free OpenStax math textbooks for all learners" [ref=e82] [cursor=pointer]:
+          - /url: /subjects/math#learn
+    - generic [ref=e83]:
+      - generic [ref=e85]:
+        - generic [ref=e86]:
+          - img [ref=e87]
+          - generic [ref=e89]:
+            - text: This page is available in English and
+            - link "Spanish" [ref=e90] [cursor=pointer]:
+              - /url: /subjects/matematicas-books/
+        - generic [ref=e92]:
+          - text: We also have books in
+          - link "Polish" [ref=e93] [cursor=pointer]:
+            - /url: https://openstax.pl/podreczniki
+      - generic [ref=e95]:
+        - generic [ref=e96]: Open textbooks
+        - heading "Math" [level=1] [ref=e97]
+        - generic [ref=e98]: Simple to use, simple to adopt. Our math textbooks are designed to meet the standard scope and sequence requirements of their respective courses – and are 100% free online. Complete with free resources for educators (like LMS integration, lecture slides, instructor answer keys, and more), all OpenStax textbooks are fully customizable. Explore our texts below and adopt any and all parts useful to your course.
+        - text: ▸
+      - generic [ref=e100]:
+        - generic [ref=e101]:
+          - heading "Algebra and Trigonometry" [level=2] [ref=e102]
+          - generic [ref=e103]: Our free algebra and trigonometry textbook can be customized to meet your teaching needs and comes with online educational resources, like LMS course cartridges, PowerPoint slides, and an instructor solutions manual. Try out our resources for yourself below!
+          - generic [ref=e105]:
+            - link "Algebra and Trigonometry 2e book" [ref=e106] [cursor=pointer]:
+              - /url: /details/books/algebra-and-trigonometry-2e
+              - generic [ref=e107]: Algebra and Trigonometry 2e
+            - button "Get the book" [ref=e109] [cursor=pointer]:
+              - text: Get the book
+              - img [ref=e110]
+        - generic [ref=e112]:
+          - heading "Calculus" [level=2] [ref=e113]
+          - generic [ref=e114]: We have so much exciting calculus material to share, it all couldn’t fit in one textbook! Our three-volume calculus textbook is 100% free, customizable, and can be accessed anytime, anywhere. Check it out below!
+          - generic [ref=e115]:
+            - generic [ref=e116]:
+              - link "Calculus Volume 1 book" [ref=e117] [cursor=pointer]:
+                - /url: /details/books/calculus-volume-1
+                - generic [ref=e118]: Calculus Volume 1
+              - button "Get the book" [ref=e120] [cursor=pointer]:
+                - text: Get the book
+                - img [ref=e121]
+            - generic [ref=e123]:
+              - link "Calculus Volume 2 book" [ref=e124] [cursor=pointer]:
+                - /url: /details/books/calculus-volume-2
+                - generic [ref=e125]: Calculus Volume 2
+              - button "Get the book" [ref=e127] [cursor=pointer]:
+                - text: Get the book
+                - img [ref=e128]
+            - generic [ref=e130]:
+              - link "Calculus Volume 3 book" [ref=e131] [cursor=pointer]:
+                - /url: /details/books/calculus-volume-3
+                - generic [ref=e132]: Calculus Volume 3
+              - button "Get the book" [ref=e134] [cursor=pointer]:
+                - text: Get the book
+                - img [ref=e135]
+        - generic [ref=e137]:
+          - heading "College Algebra" [level=2] [ref=e138]
+          - generic [ref=e139]: Like our other math textbooks, our college algebra textbooks are free, flexible, and can be viewed online and downloaded as a PDF. Take a look at our free college algebra textbooks and educational resources below.
+          - generic [ref=e140]:
+            - generic [ref=e141]:
+              - link "College Algebra 2e book" [ref=e142] [cursor=pointer]:
+                - /url: /details/books/college-algebra-2e
+                - generic [ref=e143]: College Algebra 2e
+              - button "Get the book" [ref=e145] [cursor=pointer]:
+                - text: Get the book
+                - img [ref=e146]
+            - generic [ref=e148]:
+              - link "College Algebra 2e with Corequisite Support book" [ref=e149] [cursor=pointer]:
+                - /url: /details/books/college-algebra-corequisite-support-2e
+                - generic [ref=e150]: College Algebra 2e with Corequisite Support
+              - button "Get the book" [ref=e152] [cursor=pointer]:
+                - text: Get the book
+                - img [ref=e153]
+        - generic [ref=e155]:
+          - heading "Contemporary Math" [level=2] [ref=e156]
+          - generic [ref=e157]: Like all OpenStax textbooks, our free contemporary math textbook comes with online educational resources like LMS course cartridges and a solutions manual. The text also integrates into a number of widely used homework systems. Get started below!
+          - generic [ref=e159]:
+            - link "Contemporary Mathematics book" [ref=e160] [cursor=pointer]:
+              - /url: /details/books/contemporary-mathematics
+              - generic [ref=e161]: Contemporary Mathematics
+            - button "Get the book" [ref=e163] [cursor=pointer]:
+              - text: Get the book
+              - img [ref=e164]
+        - generic [ref=e166]:
+          - heading "Developmental Math" [level=2] [ref=e167]
+          - generic [ref=e168]: Our free algebra and prealgebra textbooks are customizable and can be accessed anytime, anywhere. Did we also mention that they come with additional resources for educators and students? Check them out below.
+          - generic [ref=e169]:
+            - generic [ref=e170]:
+              - link "Elementary Algebra 2e book" [ref=e171] [cursor=pointer]:
+                - /url: /details/books/elementary-algebra-2e
+                - generic [ref=e172]: Elementary Algebra 2e
+              - button "Get the book" [ref=e174] [cursor=pointer]:
+                - text: Get the book
+                - img [ref=e175]
+            - generic [ref=e177]:
+              - link "Intermediate Algebra 2e book" [ref=e178] [cursor=pointer]:
+                - /url: /details/books/intermediate-algebra-2e
+                - generic [ref=e179]: Intermediate Algebra 2e
+              - button "Get the book" [ref=e181] [cursor=pointer]:
+                - text: Get the book
+                - img [ref=e182]
+            - generic [ref=e184]:
+              - link "Prealgebra 2e book" [ref=e185] [cursor=pointer]:
+                - /url: /details/books/prealgebra-2e
+                - generic [ref=e186]: Prealgebra 2e
+              - button "Get the book" [ref=e188] [cursor=pointer]:
+                - text: Get the book
+                - img [ref=e189]
+        - generic [ref=e191]:
+          - heading "Precalculus" [level=2] [ref=e192]
+          - generic [ref=e193]: Like our other OpenStax textbooks, our free precalculus textbook can be viewed online and downloaded as a PDF. Explore our precalculus textbook and educational resources — like LMS course cartridges, PowerPoint slides, and an instructor solutions manual — below.
+          - generic [ref=e195]:
+            - link "Precalculus 2e book" [ref=e196] [cursor=pointer]:
+              - /url: /details/books/precalculus-2e
+              - generic [ref=e197]: Precalculus 2e
+            - button "Get the book" [ref=e199] [cursor=pointer]:
+              - text: Get the book
+              - img [ref=e200]
+        - generic [ref=e202]:
+          - heading "Principles of Data Science" [level=2] [ref=e203]
+          - generic [ref=e204]: Our free Principles of Data Science textbook fits one- or two-semester courses across fields like business, healthcare, finance, and more. It blends real and fictional scenarios, in-depth coverage of data ethics and AI, and hands-on Python examples to make data science both accessible and impactful. Direct download links in the text for datasets, code snippets, and rich practice exercises help you apply core concepts in real-world contexts. Explore the text below!
+          - generic [ref=e206]:
+            - link "Principles of Data Science book" [ref=e207] [cursor=pointer]:
+              - /url: /details/books/principles-data-science
+              - generic [ref=e208]: Principles of Data Science
+            - button "Get the book" [ref=e210] [cursor=pointer]:
+              - text: Get the book
+              - img [ref=e211]
+        - generic [ref=e213]:
+          - heading "Secondary Math" [level=2] [ref=e214]
+          - generic [ref=e215]: Our secondary math textbooks are free, customizable, and can be viewed online and downloaded as a PDF. Explore our free secondary math textbooks and supporting resources below.
+          - generic [ref=e216]:
+            - generic [ref=e217]:
+              - link "Algebra 1 book" [ref=e218] [cursor=pointer]:
+                - /url: /details/books/algebra-1
+                - img "Assignable available" [ref=e219]
+                - generic [ref=e220]: Algebra 1
+              - button "Get the book" [ref=e222] [cursor=pointer]:
+                - text: Get the book
+                - img [ref=e223]
+            - generic [ref=e225]:
+              - link "Statistics book" [ref=e226] [cursor=pointer]:
+                - /url: /details/books/statistics
+                - generic [ref=e227]: Statistics
+              - button "Get the book" [ref=e229] [cursor=pointer]:
+                - text: Get the book
+                - img [ref=e230]
+        - generic [ref=e232]:
+          - heading "Statistics" [level=2] [ref=e233]
+          - generic [ref=e234]: Our college and high school statistics textbooks are free, customizable, and can be viewed online and downloaded as a PDF. Explore our free statistics textbooks and educational resources below.
+          - generic [ref=e235]:
+            - generic [ref=e236]:
+              - link "Introductory Business Statistics 2e book" [ref=e237] [cursor=pointer]:
+                - /url: /details/books/introductory-business-statistics-2e
+                - generic [ref=e238]: Introductory Business Statistics 2e
+              - button "Get the book" [ref=e240] [cursor=pointer]:
+                - text: Get the book
+                - img [ref=e241]
+            - generic [ref=e243]:
+              - link "Introductory Statistics 2e book" [ref=e244] [cursor=pointer]:
+                - /url: /details/books/introductory-statistics-2e
+                - generic [ref=e245]: Introductory Statistics 2e
+              - button "Get the book" [ref=e247] [cursor=pointer]:
+                - text: Get the book
+                - img [ref=e248]
+  - contentinfo [ref=e265]:
+    - generic [ref=e266]:
+      - generic [ref=e268]:
+        - generic [ref=e269]:
+          - heading "OpenStax’s mission is to make an amazing education accessible for all." [level=2] [ref=e270]
+          - paragraph [ref=e271]:
+            - text: OpenStax is part of Rice University, which is a 501(c)(3) nonprofit.
+            - link "Give today" [ref=e272] [cursor=pointer]:
+              - /url: https://riceconnect.rice.edu/donation/support-openstax-footer
+            - text: and help us reach more students.
+        - generic [ref=e273]:
+          - heading "Help" [level=3] [ref=e274]
+          - list [ref=e275]:
+            - listitem [ref=e276]:
+              - link "Contact Us" [ref=e277] [cursor=pointer]:
+                - /url: /contact
+            - listitem [ref=e278]:
+              - link "Support Center" [ref=e279] [cursor=pointer]:
+                - /url: https://help.openstax.org/s/
+            - listitem [ref=e280]:
+              - link "frequently asked questions" [ref=e281] [cursor=pointer]:
+                - /url: /faq
+                - text: FAQ
+            - listitem [ref=e282]:
+              - link "Order Print" [ref=e283] [cursor=pointer]:
+                - /url: /print/
+            - listitem [ref=e284]:
+              - link "System Status" [ref=e285] [cursor=pointer]:
+                - /url: https://status.openstax.org/
+        - generic [ref=e286]:
+          - heading "OpenStax" [level=3] [ref=e287]
+          - list [ref=e288]:
+            - listitem [ref=e289]:
+              - link "Press" [ref=e290] [cursor=pointer]:
+                - /url: /press
+            - listitem [ref=e291]:
+              - link "Newsletter" [ref=e292] [cursor=pointer]:
+                - /url: http://www2.openstax.org/l/218812/2016-10-04/lvk
+            - listitem [ref=e293]:
+              - link "Careers" [ref=e294] [cursor=pointer]:
+                - /url: /careers
+        - generic [ref=e295]:
+          - heading "Policies" [level=3] [ref=e296]
+          - list [ref=e297]:
+            - listitem [ref=e298]:
+              - link "Accessibility Statement" [ref=e299] [cursor=pointer]:
+                - /url: /accessibility-statement
+            - listitem [ref=e300]:
+              - link "Terms of Use" [ref=e301] [cursor=pointer]:
+                - /url: /tos
+            - listitem [ref=e302]:
+              - link "Licensing" [ref=e303] [cursor=pointer]:
+                - /url: /license
+            - listitem [ref=e304]:
+              - link "Privacy Notice" [ref=e305] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=e306]:
+              - button "Manage cookies" [ref=e307] [cursor=pointer]
+      - generic [ref=e309]:
+        - generic [ref=e310]:
+          - generic [ref=e311]:
+            - text: © 1999-2026, Rice University. Except where otherwise noted, textbooks on this site are licensed under a
+            - link "Creative Commons Attribution-NonCommerical-ShareAlike 4.0 International License" [ref=e312] [cursor=pointer]:
+              - /url: https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en
+            - text: .
+          - generic [ref=e313]:
+            - text: Advanced Placement
+            - superscript [ref=e314]: ®
+            - text: and AP
+            - superscript [ref=e315]: ®
+            - text: are trademarks registered and/or owned by the College Board, which is not affiliated with, and does not endorse, this site.
+        - list [ref=e316]:
+          - listitem [ref=e317]:
+            - link "OpenStax on Facebook" [ref=e318] [cursor=pointer]:
+              - /url: https://www.facebook.com/openstax
+              - img [ref=e319]
+          - listitem [ref=e321]:
+            - link "OpenStax on X" [ref=e322] [cursor=pointer]:
+              - /url: https://twitter.com/openstax
+              - img [ref=e323]
+          - listitem [ref=e325]:
+            - link "OpenStax on LinkedIn" [ref=e326] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/openstax
+              - img [ref=e327]
+          - listitem [ref=e329]:
+            - link "OpenStax on Instagram" [ref=e330] [cursor=pointer]:
+              - /url: https://www.instagram.com/openstax/
+              - img [ref=e331]
+          - listitem [ref=e333]:
+            - link "OpenStax on YouTube" [ref=e334] [cursor=pointer]:
+              - /url: https://www.youtube.com/openstax/
+              - img [ref=e335]
+          - listitem [ref=e337]:
+            - link "Rice University logo" [ref=e338] [cursor=pointer]:
+              - /url: http://www.rice.edu
+              - img "Rice University logo" [ref=e339]

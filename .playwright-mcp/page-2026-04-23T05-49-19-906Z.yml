@@ -1,0 +1,158 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - emphasis [ref=e6]:
+          - strong [ref=e7]: Considering a new ELA program for your school?
+        - text: See if CommonLit is the right fit through a
+        - emphasis [ref=e8]: curriculum pilot
+        - text: with expert guidance at every step.
+        - strong [ref=e9]:
+          - link "Learn more" [ref=e10] [cursor=pointer]:
+            - /url: https://www.commonlit.org/chat-with-commonlit?banner_audience=guest&channel=In-Product%3A%20CL%20Banner
+        - text: .
+      - button "Dismiss Announcement" [ref=e11] [cursor=pointer]:
+        - generic [ref=e12]: Dismiss Announcement
+        - img [ref=e13]
+    - generic [ref=e16]:
+      - link "Back to home page" [ref=e18] [cursor=pointer]:
+        - /url: /
+        - img "CommonLit Logo" [ref=e19]
+      - navigation "Primary" [ref=e21]:
+        - menubar [ref=e22]:
+          - menuitem "School & District Packages" [ref=e24] [cursor=pointer]:
+            - text: School & District Packages
+            - img [ref=e26]
+          - menuitem "Learn more" [ref=e29] [cursor=pointer]:
+            - text: Learn more
+            - img [ref=e31]
+      - menubar [ref=e33]:
+        - menuitem "Sign up" [ref=e34] [cursor=pointer]
+        - menuitem "Log in" [ref=e35] [cursor=pointer]:
+          - text: Log in
+          - img [ref=e36]
+  - generic [ref=e38]:
+    - generic:
+      - region "Notifications Alt+T"
+    - main [ref=e39]:
+      - generic [ref=e40]:
+        - generic [ref=e41]:
+          - heading "Oops! It seems we've lost our page." [level=1] [ref=e42]
+          - generic [ref=e43]:
+            - heading "What happened?" [level=2] [ref=e44]
+            - list [ref=e45]:
+              - listitem [ref=e46]: We might have removed the page.
+              - listitem [ref=e47]: We may have changed the page's URL.
+              - listitem [ref=e48]: You may have used the wrong URL.
+          - generic [ref=e49]:
+            - heading "Want to report an issue with the site?" [level=2] [ref=e50]
+            - list [ref=e51]:
+              - listitem [ref=e52]:
+                - link "Contact us" [ref=e53] [cursor=pointer]:
+                  - /url: /contact
+              - listitem [ref=e54]: Please include the URL you were trying to access, along with your web browser and operating system.
+          - generic [ref=e55]:
+            - heading "What now?" [level=2] [ref=e56]
+            - list [ref=e57]:
+              - listitem [ref=e58]:
+                - link "Back to the home page." [ref=e59] [cursor=pointer]:
+                  - /url: https://www.commonlit.org/
+              - listitem [ref=e60]:
+                - link "Explore our Text library" [ref=e61] [cursor=pointer]:
+                  - /url: https://www.commonlit.org/texts
+        - figure [ref=e62]:
+          - img "Young man with glasses reading a book in a library." [ref=e63]
+    - contentinfo [ref=e64]:
+      - generic [ref=e65]:
+        - generic [ref=e66]:
+          - generic [ref=e67]:
+            - img "CommonLit Logo" [ref=e68]
+            - paragraph [ref=e69]: "CommonLit is a nonprofit that has everything teachers and schools need for top-notch literacy instruction: a full-year ELA curriculum, benchmark assessments, and formative data."
+          - generic [ref=e70]:
+            - generic [ref=e71]:
+              - heading "Who We Are" [level=2] [ref=e72]
+              - list "Who We Are" [ref=e73]:
+                - listitem [ref=e74]:
+                  - link "About" [ref=e75] [cursor=pointer]:
+                    - /url: /about
+                - listitem [ref=e76]:
+                  - link "Impact" [ref=e77] [cursor=pointer]:
+                    - /url: /impact
+                - listitem [ref=e78]:
+                  - link "Partners" [ref=e79] [cursor=pointer]:
+                    - /url: /partners
+                - listitem [ref=e80]:
+                  - link "Press" [ref=e81] [cursor=pointer]:
+                    - /url: /press
+            - generic [ref=e82]:
+              - heading "Resources" [level=2] [ref=e83]
+              - list "Resources" [ref=e84]:
+                - listitem [ref=e85]:
+                  - link "Blog" [ref=e86] [cursor=pointer]:
+                    - /url: https://www.commonlit.org/blog
+                - listitem [ref=e87]:
+                  - link "Frequently Asked Questions" [ref=e88] [cursor=pointer]:
+                    - /url: https://support.commonlit.org
+                - listitem [ref=e89]:
+                  - link "Webinar Sign-Up" [ref=e90] [cursor=pointer]:
+                    - /url: https://info.commonlit.org/webinars
+                - listitem [ref=e91]:
+                  - link "Security" [ref=e92] [cursor=pointer]:
+                    - /url: /security
+            - generic [ref=e93]:
+              - heading "Get Involved" [level=2] [ref=e94]
+              - list "Get Involved" [ref=e95]:
+                - listitem [ref=e96]:
+                  - link "Careers" [ref=e97] [cursor=pointer]:
+                    - /url: https://jobs.lever.co/commonlit
+                - listitem [ref=e98]:
+                  - link "Contact" [ref=e99] [cursor=pointer]:
+                    - /url: /contact
+                - listitem [ref=e100]:
+                  - link "Donate" [ref=e101] [cursor=pointer]:
+                    - /url: /donate
+        - generic [ref=e102]:
+          - generic [ref=e103]:
+            - text: © 2014-2026 CommonLit. ™ |
+            - link "CommonLit is a 501(c)(3) non-profit organization." [ref=e104] [cursor=pointer]:
+              - /url: https://www.guidestar.org/profile/46-4255260
+          - list [ref=e105]:
+            - listitem [ref=e106]:
+              - link "Accessibility" [ref=e107] [cursor=pointer]:
+                - /url: /accessibility
+            - listitem [ref=e108]:
+              - link "Privacy Policy" [ref=e109] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=e110]:
+              - link "Terms of Use" [ref=e111] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=e112]:
+              - link "State Disclosures" [ref=e113] [cursor=pointer]:
+                - /url: /disclosures
+            - listitem [ref=e114]:
+              - list [ref=e115]:
+                - listitem [ref=e116]:
+                  - link "CommonLit on Twitter" [ref=e117] [cursor=pointer]:
+                    - /url: https://twitter.com/CommonLit
+                    - img [ref=e119]
+                - listitem [ref=e121]:
+                  - link "CommonLit on Youtube" [ref=e122] [cursor=pointer]:
+                    - /url: https://www.youtube.com/channel/UC9hS8sB48MlKYlXBbLalWnw
+                    - img [ref=e124]
+                - listitem [ref=e126]:
+                  - link "CommonLit on Facebook" [ref=e127] [cursor=pointer]:
+                    - /url: https://www.facebook.com/commonlit
+                    - img [ref=e129]
+    - generic [ref=e137]:
+      - generic [ref=e138]:
+        - text: This site uses cookies. By continuing to use this site, you are agreeing to our use of cookies. Read more in our
+        - link "Privacy Policy" [ref=e140] [cursor=pointer]:
+          - /url: /privacy
+        - text: .
+      - generic [ref=e142]:
+        - button "Manage Preferences" [ref=e144] [cursor=pointer]:
+          - generic [ref=e145]: Manage Preferences
+        - button "Accept Cookies" [ref=e147] [cursor=pointer]:
+          - generic [ref=e148]: Accept Cookies

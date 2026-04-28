@@ -1,0 +1,79 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - link "NYSED LOGO" [ref=e4] [cursor=pointer]:
+        - /url: http://www.nysed.gov/
+        - img "NYSED LOGO" [ref=e5]
+      - link "Skip To Content" [ref=e6] [cursor=pointer]:
+        - /url: "#content_column"
+    - generic [ref=e9]:
+      - textbox "Enter your Search." [ref=e10]
+      - button "Search Examinations" [ref=e11]
+    - heading "OSA" [level=1] [ref=e13]:
+      - link "OSA" [ref=e14] [cursor=pointer]:
+        - /url: http://www.nysed.gov/state-assessment
+    - heading "Office of State Assessment" [level=1] [ref=e16]
+  - generic [ref=e17]:
+    - list [ref=e19]:
+      - listitem [ref=e20]:
+        - link "English" [ref=e21] [cursor=pointer]:
+          - /url: https://www.nysedregents.org/regents_ela.html
+      - listitem [ref=e22]:
+        - link "Foreign Languages" [ref=e23] [cursor=pointer]:
+          - /url: https://www.nysedregents.org/regents_lang.html
+      - listitem [ref=e24]:
+        - link "Mathematics" [ref=e25] [cursor=pointer]:
+          - /url: https://www.nysedregents.org/regents_math.html
+      - listitem [ref=e26]:
+        - link "Science" [ref=e27] [cursor=pointer]:
+          - /url: https://www.nysedregents.org/regents_sci.html
+      - listitem [ref=e28]:
+        - link "Social Studies" [ref=e29] [cursor=pointer]:
+          - /url: https://www.nysedregents.org/regents_ss.html
+      - listitem [ref=e30]:
+        - link "Elementary and Intermediate" [ref=e31] [cursor=pointer]:
+          - /url: https://www.nysedregents.org/elementary-intermediate.html
+    - generic [ref=e33]:
+      - generic [ref=e34]:
+        - link "NYSED" [ref=e35] [cursor=pointer]:
+          - /url: http://www.nysed.gov/
+        - text: /
+        - link "P-12" [ref=e36] [cursor=pointer]:
+          - /url: http://www.nysed.gov/about/program-offices
+        - text: /
+        - link "OCAET" [ref=e37] [cursor=pointer]:
+          - /url: http://www.nysed.gov/curriculum-instruction
+        - text: /
+        - link "OSA" [ref=e38] [cursor=pointer]:
+          - /url: http://www.nysed.gov/state-assessment
+        - text: /
+        - link "Past Examinations" [ref=e39] [cursor=pointer]:
+          - /url: https://www.nysedregents.org/
+        - text: / English Language Arts Regents Examinations
+        - separator [ref=e40]
+      - generic [ref=e41]:
+        - heading "English Language Arts Regents Examinations" [level=2] [ref=e42]
+        - paragraph [ref=e44]:
+          - link "High School English Language Arts" [ref=e45] [cursor=pointer]:
+            - /url: hsela/home.html
+        - heading "Archive" [level=3] [ref=e46]
+        - paragraph [ref=e47]:
+          - link "Comprehensive English" [ref=e48] [cursor=pointer]:
+            - /url: ComprehensiveEnglish/home.html
+      - generic [ref=e50]: "Last Updated: January 20, 2026"
+    - generic [ref=e51]:
+      - link "Contact" [ref=e52] [cursor=pointer]:
+        - /url: http://www.nysed.gov/state-assessment/contact-information
+      - heading "University of the State of New York - New York State Education Department" [level=3] [ref=e53]
+      - generic [ref=e54]:
+        - link "Contact NYSED" [ref=e55] [cursor=pointer]:
+          - /url: http://www.nysed.gov/contact-NYSED
+        - text: "|"
+        - link "Index A - Z" [ref=e56] [cursor=pointer]:
+          - /url: http://www.nysed.gov/about/index-a-z/
+        - text: "|"
+        - link "Accessibility" [ref=e57] [cursor=pointer]:
+          - /url: http://www.nysed.gov/terms-of-use#Accessibility
+        - text: "|"
+        - link "Terms of Use" [ref=e58] [cursor=pointer]:
+          - /url: http://www.nysed.gov/terms-of-use

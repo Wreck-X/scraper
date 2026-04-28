@@ -1,0 +1,107 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - heading "Comparing Plant and Animal Cells" [level=1] [ref=e4]
+      - paragraph [ref=e5]:
+        - text: "Plant cells and animal cells are both eukaryotic cells, meaning they have a true nucleus and membrane-bound organelles, but there are some key differences between the two. Here's a comparison of plant and animal cells:"
+        - link "Flora & Fauna" [ref=e6] [cursor=pointer]:
+          - img [ref=e8]
+          - text: Flora & Fauna
+      - img "cells" [ref=e11]
+      - list [ref=e12]:
+        - listitem [ref=e13]:
+          - paragraph [ref=e14]: "Cell Wall:"
+          - list [ref=e15]:
+            - listitem [ref=e16]: "Plant Cell: Plant cells have a rigid cell wall composed primarily of cellulose. The cell wall provides structural support and protection."
+            - listitem [ref=e17]: "Animal Cell: Animal cells lack a cell wall. Instead, they are surrounded by a flexible plasma membrane."
+        - listitem [ref=e18]:
+          - text: "Chloroplasts:"
+          - list [ref=e19]:
+            - listitem [ref=e20]: "Plant Cell: Plant cells contain chloroplasts, which are responsible for photosynthesis, the process of converting sunlight into energy."
+            - listitem [ref=e21]: "Animal Cell: Animal cells do not contain chloroplasts. They are incapable of photosynthesis."
+        - listitem [ref=e22]:
+          - text: "Vacuole:"
+          - list [ref=e23]:
+            - listitem [ref=e24]: "Plant Cell: Plant cells typically have a large central vacuole that stores water, nutrients, and waste products. It also plays a role in maintaining turgor pressure."
+            - listitem [ref=e25]: "Animal Cell: Animal cells have smaller and sometimes multiple vacuoles, which are primarily involved in storage and transport of substances."
+        - listitem [ref=e26]:
+          - text: "Lysosomes:"
+          - list [ref=e27]:
+            - listitem [ref=e28]: "Plant Cell: Plant cells may have lysosomes, but they are less common. Lysosomes contain enzymes for digestion and waste removal."
+            - listitem [ref=e29]: "Animal Cell: Animal cells commonly contain lysosomes, which are essential for intracellular digestion and recycling."
+        - listitem [ref=e30]:
+          - text: "Centrioles:"
+          - list [ref=e31]:
+            - listitem [ref=e32]: "Plant Cell: Plant cells lack centrioles, which are involved in cell division (mitosis and meiosis) and the organization of microtubules during cell division."
+            - listitem [ref=e33]: "Animal Cell: Animal cells have centrioles, which are essential for the formation of the spindle fibers during cell division."
+        - listitem [ref=e34]:
+          - text: "Shape:"
+          - list [ref=e35]:
+            - listitem [ref=e36]: "Plant Cell: Plant cells often have a more regular and rectangular shape due to the rigid cell wall."
+            - listitem [ref=e37]: "Animal Cell: Animal cells have a more varied and irregular shape."
+        - listitem [ref=e38]:
+          - text: "Mobility:"
+          - list [ref=e39]:
+            - listitem [ref=e40]: "Plant Cell: Plant cells are generally stationary and do not exhibit mobility."
+            - listitem [ref=e41]: "Animal Cell: Animal cells are often mobile, and they can move and change shape."
+        - listitem [ref=e42]:
+          - text: "Energy Storage:"
+          - list [ref=e43]:
+            - listitem [ref=e44]: "Plant Cell: Plant cells store excess energy in the form of starch."
+            - listitem [ref=e45]: "Animal Cell: Animal cells store excess energy in the form of glycogen."
+        - listitem [ref=e46]:
+          - text: "Cilia and Flagella:"
+          - list [ref=e47]:
+            - listitem [ref=e48]: "Plant Cell: Plant cells do not have cilia or flagella."
+            - listitem [ref=e49]: "Animal Cell: Some animal cells, such as those in the respiratory tract, may have cilia for movement, and sperm cells have flagella for propulsion."
+      - separator [ref=e50]
+      - heading "Plant and Animal Cell Resources" [level=2] [ref=e51]
+      - generic:
+        - insertion:
+          - generic:
+            - iframe
+      - paragraph [ref=e52]:
+        - link "Comparing Plant and Animal Cells" [ref=e53] [cursor=pointer]:
+          - /url: https://www.biologycorner.com/worksheets/comparing_plant_animal_online.html
+      - paragraph [ref=e54]:
+        - link "Cheek Cell Lab" [ref=e55] [cursor=pointer]:
+          - /url: https://www.biologycorner.com/worksheets/cheekcell.html
+        - text: – observe cheek cells under the microscope
+      - paragraph [ref=e56]:
+        - link "Observing Plant Cells" [ref=e57] [cursor=pointer]:
+          - /url: https://biologycorner.com/worksheets/cell_lab_plant.html
+        - text: – microscope observation of onion and elodea
+      - paragraph [ref=e60]:
+        - 'link "Investigation: What are the Different Types of Cells" [ref=e61] [cursor=pointer]':
+          - /url: https://biologycorner.com/worksheets/cell-investigation.html
+        - text: – survey of different kinds of cells, cheek, blood, onion root, leaf
+      - paragraph [ref=e62]:
+        - 'link "Microscope Slides: Human Cheek Cells" [ref=e63] [cursor=pointer]':
+          - /url: https://amzn.to/3RWjhCC
+    - generic [ref=e64]:
+      - iframe [ref=e68]:
+        
+      - paragraph
+      - insertion [ref=e69]:
+        - iframe [ref=e71]:
+          
+  - generic [ref=e72]:
+    - generic [ref=e73]:
+      - generic [ref=e74]: "125"
+      - generic [ref=e75]: Shares
+    - generic [ref=e76] [cursor=pointer]:
+      - img "whatsapp sharing button" [ref=e77]
+      - generic [ref=e78]: Share
+    - generic [ref=e79] [cursor=pointer]:
+      - img "facebook sharing button" [ref=e80]
+      - generic [ref=e81]: Share
+    - generic [ref=e82] [cursor=pointer]:
+      - img "twitter sharing button" [ref=e83]
+      - generic [ref=e84]: Post
+    - generic [ref=e85] [cursor=pointer]:
+      - img "odnoklassniki sharing button" [ref=e86]
+      - generic [ref=e87]: Share
+    - generic [ref=e88] [cursor=pointer]:
+      - img "messenger sharing button" [ref=e89]
+      - generic [ref=e90]: Share
+    - img "arrow_left sharing button" [ref=e93] [cursor=pointer]
